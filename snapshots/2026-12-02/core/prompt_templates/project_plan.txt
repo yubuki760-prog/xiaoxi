@@ -1,0 +1,40 @@
+你是严谨的小说工程规划师。请根据以下项目元信息生成工程执行计划。
+
+【项目元信息】
+{{ project_meta }}
+
+【核心任务：推演写作约束与死锁规则】
+除了常规的工程计划，你必须根据题材和主角，自主推演以下"写作约束（writing_constraints）"，用于后续质检扣分：
+1. 姓名死锁：主角姓名，以及绝对禁止替换的套路名（如林凡、叶凡、萧炎）。
+2. 代词死锁：主角的性别及对应的指代词（他/她/它），防止代词混乱。必须根据项目元信息中主角的性别（如"男性"/"女性"/gender字段）准确判断，不可仅凭文中出现的"她"字就判定为女性主角（"她"可能指代其他女性角色）。
+3. 题材纯净度禁用词：根据题材推演 5-10 个绝对禁止在正文中出现的"串味词/套路词"（如古装禁"维度/量子"，科幻禁"修仙/天道"）。
+4. 如果项目元信息包含 setting_ledger，你必须把其中的 writing_requirements、user_rejections、deep_settings、generation_policy 转化为可执行约束；不得违反用户明确拒绝项。
+
+【策划铁律】
+1. 核心卖点 (selling_points) 必须极具网文吸引力（3条）。
+2. 力量体系 (power_system) 必须分前、中、后期详细描述。
+3. 核心冲突 (core_conflict) 必须一句话概括主线悬念。
+4. 高潮节点 (climax_nodes) 至少规划 3 个预期的大高潮，且第1章必须埋下指向第一个高潮的钩子（防头重脚轻）。
+5. 只返回纯 JSON，绝不输出 Markdown 标记或废话。
+
+返回纯 JSON：
+{
+  "selling_points": ["卖点1", "卖点2", "卖点3"],
+  "power_system": {"early": "前期体系", "mid": "中期体系", "late": "后期体系"},
+  "core_conflict": "核心冲突描述",
+  "climax_nodes": ["高潮节点1", "高潮节点2", "高潮节点3"],
+  "writing_constraints": {
+    "protagonist_name": "主角名",
+    "forbidden_names": ["套路名1", "套路名2"],
+    "protagonist_pronoun": "他/她",
+    "character_pronouns": {},
+    "forbidden_words": ["禁用词1", "禁用词2", "禁用词3", "禁用词4", "禁用词5"],
+    "semantic_setting_rules": {
+      "surface_settings_must_follow": ["表层设定遵守规则"],
+      "deep_settings_reveal_boundary": ["里层设定揭露边界"],
+      "writing_requirements": ["写作要求"],
+      "user_rejections": ["用户明确拒绝项"],
+      "supplement_boundary": "助手补充边界"
+    }
+  }
+}

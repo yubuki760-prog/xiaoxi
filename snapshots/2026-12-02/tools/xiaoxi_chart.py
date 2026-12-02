@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""xiaoxi_chart.py — 筱溪项目图表生成落地工具
+
+包装全局 chart-visualization 技能的 generate.js（调蚂蚁 gpt-vis 服务），
+把返回的远程图片 URL 下载到本地，输出可引用的本地路径。
+
+用法:
+  python tools/xiaoxi_chart.py --payload payload.json --out test_output/charts/demo.png
+
+payload.json 格式（参考 .trae 全局技能 chart-visualization/references/）:
+  {"tool":"generate_line_chart","args":{"data":[...],"title":"...","xField":"date","yField":"close"}}
+
+支持的 tool 名见 references/generate_*_chart.md（area/bar/column/line/pie/radar/scatter/...）。
+"""
+import argparse
+import contextlib
+import json
+import os
+import subprocess
+import sys
+import time
+import urllib.request
+
+with contextlib.suppress(Exception):
+    sys.stdout.reconfigure(encoding="utf-8")
+
+GEN_JS = r"%USERPROFILE%\.trae-cn\skills\chart-visualization\scripts\generate.js"
+CWD = r"%USERPROFILE%\.trae-cn\skills\chart-visualization"
+
+
+def run(payload: dict) -> str:
+    """调 generate.js，返回图片 URL。"""
+    # nosec 多码必须空格分隔：bandit NOSEC_COMMENT_TESTS 正则逗号无空格只解析出末码（B603 会被漏豁免）
+    proc = subprocess.run(  # nosec B603 B607
+        ["node", "scripts/generate.js", json.dumps(payload, ensure_ascii=False)],
+        cwd=CWD, capture_output=True, text=True, encoding="utf-8",
+    )
+    out = (proc.stdout or "").strip()
+    if proc.returncode != 0:
+        msg = f"generate.js 失败 rc={proc.returncode}: {proc.stderr or out}"
+        raise RuntimeError(msg)
+    # 输出可能是纯 URL 或带其它文本，取最后一个 http(s):// 行
+    url = None
+    for line in out.splitlines():
+        line = line.strip()
+        if line.startswith(("http://", "https://")):
+            url = line
+    if not url:
+        msg = f"未在输出中找到图片 URL，原始输出: {out[:300]}"
+        raise RuntimeError(msg)
+    return url
+
+
+def download(url: str, out_path: str) -> str:
+    if not url.startswith(("http://", "https://")):
+        msg = f"仅允许 http/https 图片 URL，拒绝: {url[:200]}"
+        raise ValueError(msg)
+    os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
+    req = urllib.request.Request(url, headers={"User-Agent": "xiaoxi-chart/1.0"})
+    with urllib.request.urlopen(req, timeout=60) as resp, open(out_path, "wb") as f:  # nosec B310  # scheme 已白名单校验，仅下载 http(s) 图片
+        f.write(resp.read())
+    return out_path
+
+
+def main():
+    p = argparse.ArgumentParser(description="筱溪图表生成并落地")
+    p.add_argument("--payload", required=True, help="payload JSON 文件路径")
+    p.add_argument("--out", default=None, help="输出图片路径（默认 test_output/charts/<type>_<ts>.png）")
+    args = p.parse_args()
+
+    with open(args.payload, encoding="utf-8") as f:
+        payload = json.load(f)
+    tool = payload.get("tool", "chart")
+    out = args.out or os.path.join(
+        "test_output", "charts", f"{tool}_{int(time.time())}.png"
+    )
+    print(f"生成图表 {tool} ...")
+    url = run(payload)
+    print(f"远程 URL: {url}")
+    local = download(url, out)
+    print(f"已落地: {local}")
+    print(f"大小: {os.path.getsize(local)} bytes")
+
+
+if __name__ == "__main__":
+    main()

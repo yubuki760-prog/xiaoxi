@@ -1,0 +1,1547 @@
+{
+  "_meta": {
+    "source": "core/config.py",
+    "generated_at": "2026-10-09 22:38:22",
+    "policy": "【默认值修改规范】(2026-10-04 起)1) 代码修改者改 config.py 默认值时，必须同步更新本文件对应键的 value/comment，并在该行添加行尾注释注明改动；2) 启动器总控窗口的修改绝不写入本文件；3) 「恢复默认」按钮以本文件为准全量回写。"
+  },
+  "config_py": {
+    "THERMAL_THROTTLE_MODE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 43,
+      "comment": "🌟 温控总开关 (True=启用请求后强制冷却暂停；不再联动并发/线程) 【默认值变更 2026-10-09】"
+    },
+    "LLM_COOLDOWN_SECONDS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 5,
+      "line": 44,
+      "comment": "🌟 每次 LLM 请求后的强制物理冷却时间 (秒)，让硬件喘息"
+    },
+    "MAX_LLM_CONCURRENCY": {
+      "kind": "literal",
+      "type": "int",
+      "value": 4,
+      "line": 45,
+      "comment": "🌟 最大并发 LLM 请求数 (温控不再压缩为 1) 【默认值变更 2026-10-09】"
+    },
+    "OLLAMA_MAX_THREADS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 0,
+      "line": 46,
+      "comment": "🌟 限制 Ollama CPU 推理线程数 (0=不限制，用满所有核心；温控不再压缩为 4) 【默认值变更 2026-10-09】"
+    },
+    "ENABLE_OUTLINE_GENERATION": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 126,
+      "comment": "开关：是否启用 LLM 生成详细大纲（False 则使用占位大纲，进入状态驱动写作）"
+    },
+    "ENABLE_HIERARCHICAL_OUTLINE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 127,
+      "comment": "开关：是否启用主干+分卷的动态分阶段大纲生成"
+    },
+    "VOLUME_SPLIT_THRESHOLD": {
+      "kind": "literal",
+      "type": "int",
+      "value": 30,
+      "line": 128,
+      "comment": "阈值：总章节数超过此值时强制启用分卷生成"
+    },
+    "CHAPTERS_PER_VOLUME": {
+      "kind": "literal",
+      "type": "int",
+      "value": 20,
+      "line": 129,
+      "comment": "参数：每卷包含的默认章节数"
+    },
+    "OUTLINE_DIR_NAME": {
+      "kind": "literal",
+      "type": "str",
+      "value": "01_大纲",
+      "line": 130,
+      "comment": "路径：大纲文件存储目录名"
+    },
+    "ENABLE_DEEP_LORE_GENERATION": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 131,
+      "comment": "开关：是否生成 DeepLore 设定卡片（False 则跳过，依赖基础大纲）"
+    },
+    "MAX_BACKUP_VERSIONS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 138,
+      "comment": "参数：保留最近 N 版备份"
+    },
+    "BACKUP_SUFFIX_FMT": {
+      "kind": "literal",
+      "type": "str",
+      "value": "_v{ver}.json",
+      "line": 139,
+      "comment": "格式：备份文件后缀格式"
+    },
+    "USE_SUMMARY_LAYER": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 140,
+      "comment": "开关：是否启用摘要层"
+    },
+    "TOPIC_BACKEND": {
+      "kind": "literal",
+      "type": "str",
+      "value": "sqlite",
+      "line": 143,
+      "comment": "选项：话题持久化后端 (\"json\" | \"sqlite\")"
+    },
+    "TOPIC_LOAD_MODE": {
+      "kind": "literal",
+      "type": "str",
+      "value": "full",
+      "line": 144,
+      "comment": "选项：话题加载模式 (\"full\" | \"window\" | \"summarize\")"
+    },
+    "TOPIC_WINDOW_LIMIT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 600,
+      "line": 145,
+      "comment": "参数：滑动窗口模式下的最大消息数"
+    },
+    "TOPIC_SUMMARY_LENGTH": {
+      "kind": "literal",
+      "type": "int",
+      "value": 500,
+      "line": 146,
+      "comment": "参数：摘要模式下的最大字符数"
+    },
+    "JSON_EXTRACT_MAX_RETRIES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 151,
+      "comment": "参数：JSON 提取失败时的最大重试次数"
+    },
+    "JSON_EXTRACT_BACKOFF": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.5,
+      "line": 152,
+      "comment": "参数：首次退避等待秒数（指数退避）"
+    },
+    "QUALITY_RETRY_THRESHOLD": {
+      "kind": "literal",
+      "type": "int",
+      "value": 70,
+      "line": 155,
+      "comment": "参数：质量重试阈值（百分制）"
+    },
+    "LOG_DEDUPLICATION": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 158,
+      "comment": "开关：是否启用日志去重（避免重复日志刷屏）"
+    },
+    "USE_TOPIC_BACKUP": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 160,
+      "comment": "开关：是否启用话题自动备份"
+    },
+    "ENABLE_PROMPT_DUMP": {
+      "kind": "env",
+      "type": "bool",
+      "env_key": "ENABLE_PROMPT_DUMP",
+      "env_default": "1",
+      "true_token": "1",
+      "line": 163,
+      "comment": "开关：是否把所有 Prompt/Response 写磁盘"
+    },
+    "PROMPT_BACKUP_INTERVAL": {
+      "kind": "env",
+      "type": "int",
+      "env_key": "PROMPT_BACKUP_INTERVAL",
+      "env_default": "180",
+      "true_token": "1",
+      "line": 166,
+      "comment": "参数：Prompt 自动备份间隔（秒）"
+    },
+    "ENABLE_RAG": {
+      "kind": "env",
+      "type": "bool",
+      "env_key": "ENABLE_RAG",
+      "env_default": "1",
+      "true_token": "1",
+      "line": 185,
+      "comment": "开关：是否启用向量记忆检索 (RAG)"
+    },
+    "STRICT_JSON": {
+      "kind": "env",
+      "type": "bool",
+      "env_key": "STRICT_JSON",
+      "env_default": "1",
+      "true_token": "1",
+      "line": 186,
+      "comment": "开关：Prompt 是否强制只返回 JSON"
+    },
+    "MAX_SELF_FIX_ROUNDS": {
+      "kind": "env",
+      "type": "int",
+      "env_key": "MAX_SELF_FIX_ROUNDS",
+      "env_default": "3",
+      "true_token": "1",
+      "line": 187,
+      "comment": "参数：自纠循环上限"
+    },
+    "OUTLINE_SAMPLING_NUM": {
+      "kind": "env",
+      "type": "int",
+      "env_key": "OUTLINE_SAMPLING_NUM",
+      "env_default": "5",
+      "true_token": "1",
+      "line": 188,
+      "comment": "参数：多温度采样候选数"
+    },
+    "MAX_OUTLINE_SIMILARITY": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.85,
+      "line": 262,
+      "comment": "阈值：大纲相似度判断阈值"
+    },
+    "OLLAMA_BASE_URL": {
+      "kind": "literal",
+      "type": "str",
+      "value": "http://localhost:11434",
+      "line": 209,
+      "comment": "地址：Ollama 服务根地址（健康检查用）"
+    },
+    "LOCAL_LLM_BASE_URL": {
+      "kind": "literal",
+      "type": "str",
+      "value": "http://localhost:8080",
+      "line": 210,
+      "comment": "地址：llama-server 服务根地址（local_llm 健康检查用）"
+    },
+    "MAX_OUTPUT_TOKENS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 32000,
+      "line": 213,
+      "comment": "参数：单次生成最大 Token 数"
+    },
+    "MAX_CONTEXT_TOKENS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 32000,
+      "line": 214,
+      "comment": "参数：最大上下文 Token 数"
+    },
+    "LLM_NUM_CTX": {
+      "kind": "literal",
+      "type": "int",
+      "value": 32000,
+      "line": 220,
+      "comment": "参数：LLM 单次推理上下文窗口 Token 数（与 MAX_CONTEXT_TOKENS 对齐）"
+    },
+    "TEMPERATURE": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.7,
+      "line": 221,
+      "comment": "参数：默认生成温度"
+    },
+    "REQUEST_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 6000,
+      "line": 222,
+      "comment": "参数：长文本请求超时时间（秒）"
+    },
+    "SAFE_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3000,
+      "line": 223,
+      "comment": "参数：安全请求超时时间（秒）"
+    },
+    "CHAPTER_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3000,
+      "line": 224,
+      "comment": "参数：章节生成超时时间（秒）"
+    },
+    "INTENT_CONFIDENCE_THRESHOLD": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.6,
+      "line": 225,
+      "comment": "阈值：意图识别置信度阈值"
+    },
+    "MAX_JSON_TOKENS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 32000,
+      "line": 226,
+      "comment": "参数：JSON 交互专用 Token 上限"
+    },
+    "ENABLE_PLATFORM_DOWNLOAD": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 229,
+      "comment": "开关：是否启用平台下载功能"
+    },
+    "ENABLE_PLATFORM_SEARCH": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 230,
+      "comment": "开关：是否启用平台搜索功能"
+    },
+    "ENABLE_SELF_LEARNING_LLM": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 231,
+      "comment": "开关：是否启用 LLM 自我学习"
+    },
+    "OUTLINE_SUBTASK_SIZE": {
+      "kind": "literal",
+      "type": "int",
+      "value": 2,
+      "line": 236,
+      "comment": "参数：每个子任务负责的章节数（1=每章单独调用）"
+    },
+    "OUTLINE_MAX_WORKERS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 12,
+      "line": 237,
+      "comment": "参数：并行工作线程数"
+    },
+    "OUTLINE_MAX_RPS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 5,
+      "line": 238,
+      "comment": "参数：每秒最多向 Ollama 发起的请求数（防限流）"
+    },
+    "OUTLINE_MAX_RETRIES_PER_SUBTASK": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 239,
+      "comment": "参数：单个子任务最多重试次数"
+    },
+    "OUTLINE_CACHE_TTL": {
+      "kind": "literal",
+      "type": "int",
+      "value": 86800,
+      "line": 242,
+      "comment": "参数：本地 DiskCache 缓存有效期（秒，0=永不过期）"
+    },
+    "DEFAULT_TEMPERATURE": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.7,
+      "line": 245,
+      "comment": "参数：默认温度"
+    },
+    "MAX_TEMPERATURE": {
+      "kind": "literal",
+      "type": "float",
+      "value": 1.0,
+      "line": 246,
+      "comment": "参数：最大温度"
+    },
+    "TEMPERATURE_STEP": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.15,
+      "line": 247,
+      "comment": "参数：温度调整步长"
+    },
+    "MAX_OUTLINE_GEN_RETRIES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 4,
+      "line": 248,
+      "comment": "参数：大纲生成最大重试次数"
+    },
+    "CHAPTER_GENERATION_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 1800,
+      "line": 257,
+      "comment": "参数：章节生成超时时间（秒）"
+    },
+    "ENABLE_CHAPTER_SPLIT": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 258,
+      "comment": "开关：是否启用章节自动分割"
+    },
+    "MIN_SPLIT_WORD_COUNT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 1000,
+      "line": 259,
+      "comment": "阈值：触发分割的最小字数"
+    },
+    "MAX_SPLIT_ATTEMPTS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 260,
+      "comment": "参数：最大分割尝试次数"
+    },
+    "SPLIT_OVERLAP_WORDS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 200,
+      "line": 261,
+      "comment": "参数：分割时的重叠字数"
+    },
+    "MEMORY_LIMIT_MB": {
+      "kind": "literal",
+      "type": "int",
+      "value": 10000,
+      "line": 264,
+      "comment": "阈值：内存使用上限（MB）"
+    },
+    "ENABLE_MEMORY_CLEANUP": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 265,
+      "comment": "开关：是否启用内存自动清理"
+    },
+    "AUTO_SAVE_INTERVAL_SECONDS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 600,
+      "line": 266,
+      "comment": "参数：自动保存间隔（秒）"
+    },
+    "DISK_CACHE_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 267,
+      "comment": "开关：是否启用磁盘缓存"
+    },
+    "MAX_CACHE_SIZE_MB": {
+      "kind": "literal",
+      "type": "int",
+      "value": 10000,
+      "line": 268,
+      "comment": "阈值：磁盘缓存最大容量（MB）"
+    },
+    "CACHE_COMPRESSION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 269,
+      "comment": "开关：是否启用缓存压缩"
+    },
+    "CACHE_AUTO_CLEANUP_DAYS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 30,
+      "line": 270,
+      "comment": "参数：缓存自动清理天数"
+    },
+    "CACHE_LOCK_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 1800,
+      "line": 271,
+      "comment": "参数：缓存锁超时时间（秒）"
+    },
+    "MAX_DISK_CACHE_INDEX": {
+      "kind": "literal",
+      "type": "int",
+      "value": 1000,
+      "line": 272,
+      "comment": "参数：磁盘缓存索引最大条目数"
+    },
+    "AUTO_LEARNING_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 275,
+      "comment": "开关：是否启用自动学习"
+    },
+    "AUTO_EXECUTE_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 276,
+      "comment": "开关：是否启用自动执行"
+    },
+    "MAX_LEARNING_ITERATIONS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 5,
+      "line": 277,
+      "comment": "参数：最大学习迭代次数"
+    },
+    "LEARNING_CHECK_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 278,
+      "comment": "开关：是否启用学习检查"
+    },
+    "MAX_LEARNING_MINUTES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 0,
+      "line": 279,
+      "comment": "参数：最大学习时间（分钟，0=无限制）"
+    },
+    "MIN_LEARNING_TIME_MINUTES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 0,
+      "line": 282,
+      "comment": "参数：最小学习时间（分钟）"
+    },
+    "MAX_LEARNING_RESOURCES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 100,
+      "line": 283,
+      "comment": "参数：最大学习资源数"
+    },
+    "LEARNING_VERIFICATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 284,
+      "comment": "开关：是否启用学习验证"
+    },
+    "AUTO_LEARN_GOAL_COUNT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 5,
+      "line": 285,
+      "comment": "参数：自动学习目标数量"
+    },
+    "USE_WEB_SEARCH_FOR_LEARNING": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 286,
+      "comment": "开关：是否使用网络搜索辅助学习"
+    },
+    "AUTO_CREATE_DIRECTORIES": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 294,
+      "comment": "开关：是否自动创建缺失目录"
+    },
+    "MIN_SEARCH_QUALITY": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.6,
+      "line": 295,
+      "comment": "阈值：最小搜索质量分数"
+    },
+    "SAFE_MODE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 296,
+      "comment": "开关：是否启用安全模式"
+    },
+    "REQUIRE_CONFIRM": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 297,
+      "comment": "开关：是否要求用户确认"
+    },
+    "MIN_WORD_COUNT_PER_CHAPTER": {
+      "kind": "literal",
+      "type": "int",
+      "value": 1500,
+      "line": 300,
+      "comment": "阈值：每章最小字数"
+    },
+    "MAX_WORD_COUNT_PER_CHAPTER": {
+      "kind": "literal",
+      "type": "int",
+      "value": 4000,
+      "line": 301,
+      "comment": "阈值：每章最大字数"
+    },
+    "DEFAULT_WORD_COUNT_PER_CHAPTER": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3000,
+      "line": 302,
+      "comment": "参数：每章默认字数"
+    },
+    "MAX_OUTLINE_GENERATION_ATTEMPTS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 5,
+      "line": 303,
+      "comment": "参数：大纲生成最大尝试次数"
+    },
+    "QUALITY_CHECK_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 306,
+      "comment": "开关：是否启用质量检查"
+    },
+    "CONSISTENCY_CHECK_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 307,
+      "comment": "开关：是否启用一致性检查"
+    },
+    "STYLE_DRIFT_CHECK_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 308,
+      "comment": "开关：是否启用风格漂移检查"
+    },
+    "MAX_RETRY_COUNT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 5,
+      "line": 309,
+      "comment": "参数：最大重试次数"
+    },
+    "RECONCILIATION_INTERVAL": {
+      "kind": "literal",
+      "type": "int",
+      "value": 5,
+      "line": 310,
+      "comment": "参数：对账间隔（章）"
+    },
+    "AUTO_BACKUP_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 313,
+      "comment": "开关：是否启用自动备份"
+    },
+    "BACKUP_INTERVAL_CHAPTERS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 314,
+      "comment": "参数：备份间隔（章）"
+    },
+    "MAX_BACKUP_COUNT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 10,
+      "line": 315,
+      "comment": "参数：最大备份数量"
+    },
+    "ENABLE_CHECKPOINT": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 318,
+      "comment": "开关：是否启用断点续传"
+    },
+    "CHECKPOINT_INTERVAL_SECONDS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 60,
+      "line": 319,
+      "comment": "参数：检查点保存间隔（秒）"
+    },
+    "ATOMIC_OPERATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 320,
+      "comment": "开关：是否启用原子操作"
+    },
+    "MULTI_WORLD_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 323,
+      "comment": "开关：是否启用多世界支持"
+    },
+    "WORLD_ISOLATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 324,
+      "comment": "开关：是否启用世界隔离"
+    },
+    "VECTOR_DB_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 326,
+      "comment": "开关：是否启用向量数据库"
+    },
+    "AUTO_CLEANUP_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 329,
+      "comment": "开关：是否启用自动清理"
+    },
+    "CLEANUP_REQUIRES_APPROVAL": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 330,
+      "comment": "开关：清理是否需要审批"
+    },
+    "CHARACTER_GROWTH_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 333,
+      "comment": "开关：是否启用角色成长追踪"
+    },
+    "GROWTH_CHECK_INTERVAL_CHAPTERS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 10,
+      "line": 334,
+      "comment": "参数：成长检查间隔（章）"
+    },
+    "GROWTH_DEVATION_THRESHOLD": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.4,
+      "line": 335,
+      "comment": "阈值：成长偏差阈值"
+    },
+    "GROWTH_TRANSITION_CHECK_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 336,
+      "comment": "开关：是否启用成长过渡检查"
+    },
+    "WORLD_TRUTH_LEVELS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 339,
+      "comment": "参数：世界观真相层级数"
+    },
+    "DEFAULT_UNLOCK_CHAPTER": {
+      "kind": "literal",
+      "type": "int",
+      "value": 0,
+      "line": 340,
+      "comment": "参数：默认解锁章节"
+    },
+    "FORESHADOWING_AUTO_TRACK": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 341,
+      "comment": "开关：是否自动追踪伏笔"
+    },
+    "TRUTH_REVEAL_RHYTHM_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 342,
+      "comment": "开关：是否启用真相揭露节奏控制"
+    },
+    "UNEXPECTED_DEMAND_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 345,
+      "comment": "开关：是否启用意外需求处理"
+    },
+    "DEMAND_IMPACT_THRESHOLD": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.5,
+      "line": 346,
+      "comment": "阈值：需求影响阈值"
+    },
+    "DEMAND_ANALYSIS_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 1800,
+      "line": 347,
+      "comment": "参数：需求分析超时时间（秒）"
+    },
+    "MODIFICATION_CONFIRMATION_REQUIRED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 348,
+      "comment": "开关：修改是否需要确认"
+    },
+    "FILE_ORGANIZATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 351,
+      "comment": "开关：是否启用文件组织"
+    },
+    "PROJECT_ISOLATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 352,
+      "comment": "开关：是否启用项目隔离"
+    },
+    "MACHINE_FORMAT_PRIORITY": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 353,
+      "comment": "开关：是否优先使用机器格式"
+    },
+    "HUMAN_FORMAT_EXPORT": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 354,
+      "comment": "开关：是否导出人类格式"
+    },
+    "CHAPTER_CARD_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 362,
+      "comment": "开关：是否启用章节卡片"
+    },
+    "CHAPTER_CARD_FORMAT": {
+      "kind": "literal",
+      "type": "str",
+      "value": "json",
+      "line": 363,
+      "comment": "格式：章节卡片格式"
+    },
+    "CONTEXT_SLIDING_WINDOW_SIZE": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 367,
+      "comment": "参数：上下文滑动窗口大小（章）"
+    },
+    "CONTEXT_CARD_RANGE": {
+      "kind": "literal",
+      "type": "int",
+      "value": 20,
+      "line": 368,
+      "comment": "参数：上下文卡片加载范围（章）"
+    },
+    "CONTEXT_VECTOR_SEARCH_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 369,
+      "comment": "开关：是否启用上下文向量搜索"
+    },
+    "MAX_CHAPTER_GENERATION_RETRIES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 371,
+      "comment": "参数：章节生成最大重写次数"
+    },
+    "ARC_GENERATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 376,
+      "comment": ""
+    },
+    "PROFESSIONAL_LOG_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 379,
+      "comment": "开关：是否启用专业日志（JSONL 格式）"
+    },
+    "LOG_FORMAT": {
+      "kind": "literal",
+      "type": "str",
+      "value": "jsonl",
+      "line": 380,
+      "comment": "格式：日志格式"
+    },
+    "PROJECT_LOG_ISOLATION": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 382,
+      "comment": "开关：是否启用项目日志隔离"
+    },
+    "INTERNAL_LOG_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 383,
+      "comment": "开关：是否启用内部调试日志"
+    },
+    "INTERRUPTION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 387,
+      "comment": "开关：是否启用中断与恢复"
+    },
+    "MIDTERM_MEMORY_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 387,
+      "comment": ""
+    },
+    "INTERRUPTION_CHECK_INTERVAL": {
+      "kind": "literal",
+      "type": "int",
+      "value": 10,
+      "line": 388,
+      "comment": "参数：中断检查间隔（秒）"
+    },
+    "SAFE_SHUTDOWN_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 389,
+      "comment": "开关：是否启用安全关闭"
+    },
+    "USER_EDIT_PRIORITY": {
+      "kind": "literal",
+      "type": "str",
+      "value": "highest",
+      "line": 392,
+      "comment": "选项：用户编辑优先级 (\"highest\" | \"normal\")"
+    },
+    "ARC_DENSITY_ENRICH_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 393,
+      "comment": ""
+    },
+    "AUTO_ADAPT_USER_EDITS": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 393,
+      "comment": "开关：是否自动适应用户编辑"
+    },
+    "EDIT_CONFLICT_DETECTION": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 394,
+      "comment": "开关：是否启用编辑冲突检测"
+    },
+    "HEALTH_CHECK_INTERVAL_CHAPTERS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 10,
+      "line": 397,
+      "comment": "参数：健康检查间隔（章）"
+    },
+    "SILENT_HEALTH_CHECK": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 398,
+      "comment": "开关：是否静默执行健康检查"
+    },
+    "AUTO_RECONSTRUCT_OUTLINE_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 399,
+      "comment": "开关：是否允许自动重构大纲"
+    },
+    "AI_AUTONOMY_LEVEL": {
+      "kind": "literal",
+      "type": "str",
+      "value": "high",
+      "line": 400,
+      "comment": "选项：AI 自主性级别 (\"low\" | \"medium\" | \"high\")"
+    },
+    "PLOT_FLOW_ENGINE_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 400,
+      "comment": ""
+    },
+    "PROJECT_BLUEPRINT_VALIDATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 401,
+      "comment": "开关：是否启用项目蓝图验证"
+    },
+    "HEALTH_CHECK_STRICT_MODE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 402,
+      "comment": "开关：健康检查是否启用严格模式（失败即阻断）"
+    },
+    "HEALTH_CHECK_AUTO_REGENERATE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 403,
+      "comment": "开关：健康检查失败时是否自动重新生成"
+    },
+    "ARC_THIN_ARC_WARN_ONLY": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 404,
+      "comment": ""
+    },
+    "AUTO_OUTLINE_AFTER_CREATION": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 406,
+      "comment": "开关：创建项目后是否自动生成大纲"
+    },
+    "USE_SYNTHETIC_FALLBACK_OUTLINE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 407,
+      "comment": "开关：是否使用合成回退大纲"
+    },
+    "USE_ONLY_AI_INTENT": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 408,
+      "comment": "开关：是否仅使用 AI 进行意图识别"
+    },
+    "QUALITY_CHECK_TEMPERATURE": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.45,
+      "line": 409,
+      "comment": "参数：质量检查时的 LLM 温度"
+    },
+    "HEALTH_CHECK_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 1800,
+      "line": 410,
+      "comment": "参数：健康检查超时时间（秒）"
+    },
+    "ENABLE_THERMAL_PROTECTION": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 447,
+      "comment": "开关：热保护总闸"
+    },
+    "THERMAL_CAUTION_TEMP": {
+      "kind": "literal",
+      "type": "float",
+      "value": 64.0,
+      "line": 448,
+      "comment": "℃：预警阈值（.env 覆盖为 72.0）"
+    },
+    "THERMAL_THROTTLE_TEMP": {
+      "kind": "literal",
+      "type": "float",
+      "value": 78.0,
+      "line": 449,
+      "comment": "℃：降频阈值（.env 覆盖为 85.0）"
+    },
+    "THERMAL_CRITICAL_TEMP": {
+      "kind": "literal",
+      "type": "float",
+      "value": 90.0,
+      "line": 450,
+      "comment": "℃：熔断阈值（.env 覆盖为 100.0）"
+    },
+    "THERMAL_RECOVERY_TEMP": {
+      "kind": "literal",
+      "type": "float",
+      "value": 60.0,
+      "line": 451,
+      "comment": "℃：恢复阈值（.env 覆盖为 68.0）"
+    },
+    "THERMAL_CHECK_INTERVAL": {
+      "kind": "literal",
+      "type": "float",
+      "value": 5.0,
+      "line": 452,
+      "comment": "秒：温度检查间隔"
+    },
+    "AUTO_PLUGIN_APPROVAL_REQUIRED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 455,
+      "comment": "自动插件需审批（self_evolution_engine）"
+    },
+    "AUTO_PLUGIN_DRAFT_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 456,
+      "comment": "自动插件草稿生成开关"
+    },
+    "DOMESTIC_WEB_SEARCH_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 457,
+      "comment": "国内网络检索开关"
+    },
+    "DOWNSTREAM_COMPAT_PATCH_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 458,
+      "comment": "下游兼容补丁开关（novel_revision_manager）"
+    },
+    "LLM_ACTION_DETECTION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 459,
+      "comment": "LLM 行为检测开关"
+    },
+    "LLM_EMOTION_DETECTION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 460,
+      "comment": "LLM 情感检测开关"
+    },
+    "LLM_GENERAL_LEARNING_STEP_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 461,
+      "comment": "LLM 通用学习步开关"
+    },
+    "MEDIA_DRAFT_GENERATION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 462,
+      "comment": "媒体草稿生成开关"
+    },
+    "OUTLINE_REVISION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 463,
+      "comment": "大纲修订开关"
+    },
+    "PLUGIN_SECURITY_SCAN_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 464,
+      "comment": "插件安全扫描开关"
+    },
+    "REVISION_SNAPSHOT_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 465,
+      "comment": "修订快照开关"
+    },
+    "SELF_EVOLUTION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 466,
+      "comment": "自进化引擎总开关"
+    },
+    "SETTING_REVISION_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 467,
+      "comment": "设定修订开关"
+    },
+    "VECTOR_MEMORY_LLM_RERANK_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 468,
+      "comment": "向量记忆 LLM 重排开关"
+    },
+    "PROJECT_PREFIX_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 469,
+      "comment": "项目路径前缀开关（意图默认关，project_path_manager）"
+    },
+    "ENABLE_COHERENCE_AUDIT": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 470,
+      "comment": "连贯性审计调度开关（coherence_audit_scheduler；与 ENABLE_CHECKPOINT 并列，关闭时零开销）"
+    },
+    "CHAPTER_GEN_MAX_ATTEMPTS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 473,
+      "comment": "章节生成最大重试次数"
+    },
+    "CHAT_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 120,
+      "line": 474,
+      "comment": "秒：单次 LLM 对话超时"
+    },
+    "HEAVY_OP_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 300,
+      "line": 475,
+      "comment": "秒：重型操作超时"
+    },
+    "INTENT_CLASSIFY_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 30,
+      "line": 506,
+      "comment": "秒：三引擎意图分类专用超时（不复用 REQUEST_TIMEOUT=6000）"
+    },
+    "CHAT_RESPONSE_BUDGET": {
+      "kind": "literal",
+      "type": "int",
+      "value": 180,
+      "line": 507,
+      "comment": "秒：chat 含重试与冷却的总预算（超出即降级并告知）"
+    },
+    "ASK_AI_TOTAL_BUDGET": {
+      "kind": "literal",
+      "type": "int",
+      "value": 300,
+      "line": 508,
+      "comment": "秒：ask_ai 端到端墙钟预算（超预算降级并明确告知用户）"
+    },
+    "DISALLOWED_INTENT_DECAY": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.15,
+      "line": 509,
+      "comment": "白名单外意图降权系数（R5：保留观测通道，不置 0）"
+    },
+    "INTENT_ORCHESTRATOR_ENABLED": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 511,
+      "comment": "总开关；关闭=与旧三引擎链路逐位等价"
+    },
+    "INTENT_ORCHESTRATOR_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 15,
+      "line": 512,
+      "comment": "秒：单次前置编排 LLM 往返上限（≤ INTENT_CLASSIFY_TIMEOUT=30）"
+    },
+    "INTENT_ORCHESTRATOR_MIN_CONFIDENCE": {
+      "kind": "literal",
+      "type": "float",
+      "value": 0.6,
+      "line": 513,
+      "comment": "编排结果置信度回退阈值（低于即丢弃、走空 hint）"
+    },
+    "INTENT_ORCHESTRATOR_MIN_CHARS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 12,
+      "line": 514,
+      "comment": "选择性触发长度阈值（短于此跳过编排，省一次本地往返）"
+    },
+    "MAX_THINKING_LOG_ENTRIES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 500,
+      "line": 476,
+      "comment": "思考日志条数上限（防无限增长）"
+    },
+    "POWER_OUTLINE_TIER": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 477,
+      "comment": "强力大纲层级"
+    },
+    "POWER_SETTING_CARD_DEPTH": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 478,
+      "comment": "设定卡片分类深度（setting_card_manager；缺失时治理兜底 None 会致 _card_depth>=2 崩溃）"
+    },
+    "POWER_INSPECT_DEPTH": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 479,
+      "comment": "质检深度挡位: 1=最低限度, 2=均衡, 3=完整（缺失时治理返回None会致>=比较崩溃）"
+    },
+    "SELF_EVOLUTION_MAX_PAGES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 6,
+      "line": 480,
+      "comment": "自进化单轮最大页数"
+    },
+    "SELF_EVOLUTION_MAX_QUERIES": {
+      "kind": "literal",
+      "type": "int",
+      "value": 3,
+      "line": 481,
+      "comment": "自进化单轮最大查询数"
+    },
+    "SETTING_EXTRACTION_HISTORY_LIMIT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 80,
+      "line": 482,
+      "comment": "设定抽取历史条数上限"
+    },
+    "TOKEN_MAX_CONTEXT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 12000,
+      "line": 483,
+      "comment": "上下文 token 上限"
+    },
+    "TOKEN_MAX_OUTPUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 12000,
+      "line": 484,
+      "comment": "输出 token 上限"
+    },
+    "PRECOND_FLAG": {
+      "kind": "literal",
+      "type": "str",
+      "value": "precond_ready.flag",
+      "line": 487,
+      "comment": "前置条件就绪标志文件名（过去误回退为 \".\"）"
+    },
+    "PROJECT_PREFIX_FORMAT": {
+      "kind": "literal",
+      "type": "str",
+      "value": "{pid}",
+      "line": 488,
+      "comment": "项目路径前缀格式"
+    },
+    "QUALITY_PROFILE": {
+      "kind": "literal",
+      "type": "str",
+      "value": "",
+      "line": 489,
+      "comment": "质量档案名（空=默认档案）"
+    },
+    "LLM_PROVIDER": {
+      "kind": "literal",
+      "type": "str",
+      "value": "openai_compat",
+      "line": 534,
+      "comment": "默认走云端 OpenAI 兼容 API（DeepSeek）；本地 local_gguf 保留为可切换备选"
+    },
+    "OPENAI_COMPATIBLE_MODEL": {
+      "kind": "literal",
+      "type": "str",
+      "value": "deepseek-chat",
+      "line": 535,
+      "comment": "默认云模型（DeepSeek；.env 可覆盖；空=未启用云模型）"
+    },
+    "OPENAI_API_KEY": {
+      "kind": "literal",
+      "type": "str",
+      "value": "",
+      "line": 498,
+      "comment": "OpenAI / DeepSeek / Moonshot 等兼容服务 API Key（空=未配置）"
+    },
+    "OPENAI_BASE_URL": {
+      "kind": "literal",
+      "type": "str",
+      "value": "https://api.deepseek.com/v1",
+      "line": 538,
+      "comment": "默认兼容服务地址（DeepSeek；自动拼 /chat/completions；.env 可覆盖）"
+    },
+    "OPENAI_COMPATIBLE_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 120,
+      "line": 500,
+      "comment": "云端调用超时秒数"
+    },
+    "LOCAL_LLM_MODEL": {
+      "kind": "literal",
+      "type": "str",
+      "value": "",
+      "line": 502,
+      "comment": "模型名（Ollama 模型库中的名字，如 gemma4:latest；空=用 MODEL_NAME）"
+    },
+    "LOCAL_LLM_PORT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 0,
+      "line": 503,
+      "comment": "本地服务端口（0=自动选空闲端口）"
+    },
+    "LOCAL_GGUF_MODEL_PATH": {
+      "kind": "literal",
+      "type": "str",
+      "value": "",
+      "line": 505,
+      "comment": "GGUF 模型文件绝对路径（Ollama blobs/ 下的 sha256 文件也是 GGUF，可直接用）"
+    },
+    "LOCAL_GGUF_N_CTX": {
+      "kind": "literal",
+      "type": "int",
+      "value": 8192,
+      "line": 506,
+      "comment": "上下文窗口大小"
+    },
+    "LOCAL_GGUF_N_GPU_LAYERS": {
+      "kind": "literal",
+      "type": "int",
+      "value": -1,
+      "line": 507,
+      "comment": "GPU 卸载层数（-1=全部，0=纯 CPU）"
+    },
+    "LOCAL_GGUF_N_BATCH": {
+      "kind": "literal",
+      "type": "int",
+      "value": 512,
+      "line": 508,
+      "comment": "批处理大小"
+    },
+    "LOCAL_GGUF_VERBOSE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 509,
+      "comment": "llama.cpp 详细日志输出"
+    },
+    "LOCAL_GGUF_CHAT_FORMAT": {
+      "kind": "literal",
+      "type": "str",
+      "value": "auto",
+      "line": 538,
+      "comment": "对话模板（auto=按 GGUF 架构自动推断；或显式 chatml/llama-3/gemma/...）（toolset_ext_20261012 补录，原漏同步）"
+    },
+    "LOCAL_GGUF_COMPAT_ROUTE": {
+      "kind": "literal",
+      "type": "bool",
+      "value": false,
+      "line": 539,
+      "comment": "【硬规则·20261013】完全摆脱 Ollama：禁止任何回落/路由到 Ollama 进程（默认关闭；加载失败=显式报错，不静默降级）"
+    },
+    "OLLAMA_DISABLE_THINKING": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 540,
+      "comment": "compat_20261012：Ollama 请求显式 think=false（推理模型思考通道致中文 content 恒空）"
+    },
+    "LOCAL_OPENAI_AUTOSTART": {
+      "kind": "literal",
+      "type": "bool",
+      "value": true,
+      "line": 545,
+      "comment": "回环端点不可达时自动拉起（False=仅报错，不自动起）"
+    },
+    "LOCAL_OPENAI_PYTHON": {
+      "kind": "literal",
+      "type": "str",
+      "value": "",
+      "line": 546,
+      "comment": "拉起所用解释器（空=自动探测 .runtime/python311_full/python.exe）"
+    },
+    "LOCAL_OPENAI_N_CTX": {
+      "kind": "literal",
+      "type": "int",
+      "value": 16384,
+      "line": 547,
+      "comment": "端点上下文窗口"
+    },
+    "LOCAL_OPENAI_THREADS": {
+      "kind": "literal",
+      "type": "int",
+      "value": 4,
+      "line": 548,
+      "comment": "CPU 线程数（低发热优先）"
+    },
+    "LOCAL_OPENAI_GPU_LAYERS": {
+      "kind": "literal",
+      "type": "int",
+      "value": -1,
+      "line": 549,
+      "comment": "GPU 卸载层数（-1=全部卸载到 Vulkan GPU；0=纯 CPU）"
+    },
+    "LOCAL_OPENAI_MAX_TOKENS_CAP": {
+      "kind": "literal",
+      "type": "int",
+      "value": 4096,
+      "line": 550,
+      "comment": "单次输出 token 上限（服务端安全阀，控温/防跑飞）"
+    },
+    "LOCAL_OPENAI_CHAT_FORMAT": {
+      "kind": "literal",
+      "type": "str",
+      "value": "auto",
+      "line": 551,
+      "comment": "对话模板（auto=按 GGUF 架构自动推断；或显式 chatml/llama-3/gemma/...；空=GGUF 内嵌模板）"
+    },
+    "LOCAL_OPENAI_CHAT_TEMPLATE_FILE": {
+      "kind": "literal",
+      "type": "str",
+      "value": "",
+      "line": 552,
+      "comment": "外部 Jinja 模板文件（优先级最高，如 Ollama 的 template blob）"
+    },
+    "LOCAL_OPENAI_START_TIMEOUT": {
+      "kind": "literal",
+      "type": "int",
+      "value": 180,
+      "line": 553,
+      "comment": "端点就绪等待上限（秒；首次加载 GGUF 较慢）"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# 模块卡 · core/file_backup
+
+> 源: `core/file_backup.py` · 267 行 · 卡生成于 mtime 1791907635
+> 职责: （无 docstring，待补）
+
+## 入口符号（行号定位用，禁止整读源码）
+- class `FileBackupManager` L14
+
+## 调用方（谁 import 它）
+- ai_controller
+- startup_scanner
+
+## 它依赖的 core 模块
+- config
+- log_compat
+- safe_exceptions
+
+## 读取的配置键
+- （无）
+
+## 相关测试
+- （无，新增功能须补）

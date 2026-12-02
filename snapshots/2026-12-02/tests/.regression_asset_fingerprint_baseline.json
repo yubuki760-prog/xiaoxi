@@ -1,0 +1,1293 @@
+{
+  "contract_version": "1.0",
+  "created_at": "2026-12-03T04:07:06.766870",
+  "tests_dir": "tests",
+  "anchor_file": "tools/run_regression_gate.py",
+  "file_count": 126,
+  "fingerprints": {
+    "tests/conftest.py": {
+      "file_name": "tests/conftest.py",
+      "size": 11664,
+      "line_count": 231,
+      "md5": "288622ec3b1480f93f77c2d678617207",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 8,
+      "last_modified": 1792075987.6224737
+    },
+    "tests/test_a8_e0202_e0203_guards.py": {
+      "file_name": "tests/test_a8_e0202_e0203_guards.py",
+      "size": 4359,
+      "line_count": 105,
+      "md5": "d2defd40081a0092ac4b7392ffe0c34e",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 9,
+      "last_modified": 1792299890.615976
+    },
+    "tests/test_a8_e0203_init_defaults.py": {
+      "file_name": "tests/test_a8_e0203_init_defaults.py",
+      "size": 4971,
+      "line_count": 116,
+      "md5": "986fdd5169383a08a3d9c97b59a33c37",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 5,
+      "last_modified": 1792344269.0754943
+    },
+    "tests/test_a8_e0601_guards.py": {
+      "file_name": "tests/test_a8_e0601_guards.py",
+      "size": 11115,
+      "line_count": 278,
+      "md5": "8af248dd95c6cfb6a7f615ae4ab4838d",
+      "version_tags": [],
+      "class_count": 3,
+      "method_count": 22,
+      "last_modified": 1792298022.8097777
+    },
+    "tests/test_adapt_from_learning_wiring.py": {
+      "file_name": "tests/test_adapt_from_learning_wiring.py",
+      "size": 7767,
+      "line_count": 208,
+      "md5": "2607b2cb908568058d698a9bf0a25967",
+      "version_tags": [],
+      "class_count": 3,
+      "method_count": 15,
+      "last_modified": 1791751474.2807486
+    },
+    "tests/test_ai_cliche_terms_single_source.py": {
+      "file_name": "tests/test_ai_cliche_terms_single_source.py",
+      "size": 5161,
+      "line_count": 121,
+      "md5": "e8da3a51ffd00d4f1a0f82c1903fddbd",
+      "version_tags": [],
+      "class_count": 4,
+      "method_count": 9,
+      "last_modified": 1791751473.6485353
+    },
+    "tests/test_ai_controller_arc_routing.py": {
+      "file_name": "tests/test_ai_controller_arc_routing.py",
+      "size": 15207,
+      "line_count": 335,
+      "md5": "737fc40bdeb4640ea3f518f3574c3f89",
+      "version_tags": [
+        "V21.0"
+      ],
+      "class_count": 1,
+      "method_count": 14,
+      "last_modified": 1796238337.3872068
+    },
+    "tests/test_ai_controller_capability_routing.py": {
+      "file_name": "tests/test_ai_controller_capability_routing.py",
+      "size": 8834,
+      "line_count": 195,
+      "md5": "f8738256aec7b50dd0652e782d5e82fb",
+      "version_tags": [],
+      "class_count": 3,
+      "method_count": 16,
+      "last_modified": 1791122573.1145768
+    },
+    "tests/test_ai_self_upgrade_phantom_getters.py": {
+      "file_name": "tests/test_ai_self_upgrade_phantom_getters.py",
+      "size": 7337,
+      "line_count": 160,
+      "md5": "3c5083b26969510019130a6a87b70be1",
+      "version_tags": [
+        "V7.10",
+        "V7.14"
+      ],
+      "class_count": 3,
+      "method_count": 8,
+      "last_modified": 1791751474.4033072
+    },
+    "tests/test_ai_self_upgrade_unbound_paths.py": {
+      "file_name": "tests/test_ai_self_upgrade_unbound_paths.py",
+      "size": 3771,
+      "line_count": 83,
+      "md5": "0c5b2c7e0798fe7229d5ff44160b33b7",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 8,
+      "last_modified": 1796101715.722236
+    },
+    "tests/test_arc_range_guard.py": {
+      "file_name": "tests/test_arc_range_guard.py",
+      "size": 3614,
+      "line_count": 78,
+      "md5": "4cd074de2101c08e731d4e8955918ae9",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 7,
+      "last_modified": 1796238233.2532895
+    },
+    "tests/test_bugfix_3contracts.py": {
+      "file_name": "tests/test_bugfix_3contracts.py",
+      "size": 4504,
+      "line_count": 112,
+      "md5": "d7c860a24d2e641e7efd05c4618edd9a",
+      "version_tags": [],
+      "class_count": 4,
+      "method_count": 11,
+      "last_modified": 1796190793.875126
+    },
+    "tests/test_c1_atomic_write_json_dry.py": {
+      "file_name": "tests/test_c1_atomic_write_json_dry.py",
+      "size": 20322,
+      "line_count": 512,
+      "md5": "939ba6147334f9fd8e9dbc4ae08f9cc4",
+      "version_tags": [
+        "V19.5"
+      ],
+      "class_count": 6,
+      "method_count": 52,
+      "last_modified": 1792326883.073296
+    },
+    "tests/test_c1_b2c_migration_sites.py": {
+      "file_name": "tests/test_c1_b2c_migration_sites.py",
+      "size": 13163,
+      "line_count": 307,
+      "md5": "716ff6be3c738f973ca77d3274b1b3e0",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 16,
+      "last_modified": 1792397074.271136
+    },
+    "tests/test_c2_quality_no_fallback.py": {
+      "file_name": "tests/test_c2_quality_no_fallback.py",
+      "size": 4942,
+      "line_count": 93,
+      "md5": "c9ada852cc3e1d4d5e8dc0bba62e8d66",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 8,
+      "last_modified": 1791848743.0622072
+    },
+    "tests/test_call_model_options_bridge.py": {
+      "file_name": "tests/test_call_model_options_bridge.py",
+      "size": 3364,
+      "line_count": 88,
+      "md5": "185e44d930b732b44fd3c93af800447d",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 7,
+      "last_modified": 1796229177.78629
+    },
+    "tests/test_card_processor_wiring.py": {
+      "file_name": "tests/test_card_processor_wiring.py",
+      "size": 3094,
+      "line_count": 81,
+      "md5": "28729008efcd21b62b74ed97f5296c4b",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 6,
+      "last_modified": 1791751474.962343
+    },
+    "tests/test_chapter_persistence_live_path.py": {
+      "file_name": "tests/test_chapter_persistence_live_path.py",
+      "size": 6805,
+      "line_count": 156,
+      "md5": "a8c7f3d32bb998ccc9f5beceaf17ea65",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 7,
+      "last_modified": 1796211083.1697717
+    },
+    "tests/test_coherence_audit_fingerprint_wiring.py": {
+      "file_name": "tests/test_coherence_audit_fingerprint_wiring.py",
+      "size": 4597,
+      "line_count": 115,
+      "md5": "a4a446537429ec8b67e783b9c9a60ae5",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 5,
+      "last_modified": 1791751474.384579
+    },
+    "tests/test_coherence_audit_quality_wiring.py": {
+      "file_name": "tests/test_coherence_audit_quality_wiring.py",
+      "size": 3188,
+      "line_count": 92,
+      "md5": "c4b36fd0b152cd6aa6339f0984e482aa",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 8,
+      "last_modified": 1791751474.9160688
+    },
+    "tests/test_colloquial_number_extraction.py": {
+      "file_name": "tests/test_colloquial_number_extraction.py",
+      "size": 4080,
+      "line_count": 89,
+      "md5": "1bb79cfdac2af5cec6572121ebe58a14",
+      "version_tags": [],
+      "class_count": 3,
+      "method_count": 11,
+      "last_modified": 1796235056.1120327
+    },
+    "tests/test_core_fortress_snapshot.py": {
+      "file_name": "tests/test_core_fortress_snapshot.py",
+      "size": 2674,
+      "line_count": 65,
+      "md5": "3cffc43c02e5ca49caa53aed9d4e6fa3",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 4,
+      "last_modified": 1792011769.130704
+    },
+    "tests/test_core_public_api.py": {
+      "file_name": "tests/test_core_public_api.py",
+      "size": 2777,
+      "line_count": 69,
+      "md5": "87c0b871989611d2935280d2bb805e49",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 5,
+      "last_modified": 1792219130.1362956
+    },
+    "tests/test_cross_step_compatibility_matrix.py": {
+      "file_name": "tests/test_cross_step_compatibility_matrix.py",
+      "size": 11487,
+      "line_count": 269,
+      "md5": "2f10a6041def374d1bc9d9ee5157e279",
+      "version_tags": [
+        "V17.0",
+        "V8.0"
+      ],
+      "class_count": 0,
+      "method_count": 11,
+      "last_modified": 1791751473.861221
+    },
+    "tests/test_doubao_audit_log_phantom.py": {
+      "file_name": "tests/test_doubao_audit_log_phantom.py",
+      "size": 1684,
+      "line_count": 42,
+      "md5": "7f5916747de7abf227c2b7ed6b86838d",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791449477.514139
+    },
+    "tests/test_doubao_engine_initializer_phantom.py": {
+      "file_name": "tests/test_doubao_engine_initializer_phantom.py",
+      "size": 1173,
+      "line_count": 23,
+      "md5": "f28a1227923f6dcbd7a69100de9df910",
+      "version_tags": [
+        "V8.0"
+      ],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791450501.883075
+    },
+    "tests/test_doubao_git_snapshot_log_callback.py": {
+      "file_name": "tests/test_doubao_git_snapshot_log_callback.py",
+      "size": 1918,
+      "line_count": 44,
+      "md5": "97cfb87832c95ab45c3a151d51e472ea",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791751473.729026
+    },
+    "tests/test_doubao_healing_snapshot_checks_phantom.py": {
+      "file_name": "tests/test_doubao_healing_snapshot_checks_phantom.py",
+      "size": 1606,
+      "line_count": 34,
+      "md5": "efc000b038b8794cac344c1ae48c56e0",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 2,
+      "last_modified": 1791451639.3325813
+    },
+    "tests/test_doubao_personality_deep_copy_phantom.py": {
+      "file_name": "tests/test_doubao_personality_deep_copy_phantom.py",
+      "size": 1429,
+      "line_count": 32,
+      "md5": "4e91da0c2ebd5f8d9b65b6a043882bd9",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791452083.841343
+    },
+    "tests/test_doubao_reader_opt_log_phantom.py": {
+      "file_name": "tests/test_doubao_reader_opt_log_phantom.py",
+      "size": 1732,
+      "line_count": 28,
+      "md5": "1c88390ca2781b136ab2e3f85079bc13",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791754484.7613542
+    },
+    "tests/test_doubao_stock_anomaly_history_phantom.py": {
+      "file_name": "tests/test_doubao_stock_anomaly_history_phantom.py",
+      "size": 2201,
+      "line_count": 44,
+      "md5": "011c27908b0294162288f4d0239dcf74",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791451119.768071
+    },
+    "tests/test_doubao_stock_conf_phantom.py": {
+      "file_name": "tests/test_doubao_stock_conf_phantom.py",
+      "size": 2167,
+      "line_count": 48,
+      "md5": "b34e89bef97c36dda194ffe1b5958f2b",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 3,
+      "last_modified": 1791751474.52939
+    },
+    "tests/test_doubao_stock_timeframe_cache_phantom.py": {
+      "file_name": "tests/test_doubao_stock_timeframe_cache_phantom.py",
+      "size": 2282,
+      "line_count": 44,
+      "md5": "889c274c795653cd7e2e85434386f26a",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791450957.3637264
+    },
+    "tests/test_doubao_sys_health_log_phantom.py": {
+      "file_name": "tests/test_doubao_sys_health_log_phantom.py",
+      "size": 1078,
+      "line_count": 27,
+      "md5": "842d10e1976054747dfe596c4dfefbc0",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791455082.406318
+    },
+    "tests/test_doubao_validate_outline_phantom.py": {
+      "file_name": "tests/test_doubao_validate_outline_phantom.py",
+      "size": 1684,
+      "line_count": 32,
+      "md5": "ebd8025829f3f11e42522cd6e54ee3b8",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1791452717.2986732
+    },
+    "tests/test_dynamic_core_protection_category_rules.py": {
+      "file_name": "tests/test_dynamic_core_protection_category_rules.py",
+      "size": 6029,
+      "line_count": 134,
+      "md5": "7617b538e481f5200153f53e9a9fbe7d",
+      "version_tags": [],
+      "class_count": 4,
+      "method_count": 8,
+      "last_modified": 1791751474.100583
+    },
+    "tests/test_e10_usage.py": {
+      "file_name": "tests/test_e10_usage.py",
+      "size": 5906,
+      "line_count": 141,
+      "md5": "25923c7f3970efd55823f0859bac5723",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 9,
+      "last_modified": 1791751474.9755163
+    },
+    "tests/test_e4_provider_alias.py": {
+      "file_name": "tests/test_e4_provider_alias.py",
+      "size": 4841,
+      "line_count": 111,
+      "md5": "53dd1994f99538ba707f5bfc568bcca2",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 11,
+      "last_modified": 1791751474.0392656
+    },
+    "tests/test_e9_config_writer.py": {
+      "file_name": "tests/test_e9_config_writer.py",
+      "size": 6168,
+      "line_count": 154,
+      "md5": "616f83aa5b338d853ca36db895c71969",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 17,
+      "last_modified": 1791751474.8623579
+    },
+    "tests/test_event_bus_unification.py": {
+      "file_name": "tests/test_event_bus_unification.py",
+      "size": 4538,
+      "line_count": 121,
+      "md5": "a9f93c3bb8c04062e320f2b408ba0a31",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1791751474.1187
+    },
+    "tests/test_extreme_boundary_stress.py": {
+      "file_name": "tests/test_extreme_boundary_stress.py",
+      "size": 16879,
+      "line_count": 374,
+      "md5": "47f2060f0aeff7581a71acf86c5352cc",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 15,
+      "last_modified": 1792330277.0306673
+    },
+    "tests/test_full_feature_implementation_matrix.py": {
+      "file_name": "tests/test_full_feature_implementation_matrix.py",
+      "size": 24268,
+      "line_count": 563,
+      "md5": "bf2ddd55a34a31d324468537b5bcdc53",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 12,
+      "last_modified": 1791469686.4300709
+    },
+    "tests/test_generate_chapter_result_contract.py": {
+      "file_name": "tests/test_generate_chapter_result_contract.py",
+      "size": 5133,
+      "line_count": 99,
+      "md5": "c451a3053b43141f6a9cd42f3897212d",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1791751475.076997
+    },
+    "tests/test_genre_awareness_wiring.py": {
+      "file_name": "tests/test_genre_awareness_wiring.py",
+      "size": 2168,
+      "line_count": 50,
+      "md5": "9d44e945eb8a1977911732e8a1ba3a61",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1791751474.3574202
+    },
+    "tests/test_genre_fallback_volume_plan.py": {
+      "file_name": "tests/test_genre_fallback_volume_plan.py",
+      "size": 2277,
+      "line_count": 57,
+      "md5": "1e2d4e5961f3f1da0534e3caf334e4bc",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1796215066.6571724
+    },
+    "tests/test_genre_soften_p1.py": {
+      "file_name": "tests/test_genre_soften_p1.py",
+      "size": 11417,
+      "line_count": 240,
+      "md5": "2190811bea84938212b224c3576b1cf4",
+      "version_tags": [],
+      "class_count": 6,
+      "method_count": 22,
+      "last_modified": 1796220512.9016247
+    },
+    "tests/test_genre_soften_p2.py": {
+      "file_name": "tests/test_genre_soften_p2.py",
+      "size": 5902,
+      "line_count": 137,
+      "md5": "8fb7689dedb444c6a15b86e89b8071d6",
+      "version_tags": [],
+      "class_count": 5,
+      "method_count": 16,
+      "last_modified": 1796222557.414631
+    },
+    "tests/test_genre_soften_p3.py": {
+      "file_name": "tests/test_genre_soften_p3.py",
+      "size": 6279,
+      "line_count": 122,
+      "md5": "2a6586db489209e47c4483c2343bc8ce",
+      "version_tags": [],
+      "class_count": 4,
+      "method_count": 9,
+      "last_modified": 1796223568.7457569
+    },
+    "tests/test_genre_soften_p4.py": {
+      "file_name": "tests/test_genre_soften_p4.py",
+      "size": 5362,
+      "line_count": 112,
+      "md5": "4c56d1f15dc5638ef34eefd6a9596079",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 9,
+      "last_modified": 1796226015.3948426
+    },
+    "tests/test_get_task_by_project_wiring.py": {
+      "file_name": "tests/test_get_task_by_project_wiring.py",
+      "size": 9373,
+      "line_count": 184,
+      "md5": "41447b71957961d8e8d5fdd359c635cb",
+      "version_tags": [],
+      "class_count": 3,
+      "method_count": 13,
+      "last_modified": 1791751474.5662887
+    },
+    "tests/test_health_check_fix_plan_wiring.py": {
+      "file_name": "tests/test_health_check_fix_plan_wiring.py",
+      "size": 4437,
+      "line_count": 106,
+      "md5": "2870fac4bc6ddf5ed780802782246a1f",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 8,
+      "last_modified": 1791751473.7986524
+    },
+    "tests/test_historical_regression_mutex_matrix.py": {
+      "file_name": "tests/test_historical_regression_mutex_matrix.py",
+      "size": 42814,
+      "line_count": 859,
+      "md5": "7928a5fd7b1b3663bbb1025cebe29cf5",
+      "version_tags": [
+        "V1.39"
+      ],
+      "class_count": 6,
+      "method_count": 27,
+      "last_modified": 1792330810.23419
+    },
+    "tests/test_import_cycles.py": {
+      "file_name": "tests/test_import_cycles.py",
+      "size": 4173,
+      "line_count": 96,
+      "md5": "0fd3481727017e25f7c7ed874689ecd2",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 7,
+      "last_modified": 1792245665.4768305
+    },
+    "tests/test_intent_evaluation_no_project.py": {
+      "file_name": "tests/test_intent_evaluation_no_project.py",
+      "size": 7565,
+      "line_count": 173,
+      "md5": "d3a9da0b8941f9dc337a323007a6e7d8",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 20,
+      "last_modified": 1792350842.400339
+    },
+    "tests/test_intent_nonimperative_guard.py": {
+      "file_name": "tests/test_intent_nonimperative_guard.py",
+      "size": 2648,
+      "line_count": 60,
+      "md5": "7aea53e833d1e85703e546d1e1f38e90",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1792346639.3907263
+    },
+    "tests/test_json_schema_response_format.py": {
+      "file_name": "tests/test_json_schema_response_format.py",
+      "size": 7777,
+      "line_count": 175,
+      "md5": "3f07bb27e7b69167ef9f5509a7836dcf",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 12,
+      "last_modified": 1791839938.5701559
+    },
+    "tests/test_llm_cascade.py": {
+      "file_name": "tests/test_llm_cascade.py",
+      "size": 12476,
+      "line_count": 354,
+      "md5": "a38376e94a6f7bdaa09f4c9bf3873549",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 24,
+      "last_modified": 1796050320.844084
+    },
+    "tests/test_llm_default_model_by_provider.py": {
+      "file_name": "tests/test_llm_default_model_by_provider.py",
+      "size": 3604,
+      "line_count": 96,
+      "md5": "3e1c18c5cf3e8a19163b3276f15cc01c",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 10,
+      "last_modified": 1796212376.6498556
+    },
+    "tests/test_local_gguf_thinking_channel.py": {
+      "file_name": "tests/test_local_gguf_thinking_channel.py",
+      "size": 1474,
+      "line_count": 42,
+      "md5": "1430453c5dc1498bdf9c08f4aff6fe68",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 2,
+      "last_modified": 1791829388.2046597
+    },
+    "tests/test_memory_chain_repair.py": {
+      "file_name": "tests/test_memory_chain_repair.py",
+      "size": 83363,
+      "line_count": 1691,
+      "md5": "3f457a2eafd8459b394e3e55906ddfaf",
+      "version_tags": [],
+      "class_count": 6,
+      "method_count": 50,
+      "last_modified": 1792077353.8742707
+    },
+    "tests/test_model_connection_dialog.py": {
+      "file_name": "tests/test_model_connection_dialog.py",
+      "size": 14388,
+      "line_count": 325,
+      "md5": "6ef4d8bd7e1a0e5401ff6b6ca4f6f5e6",
+      "version_tags": [],
+      "class_count": 8,
+      "method_count": 31,
+      "last_modified": 1792011358.2240672
+    },
+    "tests/test_no_duplicate_definitions.py": {
+      "file_name": "tests/test_no_duplicate_definitions.py",
+      "size": 4696,
+      "line_count": 101,
+      "md5": "8de49401371799d319670d1e1763ceaa",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1796102861.1100388
+    },
+    "tests/test_novel_platform_publish_plugin.py": {
+      "file_name": "tests/test_novel_platform_publish_plugin.py",
+      "size": 37713,
+      "line_count": 714,
+      "md5": "c2e8ab618969a466157bd8c91ace5c24",
+      "version_tags": [],
+      "class_count": 9,
+      "method_count": 30,
+      "last_modified": 1791751474.182521
+    },
+    "tests/test_on_demand_layout_contract.py": {
+      "file_name": "tests/test_on_demand_layout_contract.py",
+      "size": 11362,
+      "line_count": 248,
+      "md5": "3d422dd4b479cb80e3065a9ba9df5411",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 23,
+      "last_modified": 1796198557.215279
+    },
+    "tests/test_online_learning_router.py": {
+      "file_name": "tests/test_online_learning_router.py",
+      "size": 22814,
+      "line_count": 498,
+      "md5": "29c71d71f7083857647c80ade08cb87f",
+      "version_tags": [],
+      "class_count": 13,
+      "method_count": 30,
+      "last_modified": 1791469686.4130185
+    },
+    "tests/test_opening_api_disposition.py": {
+      "file_name": "tests/test_opening_api_disposition.py",
+      "size": 5373,
+      "line_count": 98,
+      "md5": "d7b7a2694380ad45ad2fec87dfaecd5e",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 8,
+      "last_modified": 1791372020.8863223
+    },
+    "tests/test_opening_chapter_integration.py": {
+      "file_name": "tests/test_opening_chapter_integration.py",
+      "size": 7806,
+      "line_count": 164,
+      "md5": "dbb917749d8a040055d285d92117b48a",
+      "version_tags": [
+        "V20.6"
+      ],
+      "class_count": 1,
+      "method_count": 13,
+      "last_modified": 1791543206.7408724
+    },
+    "tests/test_opening_fallback_marking.py": {
+      "file_name": "tests/test_opening_fallback_marking.py",
+      "size": 2335,
+      "line_count": 49,
+      "md5": "2f161b942b503e1154f0f4b7e54fb06a",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1791372020.9033287
+    },
+    "tests/test_opening_gate_weight.py": {
+      "file_name": "tests/test_opening_gate_weight.py",
+      "size": 10600,
+      "line_count": 248,
+      "md5": "39a18c091db15c210dce8d1cf37672d1",
+      "version_tags": [],
+      "class_count": 5,
+      "method_count": 14,
+      "last_modified": 1796201089.7773087
+    },
+    "tests/test_opening_rewrite_loop.py": {
+      "file_name": "tests/test_opening_rewrite_loop.py",
+      "size": 5514,
+      "line_count": 102,
+      "md5": "841e5804a5a214656894ef62ae7c0728",
+      "version_tags": [
+        "V20.7"
+      ],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1792076884.948117
+    },
+    "tests/test_opening_score_report.py": {
+      "file_name": "tests/test_opening_score_report.py",
+      "size": 3485,
+      "line_count": 78,
+      "md5": "fd0dfa4e3957a92eb47a9d28c8c08cae",
+      "version_tags": [],
+      "class_count": 3,
+      "method_count": 8,
+      "last_modified": 1791751474.3689404
+    },
+    "tests/test_opening_semantic_gate.py": {
+      "file_name": "tests/test_opening_semantic_gate.py",
+      "size": 2132,
+      "line_count": 41,
+      "md5": "6e715f082e240f450f5cf738e57b7e89",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 3,
+      "last_modified": 1791751473.9958978
+    },
+    "tests/test_opening_semantic_llm.py": {
+      "file_name": "tests/test_opening_semantic_llm.py",
+      "size": 11920,
+      "line_count": 279,
+      "md5": "3828ff6f9290a56ce79aa0ee301f0423",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 23,
+      "last_modified": 1791751474.2887511
+    },
+    "tests/test_opening_strategy_registration.py": {
+      "file_name": "tests/test_opening_strategy_registration.py",
+      "size": 3129,
+      "line_count": 70,
+      "md5": "b5b488be369056f7709a066e66f5e9f5",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 7,
+      "last_modified": 1791751474.5582876
+    },
+    "tests/test_opening_version_registry.py": {
+      "file_name": "tests/test_opening_version_registry.py",
+      "size": 7387,
+      "line_count": 162,
+      "md5": "23970eb1f8ff03a8adf24dd7ce47584c",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 8,
+      "last_modified": 1792399148.5918806
+    },
+    "tests/test_outline_circular_guard.py": {
+      "file_name": "tests/test_outline_circular_guard.py",
+      "size": 5474,
+      "line_count": 121,
+      "md5": "f35bfb1a3ef69a924b42b3645db61ae0",
+      "version_tags": [],
+      "class_count": 5,
+      "method_count": 9,
+      "last_modified": 1796203283.4455745
+    },
+    "tests/test_outline_empty_zombie_guard.py": {
+      "file_name": "tests/test_outline_empty_zombie_guard.py",
+      "size": 4140,
+      "line_count": 84,
+      "md5": "8959351b216d59fb0d78f2fda8e5e910",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 7,
+      "last_modified": 1796241765.2081084
+    },
+    "tests/test_outline_incremental_revision.py": {
+      "file_name": "tests/test_outline_incremental_revision.py",
+      "size": 4985,
+      "line_count": 108,
+      "md5": "26bd3214d0f0348a456ff0d7e1d378bb",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1792395723.5681217
+    },
+    "tests/test_p01b_none_guard.py": {
+      "file_name": "tests/test_p01b_none_guard.py",
+      "size": 3535,
+      "line_count": 100,
+      "md5": "71b594a6733441f64d030df46970fa94",
+      "version_tags": [],
+      "class_count": 4,
+      "method_count": 12,
+      "last_modified": 1792223595.830409
+    },
+    "tests/test_p03_exec_guard.py": {
+      "file_name": "tests/test_p03_exec_guard.py",
+      "size": 3100,
+      "line_count": 88,
+      "md5": "dc25b6a85c79d688a2743d16ff9854e4",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1792237232.936169
+    },
+    "tests/test_p1_ghost_imports.py": {
+      "file_name": "tests/test_p1_ghost_imports.py",
+      "size": 2786,
+      "line_count": 63,
+      "md5": "c5c033f08c416f88c875fe2a199cdc72",
+      "version_tags": [
+        "V1.39"
+      ],
+      "class_count": 0,
+      "method_count": 5,
+      "last_modified": 1792225263.1441176
+    },
+    "tests/test_p1b_ab_string_refs.py": {
+      "file_name": "tests/test_p1b_ab_string_refs.py",
+      "size": 3692,
+      "line_count": 73,
+      "md5": "edcae54d688ae1d7aa4afd035938a41c",
+      "version_tags": [
+        "V7.13"
+      ],
+      "class_count": 0,
+      "method_count": 7,
+      "last_modified": 1792228696.7871923
+    },
+    "tests/test_p1c_capability_bus_phantom_providers.py": {
+      "file_name": "tests/test_p1c_capability_bus_phantom_providers.py",
+      "size": 2950,
+      "line_count": 76,
+      "md5": "597d74ab358282df27baf2251134492c",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1792230863.674299
+    },
+    "tests/test_p1c_engine_specs_no_phantom.py": {
+      "file_name": "tests/test_p1c_engine_specs_no_phantom.py",
+      "size": 7106,
+      "line_count": 167,
+      "md5": "6248460be69fac1f717bfe8c0cf16bb6",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 7,
+      "last_modified": 1792235348.583237
+    },
+    "tests/test_p1c_health_monitor_phantom_map.py": {
+      "file_name": "tests/test_p1c_health_monitor_phantom_map.py",
+      "size": 2575,
+      "line_count": 60,
+      "md5": "cda118f982545899b06894e9c6dccf06",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 2,
+      "last_modified": 1792230237.2460368
+    },
+    "tests/test_p1c_tail_phantom_filenames.py": {
+      "file_name": "tests/test_p1c_tail_phantom_filenames.py",
+      "size": 3252,
+      "line_count": 79,
+      "md5": "3514ce7c6e30f9c0ad2fda1e0146ff47",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 3,
+      "last_modified": 1792236372.5972521
+    },
+    "tests/test_param_mapper_repeat_penalty.py": {
+      "file_name": "tests/test_param_mapper_repeat_penalty.py",
+      "size": 1888,
+      "line_count": 39,
+      "md5": "2482680a1661bf6d6ca70573ac1b1847",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 3,
+      "last_modified": 1791834907.2887304
+    },
+    "tests/test_personality_lock_reentrancy.py": {
+      "file_name": "tests/test_personality_lock_reentrancy.py",
+      "size": 2405,
+      "line_count": 64,
+      "md5": "8c53777a1068781c4ed7524243ec1b42",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 5,
+      "last_modified": 1796214169.8765302
+    },
+    "tests/test_plot_arc_flexibility.py": {
+      "file_name": "tests/test_plot_arc_flexibility.py",
+      "size": 20508,
+      "line_count": 388,
+      "md5": "e2fc631125b1a6dbe2e36cd222e222ba",
+      "version_tags": [
+        "V20.6"
+      ],
+      "class_count": 11,
+      "method_count": 32,
+      "last_modified": 1791844534.828972
+    },
+    "tests/test_plugin_autofix_architecture.py": {
+      "file_name": "tests/test_plugin_autofix_architecture.py",
+      "size": 21666,
+      "line_count": 492,
+      "md5": "5ecaf1fc5f71cf411a549429f4e012a4",
+      "version_tags": [],
+      "class_count": 7,
+      "method_count": 43,
+      "last_modified": 1791469686.3831348
+    },
+    "tests/test_project_guidance_pack.py": {
+      "file_name": "tests/test_project_guidance_pack.py",
+      "size": 6334,
+      "line_count": 128,
+      "md5": "0739e9a764d3004e0c036cadd5946806",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 9,
+      "last_modified": 1796225787.1454835
+    },
+    "tests/test_project_initial_files_dirs.py": {
+      "file_name": "tests/test_project_initial_files_dirs.py",
+      "size": 988,
+      "line_count": 24,
+      "md5": "7d2f85b6b984b969345ec65ae9e74d67",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1796204801.6340911
+    },
+    "tests/test_project_integrity_contract.py": {
+      "file_name": "tests/test_project_integrity_contract.py",
+      "size": 17131,
+      "line_count": 352,
+      "md5": "fb2092010eee4859e98c15e113657499",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 20,
+      "last_modified": 1796187173.8367815
+    },
+    "tests/test_project_plan_title_writeback.py": {
+      "file_name": "tests/test_project_plan_title_writeback.py",
+      "size": 4086,
+      "line_count": 98,
+      "md5": "bec9c5de3339672199a594d26fafe125",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 7,
+      "last_modified": 1796239107.4823034
+    },
+    "tests/test_prompt_template_render_contract.py": {
+      "file_name": "tests/test_prompt_template_render_contract.py",
+      "size": 4237,
+      "line_count": 97,
+      "md5": "5cdec83ebb1b1b2a5de6f70d5ff4be28",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1796196224.3456385
+    },
+    "tests/test_protagonist_name_cascade.py": {
+      "file_name": "tests/test_protagonist_name_cascade.py",
+      "size": 3349,
+      "line_count": 72,
+      "md5": "16bfe762e94f95ae8675dea9a5682835",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 6,
+      "last_modified": 1796214285.4450736
+    },
+    "tests/test_quality_inspection_exception_semantics.py": {
+      "file_name": "tests/test_quality_inspection_exception_semantics.py",
+      "size": 1870,
+      "line_count": 44,
+      "md5": "28132f148d1e1b7eed6d8ed3ebbe8b89",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 2,
+      "last_modified": 1796211037.6155572
+    },
+    "tests/test_quality_prompt_cliche_wiring.py": {
+      "file_name": "tests/test_quality_prompt_cliche_wiring.py",
+      "size": 2445,
+      "line_count": 59,
+      "md5": "42a5854492a818b4aa92a588d54b851c",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1791751475.0172627
+    },
+    "tests/test_r3_callable_fallback_fixes.py": {
+      "file_name": "tests/test_r3_callable_fallback_fixes.py",
+      "size": 4688,
+      "line_count": 124,
+      "md5": "35c8dc8ff9c8a610ae5ce0f783f5679c",
+      "version_tags": [],
+      "class_count": 4,
+      "method_count": 13,
+      "last_modified": 1796106700.364431
+    },
+    "tests/test_r3_conditional_unbound_fixes.py": {
+      "file_name": "tests/test_r3_conditional_unbound_fixes.py",
+      "size": 4441,
+      "line_count": 131,
+      "md5": "65a5055992b7bc6ac2d8e2bd730dc00a",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 10,
+      "last_modified": 1796103447.0960624
+    },
+    "tests/test_r3_param_arg_fixes.py": {
+      "file_name": "tests/test_r3_param_arg_fixes.py",
+      "size": 4459,
+      "line_count": 109,
+      "md5": "9079a6b36742e7f02c102ee3b1c564ca",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1796107897.741113
+    },
+    "tests/test_r4_char_stock_multi_source.py": {
+      "file_name": "tests/test_r4_char_stock_multi_source.py",
+      "size": 33780,
+      "line_count": 996,
+      "md5": "a95ece713d4ff239113e301671b311cc",
+      "version_tags": [],
+      "class_count": 8,
+      "method_count": 65,
+      "last_modified": 1796124970.5199063
+    },
+    "tests/test_reasoning_health_fix_plan.py": {
+      "file_name": "tests/test_reasoning_health_fix_plan.py",
+      "size": 3629,
+      "line_count": 95,
+      "md5": "92e2a554a72dafe04b7dbf9784aa0649",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 7,
+      "last_modified": 1791751474.1550272
+    },
+    "tests/test_reasoning_logs_path_source.py": {
+      "file_name": "tests/test_reasoning_logs_path_source.py",
+      "size": 3210,
+      "line_count": 63,
+      "md5": "84d75fe70fb50cb6e0d63466050982a7",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1796241042.7509406
+    },
+    "tests/test_reconciliation_outline_confirmation.py": {
+      "file_name": "tests/test_reconciliation_outline_confirmation.py",
+      "size": 17790,
+      "line_count": 399,
+      "md5": "130b6c9e975cf797ac4aa2fba0585571",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 15,
+      "last_modified": 1796241903.661979
+    },
+    "tests/test_record_successful_prompt_wiring.py": {
+      "file_name": "tests/test_record_successful_prompt_wiring.py",
+      "size": 5162,
+      "line_count": 111,
+      "md5": "17209745100582246a796803969a3d29",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 5,
+      "last_modified": 1791751474.1418252
+    },
+    "tests/test_risk_and_executor_integration_wiring.py": {
+      "file_name": "tests/test_risk_and_executor_integration_wiring.py",
+      "size": 21500,
+      "line_count": 495,
+      "md5": "2a81cbc3f2950bc9f0eba445353d291c",
+      "version_tags": [],
+      "class_count": 6,
+      "method_count": 24,
+      "last_modified": 1791751474.188625
+    },
+    "tests/test_runtime_guard_selftest.py": {
+      "file_name": "tests/test_runtime_guard_selftest.py",
+      "size": 8403,
+      "line_count": 142,
+      "md5": "3aaa7b8280a4c03034bff3c638670941",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 7,
+      "last_modified": 1792076001.6188002
+    },
+    "tests/test_runtime_patch_policy.py": {
+      "file_name": "tests/test_runtime_patch_policy.py",
+      "size": 3041,
+      "line_count": 84,
+      "md5": "d917b3e2bb002b613efd363df6ae4fa1",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 8,
+      "last_modified": 1791751754.9920263
+    },
+    "tests/test_self_patch_gate.py": {
+      "file_name": "tests/test_self_patch_gate.py",
+      "size": 5880,
+      "line_count": 150,
+      "md5": "bd20fcb11d1a4bfed79f214527a8f60a",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 13,
+      "last_modified": 1791752944.6358624
+    },
+    "tests/test_self_patch_gate_e2e.py": {
+      "file_name": "tests/test_self_patch_gate_e2e.py",
+      "size": 12748,
+      "line_count": 292,
+      "md5": "574495b535bef0e1d7165fe9d1cb8e50",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 12,
+      "last_modified": 1791759398.9331377
+    },
+    "tests/test_self_patch_gate_wiring.py": {
+      "file_name": "tests/test_self_patch_gate_wiring.py",
+      "size": 3004,
+      "line_count": 74,
+      "md5": "69ee0eda34c5793d1a0c4efc7f6a0669",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 7,
+      "last_modified": 1791753037.5173485
+    },
+    "tests/test_semantic_llm_envelope_contract.py": {
+      "file_name": "tests/test_semantic_llm_envelope_contract.py",
+      "size": 6465,
+      "line_count": 157,
+      "md5": "6ac64f708c385790af572eab649ab028",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 9,
+      "last_modified": 1791751474.3503072
+    },
+    "tests/test_semantic_prompt_hardening.py": {
+      "file_name": "tests/test_semantic_prompt_hardening.py",
+      "size": 4862,
+      "line_count": 112,
+      "md5": "1ccf4567027b18cf04bc297ce5541fdc",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 8,
+      "last_modified": 1791751473.6354299
+    },
+    "tests/test_singleton_mixin.py": {
+      "file_name": "tests/test_singleton_mixin.py",
+      "size": 3523,
+      "line_count": 133,
+      "md5": "e76402c4593de672ab4563565853e241",
+      "version_tags": [],
+      "class_count": 6,
+      "method_count": 16,
+      "last_modified": 1792337210.0436828
+    },
+    "tests/test_sixpiece_project_dir.py": {
+      "file_name": "tests/test_sixpiece_project_dir.py",
+      "size": 8122,
+      "line_count": 191,
+      "md5": "4abb30a3fa5ae37d18367765bce7d6af",
+      "version_tags": [],
+      "class_count": 6,
+      "method_count": 20,
+      "last_modified": 1796240516.2881377
+    },
+    "tests/test_smart_chapter_splitter_words.py": {
+      "file_name": "tests/test_smart_chapter_splitter_words.py",
+      "size": 3482,
+      "line_count": 71,
+      "md5": "53b91fcff474e98be8f99f651bde537c",
+      "version_tags": [],
+      "class_count": 3,
+      "method_count": 9,
+      "last_modified": 1796241163.5619695
+    },
+    "tests/test_stock_data_bus_factory_contract.py": {
+      "file_name": "tests/test_stock_data_bus_factory_contract.py",
+      "size": 5423,
+      "line_count": 135,
+      "md5": "6d08fced51666de47961233b188e9ff9",
+      "version_tags": [],
+      "class_count": 6,
+      "method_count": 12,
+      "last_modified": 1791751474.8911915
+    },
+    "tests/test_stock_news_llm_learning_unbound.py": {
+      "file_name": "tests/test_stock_news_llm_learning_unbound.py",
+      "size": 1532,
+      "line_count": 40,
+      "md5": "de41a8757debe9123f8bbe26a0413c37",
+      "version_tags": [],
+      "class_count": 2,
+      "method_count": 4,
+      "last_modified": 1796102194.5161426
+    },
+    "tests/test_temporary_rule_lifecycle.py": {
+      "file_name": "tests/test_temporary_rule_lifecycle.py",
+      "size": 6063,
+      "line_count": 139,
+      "md5": "1d13e7293c97412e9fd354c8376ed9b0",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 11,
+      "last_modified": 1796212801.2778897
+    },
+    "tests/test_thinking_log_signature.py": {
+      "file_name": "tests/test_thinking_log_signature.py",
+      "size": 2641,
+      "line_count": 65,
+      "md5": "1700a6bc7f198462aed73a97a0f1016d",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1796239487.5072942
+    },
+    "tests/test_title_genre_desc_wiring.py": {
+      "file_name": "tests/test_title_genre_desc_wiring.py",
+      "size": 2838,
+      "line_count": 70,
+      "md5": "8c711a879fe821286ee1762a47fc34e1",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 3,
+      "last_modified": 1791751474.843827
+    },
+    "tests/test_universal_bottom_lines.py": {
+      "file_name": "tests/test_universal_bottom_lines.py",
+      "size": 1811,
+      "line_count": 47,
+      "md5": "e3e4680f5bb8050009fa5353037edfe8",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 4,
+      "last_modified": 1796203689.2169247
+    },
+    "tests/test_volume_summary_fallback.py": {
+      "file_name": "tests/test_volume_summary_fallback.py",
+      "size": 1233,
+      "line_count": 31,
+      "md5": "99caced7679ac891d69a4690f8944243",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 1,
+      "last_modified": 1796210506.708433
+    },
+    "tests/test_writing_quality_tracker_wiring.py": {
+      "file_name": "tests/test_writing_quality_tracker_wiring.py",
+      "size": 3651,
+      "line_count": 82,
+      "md5": "f46268dfa2f15a9743a04a14a7e185b8",
+      "version_tags": [],
+      "class_count": 0,
+      "method_count": 3,
+      "last_modified": 1791751473.6696968
+    },
+    "tools/run_regression_gate.py": {
+      "file_name": "tools/run_regression_gate.py",
+      "size": 34014,
+      "line_count": 561,
+      "md5": "6f58794ea09805d48a07b16daf25e1a2",
+      "version_tags": [],
+      "class_count": 1,
+      "method_count": 6,
+      "last_modified": 1796241944.0455172
+    }
+  }
+}

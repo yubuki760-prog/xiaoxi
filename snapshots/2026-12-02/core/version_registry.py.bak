@@ -1,0 +1,830 @@
+# -*- coding: utf-8 -*-
+"""
+版本注册中心 - 版本 1.39.01
+======================
+所属层级: 1.39.00 版本管理层
+模块状态: stable
+创建日期: 2026-06-21
+更新原因: 统一管理系统版本信息，解决版本分散和不一致问题；
+         V1.39.01: 一个半月版本落后更新，统一6个17.0.0旧格式版本号为语义化格式
+更新摘要: 实现集中式版本注册和变更日志管理；V1.39.01完成全系统版本号统一迁移
+更新提示: 版本注册中心已启用，所有模块版本信息已统一至1.39.01
+兼容版本: 1.38.00, 1.38.01, 1.39.01
+
+筱溪写作系统 - 统一版本注册中心 1.39.01
+======================================
+核心功能：
+1. 统一管理所有模块的版本信息
+2. 记录每个版本的更新内容和更新提示
+3. 提供版本兼容性检查
+4. 支持版本查询和报告生成
+5. 为后续版本留下扩展空间
+
+设计原则：
+- 集中管理，分散引用——版本信息统一存储，各模块通过注册中心引用
+- 向后兼容——新版本不破坏旧版本的版本查询
+- 可扩展——支持未来新增模块的版本注册
+- 自文档化——版本信息包含更新原因和影响说明
+"""
+
+__version__ = "1.39.01"
+__author__ = "筱溪开发团队"
+__date__ = "2026-08-17"
+__layer__ = "v39"  # V1.39.01: 从 v38 升级至 v39"
+__status__ = "stable"
+
+from dataclasses import dataclass, field
+from typing import Dict, List, Optional, Any
+from enum import Enum
+import json
+import os
+import warnings
+
+
+# ==============================================================================
+# 全局版本常量
+# ==============================================================================
+
+SYSTEM_VERSION = "1.39.13"  # 系统总版本号——V1.39.13: 批次H(Prompt分区/CAS闭环/统一重试/拆分超时/质检并发/段落切分)
+SYSTEM_NAME = "筱溪写作系统"
+SYSTEM_BUILD_DATE = "2026-08-17"  # V1.39.01: 更新构建日期
+
+
+# ==============================================================================
+# 版本层级枚举
+# ==============================================================================
+
+class VersionLayer(Enum):
+    """版本层级——标识模块属于哪个增强层"""
+    CORE = "core"                    # 核心层（chapter_generator等）
+    SYSTEM_GOVERNANCE = "v31"        # 1.31.00 系统治理层
+    WRITING_INTELLIGENCE = "v31"     # 1.31.00 写作智能层
+    WRITING_ENHANCEMENT = "v32"      # 1.32.00 写作增强层
+    ULTIMATE_ENHANCEMENT = "v33"     # 1.33.00 极限增强层
+    CONTENT_QUALITY = "v34"          # 1.34.00 内容质量层
+    DEEP_ENHANCEMENT = "v35"         # 1.35.00 深度增强层
+    ADAPTIVE_INTELLIGENCE = "v36"    # 1.36.00 智能自适应层
+    DEEP_INTEGRATION = "v37"         # 1.37.00 深度集成层
+    VERSION_MANAGEMENT = "v38"       # 1.38.00 版本管理层
+    SYSTEM_UPDATE = "v39"            # 1.39.00 系统更新层——版本号统一迁移与依赖增强
+
+
+def _normalize_layer(raw: Any) -> VersionLayer:
+    """layer 字段 schema 归一化（写读两端契约对称的读端锚点）。
+
+    🌟 为什么需要：`dict.get(key, default)` 对「键存在但值为 None」失防——
+    历史自动注册曾把缺 __layer__ 的模块写成 `"layer": null`，读端
+    VersionLayer(None) 直接崩、连累整个注册表解析兜底。这里做确定性
+    schema 映射（None/缺失/空串/"unknown" → CORE），是数据契约修复
+    而非吞错兜底：合法枚举值原样通过，真正的非法值仍抛 ValueError
+    （不掩盖损坏数据）。写入端（core/__init__.py 自动注册）同步保证
+    只写合法值，两端对称后此类问题不再复发。
+    """
+    if raw is None or raw == "" or raw == "unknown":
+        return VersionLayer.CORE
+    return VersionLayer(raw)  # 合法值原样；真非法值照常抛错（不吞）
+
+
+# ==============================================================================
+# 模块版本信息数据类
+# ==============================================================================
+
+@dataclass
+class ModuleVersionInfo:
+    """模块版本信息"""
+    module_id: str                    # 模块标识符（如 content_quality_unifier）
+    module_name: str                  # 模块显示名称
+    version: str                      # 版本号（如 1.34.00）
+    layer: VersionLayer               # 所属层级
+    
+    # 更新记录
+    update_date: str                  # 更新日期
+    update_reason: str                # 更新原因/动机
+    update_summary: str               # 更新内容摘要
+    update_details: List[str]         # 详细更新内容列表
+    
+    # 兼容性信息
+    compatible_with: List[str]        # 兼容的系统版本列表
+    dependencies: List[str]           # 依赖的其他模块ID
+    
+    # 功能信息
+    features: List[str]               # 核心功能列表
+    capabilities: List[str]           # 能力列表
+    
+    # 更新提示（给用户看的）
+    user_notice: str                  # 用户更新提示
+    breaking_changes: List[str]       # 破坏性变更（如果有）
+    migration_guide: Optional[str]    # 迁移指南（如果需要）
+    
+    # 元信息
+    author: str = "筱溪开发团队"
+    status: str = "stable"            # stable/beta/deprecated
+    
+    def to_dict(self) -> Dict[str, Any]:
+        """转换为字典"""
+        return {
+            "module_id": self.module_id,
+            "module_name": self.module_name,
+            "version": self.version,
+            "layer": self.layer.value,
+            "update_date": self.update_date,
+            "update_reason": self.update_reason,
+            "update_summary": self.update_summary,
+            "update_details": self.update_details,
+            "compatible_with": self.compatible_with,
+            "dependencies": self.dependencies,
+            "features": self.features,
+            "capabilities": self.capabilities,
+            "user_notice": self.user_notice,
+            "breaking_changes": self.breaking_changes,
+            "migration_guide": self.migration_guide,
+            "author": self.author,
+            "status": self.status,
+        }
+    
+    @classmethod
+    def from_dict(cls, data: Dict[str, Any]) -> "ModuleVersionInfo":
+        """从字典创建。
+
+        🌟 一劳永逸接入 core.schema_guard（外部 JSON schema 失防治理汇点）：
+        dict.get(k, default) 对「key 存在但值为 null」不生效（返回 None 穿透），
+        生产 JSON 的 update_details: null 会让 List[str] 字段变 None，
+        后续 .join()/迭代即崩。g* 系列把 None 与缺失等价回落，falsy 值安全。
+        """
+        from core.schema_guard import gget, glist, gstr, is_blank
+        # 必填字段 fail-fast：缺失/None 的脏条目拒绝进入注册表（静默空串会产生
+        # 幽灵条目=变相兜底）。调用方（import_from_json）逐条容错，单条坏不炸批。
+        for _req in ("module_id", "module_name", "version", "update_date",
+                     "update_reason", "update_summary"):
+            if is_blank(gget(data, _req)):
+                raise ValueError(
+                    f"ModuleVersionInfo.from_dict: 必填字段 '{_req}' 缺失或为 null"
+                    f"（module_id={gstr(data, 'module_id', '<未命名>')!r}），拒绝脏数据进入注册表"
+                )
+        return cls(
+            module_id=gstr(data, "module_id"),
+            module_name=gstr(data, "module_name"),
+            version=gstr(data, "version"),
+            layer=_normalize_layer(gget(data, "layer")),
+            update_date=gstr(data, "update_date"),
+            update_reason=gstr(data, "update_reason"),
+            update_summary=gstr(data, "update_summary"),
+            update_details=glist(data, "update_details"),
+            compatible_with=glist(data, "compatible_with"),
+            dependencies=glist(data, "dependencies"),
+            features=glist(data, "features"),
+            capabilities=glist(data, "capabilities"),
+            user_notice=gstr(data, "user_notice"),
+            breaking_changes=glist(data, "breaking_changes"),
+            migration_guide=gget(data, "migration_guide"),
+            author=gstr(data, "author", "筱溪开发团队"),
+            status=gstr(data, "status", "stable"),
+        )
+
+
+# ==============================================================================
+# 版本变更日志条目
+# ==============================================================================
+
+@dataclass
+class ChangelogEntry:
+    """版本变更日志条目"""
+    version: str                      # 版本号
+    date: str                         # 日期
+    layer: str                        # 所属层级
+    title: str                        # 变更标题
+    changes: List[str]                # 变更内容
+    improvements: List[str]           # 改进内容
+    fixes: List[str]                  # 修复内容
+    notes: List[str]                  # 备注
+    
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "version": self.version,
+            "date": self.date,
+            "layer": self.layer,
+            "title": self.title,
+            "changes": self.changes,
+            "improvements": self.improvements,
+            "fixes": self.fixes,
+            "notes": self.notes,
+        }
+
+
+# ==============================================================================
+# 预置版本注册表（已外部化至 version_data.json）
+# ==============================================================================
+
+# JSON 数据文件路径（与 version_registry.py 同目录）
+_VERSION_DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "version_data.json")
+
+# 兼容性别名（供外部引用，值从 JSON 加载后填充）
+V31_SYSTEM_GOVERNANCE = {}
+V31_WRITING_INTELLIGENCE = {}
+V32_WRITING_ENHANCEMENT = {}
+V33_ULTIMATE_ENHANCEMENT = {}
+V34_CONTENT_QUALITY = {}
+V35_DEEP_ENHANCEMENT = {}
+V36_ADAPTIVE_INTELLIGENCE = {}
+V37_DEEP_INTEGRATION = {}
+V38_VERSION_MANAGEMENT = {}
+V39_SYSTEM_UPDATE = {}  # V1.39.00 系统更新层——版本号统一迁移与依赖增强
+V_CORE = {}
+CHANGELOG = []
+
+# ==============================================================================
+# 以下为硬编码回退数据（仅紧急回退使用，正常情况从 version_data.json 加载）
+# ==============================================================================
+# 如需启用硬编码回退，取消下方注释并注释掉 _load_builtin_registry() 中的
+# JSON 加载逻辑。此回退数据与 version_data.json 内容完全一致。
+#
+# V31_SYSTEM_GOVERNANCE = {
+#     "event_bus": ModuleVersionInfo(module_id="event_bus", ...),
+#     ...
+# }
+# （完整回退数据见 git 历史中 version_registry.py 的原始版本）
+
+
+# ==============================================================================
+# 层级别名回填工具函数
+# ==============================================================================
+
+# 层级标识符到全局别名的映射
+_LAYER_ALIAS_MAP = {
+    "core": "V_CORE",
+    "v31": "V31_SYSTEM_GOVERNANCE",  # v31 同时包含 SYSTEM_GOVERNANCE 和 WRITING_INTELLIGENCE
+    "v32": "V32_WRITING_ENHANCEMENT",
+    "v33": "V33_ULTIMATE_ENHANCEMENT",
+    "v34": "V34_CONTENT_QUALITY",
+    "v35": "V35_DEEP_ENHANCEMENT",
+    "v36": "V36_ADAPTIVE_INTELLIGENCE",
+    "v37": "V37_DEEP_INTEGRATION",
+    "v38": "V38_VERSION_MANAGEMENT",
+    "v39": "V39_SYSTEM_UPDATE",  # V1.39.00 系统更新层——版本号统一迁移与依赖增强
+}
+
+
+def _populate_layer_aliases(all_modules: Dict[str, ModuleVersionInfo]):
+    """将加载的模块按层级回填到全局兼容性别名中"""
+    global V31_SYSTEM_GOVERNANCE, V31_WRITING_INTELLIGENCE
+    global V32_WRITING_ENHANCEMENT, V33_ULTIMATE_ENHANCEMENT
+    global V34_CONTENT_QUALITY, V35_DEEP_ENHANCEMENT
+    global V36_ADAPTIVE_INTELLIGENCE, V37_DEEP_INTEGRATION
+    global V38_VERSION_MANAGEMENT, V39_SYSTEM_UPDATE, V_CORE
+
+    # 按层级分组
+    layer_groups: Dict[str, Dict[str, ModuleVersionInfo]] = {}
+    for module_id, info in all_modules.items():
+        layer_value = info.layer.value
+        if layer_value not in layer_groups:
+            layer_groups[layer_value] = {}
+        layer_groups[layer_value][module_id] = info
+
+    # 回填各层级别名
+    V_CORE = layer_groups.get("core", {})
+    V31_SYSTEM_GOVERNANCE = layer_groups.get("v31", {})
+    V31_WRITING_INTELLIGENCE = layer_groups.get("v31", {})  # v31 写作智能层共享同一层级
+    V32_WRITING_ENHANCEMENT = layer_groups.get("v32", {})
+    V33_ULTIMATE_ENHANCEMENT = layer_groups.get("v33", {})
+    V34_CONTENT_QUALITY = layer_groups.get("v34", {})
+    V35_DEEP_ENHANCEMENT = layer_groups.get("v35", {})
+    V36_ADAPTIVE_INTELLIGENCE = layer_groups.get("v36", {})
+    V37_DEEP_INTEGRATION = layer_groups.get("v37", {})
+    V38_VERSION_MANAGEMENT = layer_groups.get("v38", {})
+    V39_SYSTEM_UPDATE = layer_groups.get("v39", {})  # V1.39.00 系统更新层
+
+
+# ==============================================================================
+# 版本注册中心类
+# ==============================================================================
+
+def authoritative_governance_seeds() -> List[ModuleVersionInfo]:
+    """🌟【单一权威数据源】三个治理引擎的权威版本条目（版本登记不可缺失的兜底种子）。
+
+    用户红线：「千万不要忘记新增了引擎但是不接入进去！……接入必须溯源找到所有
+    该接入的地方或者最根源需要接入的地方」。本工厂是治理引擎版本登记的【唯一
+    权威定义】，被以下汇点消费（任何一处重建注册表都会重放，保证条目必然在场）：
+      ① VersionRegistry._load_builtin_registry()（JSON 加载/空表回退后重放）
+      ② VersionRegistry.import_from_json()（外部数据导入后重放）
+      ③ core.bootstrap_governance() 汇点⑥（装配时幂等 ensure，自愈被冲掉场景）
+    注意：core/__init__.py 汇点⑥内保留同文字段落作为装配注释，如需更新描述
+    请两处同步（test_45 有版本登记护栏：test_c4）。
+    """
+    # ⚠️ 版本纪律：模块 version 必须硬编码具体版本号，禁止用 SYSTEM_VERSION 动态引用。
+    # 根因：version=SYSTEM_VERSION 会导致系统版本号每次上涨时，种子版本自动漂移，
+    # 而文件头 __version__ 是硬编码的——一致性校验必然报 mismatch（曾致 4 模块
+    # 同时漂移，占全部不匹配的 100%）。compatible_with 用 SYSTEM_VERSION 是正确的
+    # （兼容当前系统版本），但模块自身 version 必须是它最后一次实质变更时的版本号。
+    # 其余 65 个模块种子均为硬编码版本号，本函数是历史遗留的唯一例外。
+    # 字段文本与 core/__init__.py 汇点⑥ _cfg_info/_integ_info 完全一致（同源同步）
+    today = "2026-10-03"
+    return [
+        ModuleVersionInfo(
+            module_id="config_governance_engine",
+            module_name="配置治理引擎",  # ⚠️ 权威中文名——自动注册的英文名在此纠正
+            version="1.39.12",
+            layer=VersionLayer.SYSTEM_GOVERNANCE,
+            update_date=today,
+            update_reason="根治 config.__getattr__ 对未定义常量的静默魔数回退（反打地鼠：治理汇点本身）",
+            update_summary="三规则配置治理：R1-调用方意图学习、R2-语义类别、R3-并行观察",
+            update_details=[
+                "R1-调用方意图学习：扫描调用源码 getattr(config, 'NAME', 默认值)，学习值优先于启发式",
+                "R2-语义类别：VERSION/_VERSION 语义常量统一解析为系统版本号",
+                "R3-并行观察：治理值与启发式值并行比对，可疑访问登记留痕",
+            ],
+            compatible_with=[SYSTEM_VERSION],
+            dependencies=["core.config", "core.version_registry"],
+            features=["调用方意图学习", "语义类别解析", "并行观察留痕"],
+            capabilities=["learn_from_source", "resolve", "resolve_with_evidence", "get_report"],
+            user_notice="新增配置治理引擎，未定义常量的解析从此可追溯、可学习。",
+            breaking_changes=[],
+            migration_guide=None,
+        ),
+        ModuleVersionInfo(
+            module_id="module_integrity_governance_engine",
+            module_name="模块完整性治理引擎",  # ⚠️ 权威中文名——自动注册的英文名在此纠正
+            version="1.39.12",
+            layer=VersionLayer.SYSTEM_GOVERNANCE,
+            update_date=today,
+            update_reason="根治组件初始化失败后退化为 Dummy/Stub 的碎片化兜底（反打地鼠：治理注入汇点本身）",
+            update_summary="四规则模块完整性治理：G1-工厂登记完整性、G2-规范单例、G3-现场替换、G4-覆盖汇点治理",
+            update_details=[
+                "G1-工厂登记完整性：22 个核心组件的真实构建器声明式登记并全量审计",
+                "G2-规范单例：get_null_factory 唯一工厂实例，登记互通不丢失",
+                "G3-现场替换：按构造签名自适应治愈，依赖链递归，依赖不齐优雅跳过",
+                "G4-覆盖汇点治理：改派/注入统一走 adopt_or_report",
+            ],
+            compatible_with=[SYSTEM_VERSION],
+            dependencies=["core.null_objects", "core.version_registry"],
+            features=["工厂完整性审计", "规范单例工厂", "现场替换治愈", "覆盖汇点治理"],
+            capabilities=["audit", "heal_component", "adopt_or_report", "get_report"],
+            user_notice="新增模块完整性治理引擎，组件退化问题从此可审计、可治愈、可追溯。",
+            breaking_changes=[],
+            migration_guide=None,
+        ),
+        ModuleVersionInfo(
+            module_id="regression_asset_contract_engine",
+            module_name="回归资产契约引擎",  # ⚠️ 权威中文名——自动注册的英文名在此纠正
+            version="1.39.12",
+            layer=VersionLayer.SYSTEM_GOVERNANCE,
+            update_date=today,
+            update_reason="根治测试资产被清理工具连根删除后无红灯的防线失守（反打地鼠：回归防线资产本身）",
+            update_summary="五规则回归资产契约：R1-总闸锚定、R2-覆盖完备、R3-反空壳、R4-conftest防误删、R5-指纹基线",
+            update_details=[
+                "R1-总闸锚定：AST 解析 build_checks() 声明的测试资产必须真实存在（脱锚→红灯）",
+                "R2-覆盖完备：tests/ 每个测试文件必须进总闸（漏接→红灯）",
+                "R3-反空壳：assert True 充数/整文件 skip/空壳测试函数→红灯",
+                "R4-conftest 防误删：tests/conftest.py 必须在场（2026-10-03 历史事故直接病灶）",
+                "R5-指纹基线：资产蒸发/指纹漂移/未登记→红灯，--update-baseline 显式确认",
+            ],
+            compatible_with=[SYSTEM_VERSION],
+            dependencies=["tools.run_regression_gate", "core.core_fortress", "core.version_registry"],
+            features=["AST 双向契约", "反空壳审计", "conftest 防误删", "防篡改指纹基线", "CLI 总闸"],
+            capabilities=["audit", "parse_gate_check_contracts", "audit_test_module", "build_baseline_payload", "main"],
+            user_notice="新增回归资产契约引擎，测试资产被删/空壳化/脱锚从此卡死回归总闸第一道。",
+            breaking_changes=[],
+            migration_guide=None,
+        ),
+    ]
+
+
+def authoritative_engine_seeds() -> List[ModuleVersionInfo]:
+    """非治理类自有引擎的权威版本条目（E 段：筱溪自有 LLM 引擎）。
+
+    🌟 与 authoritative_governance_seeds() 的分工：
+      - 治理种子 = 治理引擎三件套专用「唯一权威定义」（数据治理语义）
+      - 引擎种子 = 自有引擎（商业化售卖核心资产）的权威定义
+    两组走同一条幂等重放通道（_ensure_authoritative_entries 同时重放），
+    新增权威条目只加种子、不另开重放通道（反打地鼠）。
+
+    🌟 为什么 E 引擎需要独立种子而非只写 version_data.json：
+    历史事故（2026-10-03）证明纯 JSON 持久层会被重载/自动注册洗名洗层，
+    登记蒸发不自愈。E 引擎是商业化核心资产，其版本可追溯性必须与治理
+    引擎同级受保护——注册表任何重建路径都重放本种子，条目必然在场。
+    """
+    return [
+        ModuleVersionInfo(
+            module_id="xiaoxi_engine",
+            module_name="筱溪自有LLM引擎",
+            version="1.39.12",
+            layer=VersionLayer.CORE,
+            update_date="2026-10-05",
+            update_reason="E 段：商业化售卖核心资产——筱溪自有 LLM 引擎，取代 Ollama 单一依赖",
+            update_summary="四层引擎架构：双 Provider 传输层、五工序管道收口、通用重试退避、极端自适应 9 行矩阵",
+            update_details=[
+                "传输层：Ollama Provider + HTTP OpenAI 兼容 Provider（协议级直连自建/云端推理服务）",
+                "管道五工序：参数映射→约束注入→传输→响应解析→降级契约，core.xiaoxi_engine.pipeline.facade 收口",
+                "重试：指数退避+抖动通用化，禁固定间隔打爆故障端点",
+                "极端自适应 9 行矩阵：超时/限流/上下文溢出/内容过滤/网络中断等场景确定性响应",
+                "全系统 LLM 调用收口 core.config.call_ollama_safe（兼容旧名，唯一出口）",
+                "密钥脱敏：日志/报告/异常文本零明文泄漏",
+            ],
+            compatible_with=[SYSTEM_VERSION],
+            dependencies=["core.config", "core.xiaoxi_engine.providers", "core.xiaoxi_engine.pipeline"],
+            features=["双 Provider 传输", "五工序管道收口", "通用重试退避", "极端自适应矩阵", "密钥脱敏"],
+            capabilities=["call_ollama_safe", "facade", "registry", "param_mapper",
+                          "response_parser", "resilience_layer", "adaptive_controller"],
+            user_notice="筱溪新增自有 LLM 引擎，可直连自建/云端推理服务，商业化部署不再绑定 Ollama。",
+            breaking_changes=[],
+            migration_guide=None,
+        ),
+    ]
+
+
+class VersionRegistry:
+    """版本注册中心——统一管理所有模块的版本信息"""
+    
+    def __init__(self):
+        self._registry: Dict[str, ModuleVersionInfo] = {}
+        self._changelog: List[ChangelogEntry] = []
+        self._system_version: str = SYSTEM_VERSION
+        self._load_builtin_registry()
+    
+    def _load_builtin_registry(self):
+        """加载内置版本注册表——优先从 version_data.json 加载"""
+        global V31_SYSTEM_GOVERNANCE, V31_WRITING_INTELLIGENCE
+        global V32_WRITING_ENHANCEMENT, V33_ULTIMATE_ENHANCEMENT
+        global V34_CONTENT_QUALITY, V35_DEEP_ENHANCEMENT
+        global V36_ADAPTIVE_INTELLIGENCE, V37_DEEP_INTEGRATION
+        global V38_VERSION_MANAGEMENT, V39_SYSTEM_UPDATE, V_CORE, CHANGELOG
+
+        # 优先从 JSON 文件加载
+        if os.path.isfile(_VERSION_DATA_FILE):
+            try:
+                with open(_VERSION_DATA_FILE, 'r', encoding='utf-8') as f:
+                    data = json.load(f)
+
+                # 从 JSON 数据构建 ModuleVersionInfo 对象
+                all_modules = {}
+                for module_id, module_data in data.get("modules", {}).items():
+                    info = ModuleVersionInfo.from_dict(module_data)
+                    all_modules[module_id] = info
+
+                # 从 JSON 数据构建 ChangelogEntry 对象
+                changelog_entries = [
+                    ChangelogEntry(**entry) for entry in data.get("changelog", [])
+                ]
+
+                self._registry = all_modules
+                self._changelog = changelog_entries
+
+                # 回填全局兼容性别名
+                _populate_layer_aliases(all_modules)
+                CHANGELOG = changelog_entries
+
+                # 🌟【根源汇点·一劳永逸】JSON 加载路径同样重放权威治理引擎登记
+                self._ensure_authoritative_entries()
+                return
+
+            except (json.JSONDecodeError, KeyError, TypeError, ValueError) as e:
+                warnings.warn(
+                    f"version_data.json 解析失败 ({e})，将使用空注册表。"
+                    f"请检查文件格式: {_VERSION_DATA_FILE}",
+                    RuntimeWarning,
+                    stacklevel=3,
+                )
+        else:
+            warnings.warn(
+                f"version_data.json 未找到 ({_VERSION_DATA_FILE})，将使用空注册表。"
+                f"请确保 JSON 数据文件与 version_registry.py 在同一目录。",
+                RuntimeWarning,
+                stacklevel=3,
+            )
+
+        # 回退：空注册表（不崩溃，优雅降级）
+        self._registry = {}
+        self._changelog = []
+        # 🌟【根源汇点·一劳永逸】无论加载成功还是回退空表，都重放权威治理引擎登记
+        self._ensure_authoritative_entries()
+
+    # 🌟【根源汇点·一劳永逸】权威治理引擎登记重放（反打地鼠标注）
+    # 用户红线：「千万不要忘记新增了引擎但是不接入进去……接入必须溯源找到所有该
+    # 接入的地方或者最根源需要接入的地方是什么！」
+    # 历史事故（2026-10-03）：两个治理引擎的版本登记只存在于
+    # core.bootstrap_governance() 的纯内存登记 + 一次性装配标志——一旦注册表被
+    # JSON 重载/重建（启动版本校验链路），登记即蒸发且不会自愈，版本报告间歇性
+    # 缺「配置治理引擎」（test_c4 间歇红灯）。且 register_module 同版本跳过覆盖，
+    # 自动注册的英文名（"Config Governance Engine"）会永久顶掉中文权威名。
+    # 修复：在【注册表数据加载/导入】这一最根源汇点重放权威登记——无论谁新建/
+    # 重载 registry，治理引擎条目都必然在场；被洗名/洗层的条目自动纠正。
+    # 该机制幂等、只补权威字段、不倒退版本，对既有条目零破坏。
+    # E 段扩展（2026-10-04）：权威条目两类同机制重放——治理引擎种子 +
+    # 自有引擎种子（authoritative_engine_seeds，筱溪 LLM 引擎商业化核心
+    # 资产）。新增权威条目只加种子、不另开重放通道（反打地鼠）。
+    def _ensure_authoritative_entries(self) -> None:
+        for seed in (*authoritative_governance_seeds(),
+                     *authoritative_engine_seeds()):
+            existing = self._registry.get(seed.module_id)
+            if existing is None:
+                self._registry[seed.module_id] = seed
+                continue
+            # 已存在：纠正被自动注册洗掉的中文权威名/层级（版本字段保留现值，不倒退）
+            if existing.module_name != seed.module_name:
+                existing.module_name = seed.module_name
+            if existing.layer != seed.layer:
+                existing.layer = seed.layer
+    
+    # --------------------------------------------------------------------------
+    # 查询方法
+    # --------------------------------------------------------------------------
+    
+    def get_system_version(self) -> str:
+        """获取系统总版本号"""
+        return self._system_version
+    
+    def get_module_version(self, module_id: str) -> Optional[ModuleVersionInfo]:
+        """获取指定模块的版本信息"""
+        return self._registry.get(module_id)
+    
+    def get_all_modules(self) -> Dict[str, ModuleVersionInfo]:
+        """获取所有模块的版本信息"""
+        return self._registry.copy()
+    
+    def get_modules_by_layer(self, layer: VersionLayer) -> Dict[str, ModuleVersionInfo]:
+        """获取指定层级的所有模块"""
+        return {
+            k: v for k, v in self._registry.items()
+            if v.layer == layer
+        }
+    
+    def get_modules_by_version(self, version: str) -> Dict[str, ModuleVersionInfo]:
+        """获取指定版本的所有模块"""
+        return {
+            k: v for k, v in self._registry.items()
+            if v.version == version
+        }
+    
+    def get_layer_versions(self) -> Dict[str, List[str]]:
+        """获取每个层级的版本列表"""
+        result: Dict[str, List[str]] = {}
+        for module_id, info in self._registry.items():
+            layer_name = info.layer.value
+            if layer_name not in result:
+                result[layer_name] = []
+            if info.version not in result[layer_name]:
+                result[layer_name].append(info.version)
+        return result
+    
+    # --------------------------------------------------------------------------
+    # 兼容性检查
+    # --------------------------------------------------------------------------
+    
+    def check_compatibility(self, module_id: str, system_version: str) -> Dict[str, Any]:
+        """检查模块与系统版本的兼容性"""
+        info = self._registry.get(module_id)
+        if not info:
+            return {"compatible": False, "reason": f"模块 {module_id} 未注册"}
+        
+        is_compatible = system_version in info.compatible_with
+        return {
+            "compatible": is_compatible,
+            "module_version": info.version,
+            "system_version": system_version,
+            "compatible_with": info.compatible_with,
+            "reason": "" if is_compatible else f"模块 {module_id} ({info.version}) 不兼容系统版本 {system_version}，兼容版本: {info.compatible_with}",
+        }
+    
+    def check_all_compatibility(self, system_version: str) -> Dict[str, Dict[str, Any]]:
+        """检查所有模块的兼容性"""
+        return {
+            module_id: self.check_compatibility(module_id, system_version)
+            for module_id in self._registry
+        }
+    
+    def get_incompatible_modules(self, system_version: str) -> List[str]:
+        """获取不兼容的模块列表"""
+        results = self.check_all_compatibility(system_version)
+        return [
+            module_id for module_id, result in results.items()
+            if not result["compatible"]
+        ]
+    
+    # --------------------------------------------------------------------------
+    # 注册方法（支持动态注册）
+    # --------------------------------------------------------------------------
+    
+    def register_module(self, info: ModuleVersionInfo) -> bool:
+        """注册新模块的版本信息"""
+        if info.module_id in self._registry:
+            # 如果已存在，检查版本是否更新
+            existing = self._registry[info.module_id]
+            if existing.version == info.version:
+                return False  # 版本相同，不更新
+        self._registry[info.module_id] = info
+        return True
+    
+    def unregister_module(self, module_id: str) -> bool:
+        """注销模块的版本信息"""
+        if module_id in self._registry:
+            del self._registry[module_id]
+            return True
+        return False
+    
+    # --------------------------------------------------------------------------
+    # 变更日志
+    # --------------------------------------------------------------------------
+    
+    def get_changelog(self) -> List[ChangelogEntry]:
+        """获取完整变更日志"""
+        return self._changelog.copy()
+    
+    def get_changelog_by_version(self, version: str) -> Optional[ChangelogEntry]:
+        """获取指定版本的变更日志"""
+        for entry in self._changelog:
+            if entry.version == version:
+                return entry
+        return None
+    
+    def add_changelog_entry(self, entry: ChangelogEntry):
+        """添加变更日志条目"""
+        self._changelog.append(entry)
+    
+    # --------------------------------------------------------------------------
+    # 报告生成
+    # --------------------------------------------------------------------------
+    
+    def generate_version_report(self) -> str:
+        """生成版本报告"""
+        lines = []
+        lines.append("=" * 60)
+        lines.append(f"{SYSTEM_NAME} 版本报告")
+        lines.append(f"系统版本: {self._system_version}")
+        lines.append(f"构建日期: {SYSTEM_BUILD_DATE}")
+        lines.append("=" * 60)
+        lines.append("")
+        
+        # 按层级分组
+        layer_groups: Dict[str, List[ModuleVersionInfo]] = {}
+        for info in self._registry.values():
+            layer_name = info.layer.value
+            if layer_name not in layer_groups:
+                layer_groups[layer_name] = []
+            layer_groups[layer_name].append(info)
+        
+        for layer_name, modules in sorted(layer_groups.items()):
+            lines.append(f"\n【{layer_name}】")
+            lines.append("-" * 40)
+            for info in modules:
+                lines.append(f"  {info.module_name} ({info.module_id})")
+                lines.append(f"    版本: {info.version} | 状态: {info.status}")
+                lines.append(f"    更新: {info.update_summary}")
+                if info.user_notice:
+                    lines.append(f"    提示: {info.user_notice}")
+                lines.append("")
+        
+        # 兼容性检查
+        lines.append("\n" + "=" * 60)
+        lines.append("兼容性检查")
+        lines.append("-" * 40)
+        compat_results = self.check_all_compatibility(self._system_version)
+        incompatible = [m for m, r in compat_results.items() if not r["compatible"]]
+        if incompatible:
+            lines.append(f"⚠️ 发现 {len(incompatible)} 个不兼容模块:")
+            for module_id in incompatible:
+                lines.append(f"  - {module_id}")
+        else:
+            lines.append("✅ 所有模块兼容当前系统版本")
+        
+        lines.append("\n" + "=" * 60)
+        return "\n".join(lines)
+    
+    def generate_update_notice(self) -> str:
+        """生成更新提示"""
+        lines = []
+        lines.append(f"🎉 {SYSTEM_NAME} 已更新至 {self._system_version}")
+        lines.append("")
+        
+        # 最新版本的变更
+        latest_entry = self._changelog[-1] if self._changelog else None
+        if latest_entry:
+            lines.append(f"📦 最新版本: {latest_entry.version} ({latest_entry.date})")
+            lines.append(f"📝 {latest_entry.title}")
+            lines.append("")
+            lines.append("主要变更:")
+            for change in latest_entry.changes:
+                lines.append(f"  • {change}")
+            if latest_entry.improvements:
+                lines.append("\n改进:")
+                for imp in latest_entry.improvements:
+                    lines.append(f"  ✨ {imp}")
+            if latest_entry.fixes:
+                lines.append("\n修复:")
+                for fix in latest_entry.fixes:
+                    lines.append(f"  🔧 {fix}")
+            lines.append("")
+        
+        # 用户提示
+        lines.append("📢 各模块更新提示:")
+        for info in self._registry.values():
+            if info.user_notice:
+                lines.append(f"  • {info.module_name}: {info.user_notice}")
+        
+        return "\n".join(lines)
+    
+    def generate_module_status_table(self) -> str:
+        """生成模块状态表格（Markdown格式）"""
+        lines = []
+        lines.append("| 模块 | 版本 | 层级 | 状态 | 更新摘要 |")
+        lines.append("|------|------|------|------|----------|")
+        for info in self._registry.values():
+            lines.append(
+                f"| {info.module_name} | {info.version} | {info.layer.value} | {info.status} | {info.update_summary} |"
+            )
+        return "\n".join(lines)
+    
+    # --------------------------------------------------------------------------
+    # 持久化
+    # --------------------------------------------------------------------------
+    
+    def export_to_json(self, filepath: str):
+        """导出到JSON文件"""
+        data = {
+            "system_version": self._system_version,
+            "system_name": SYSTEM_NAME,
+            "build_date": SYSTEM_BUILD_DATE,
+            "modules": {
+                k: v.to_dict() for k, v in self._registry.items()
+            },
+            "changelog": [e.to_dict() for e in self._changelog],
+        }
+        with open(filepath, 'w', encoding='utf-8') as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+    
+    def import_from_json(self, filepath: str):
+        """从JSON文件导入。
+
+        🌟 逐条容错（与 from_dict 的 fail-fast 配套）：from_dict 对脏条目抛
+        ValueError 拒绝，此处单条坏跳过并留痕、不累及全批——既要防脏数据进
+        注册表（fail-fast），又要防一条坏毁掉整份导入（批量韧性）。
+        跳过必须留痕（降级禁 ✅ 假成功），绝不静默。
+        """
+        import sys
+        with open(filepath, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        for module_id, module_data in data.get("modules", {}).items():
+            try:
+                info = ModuleVersionInfo.from_dict(module_data)
+                self._registry[module_id] = info
+            except Exception as e:
+                print(f"[VersionRegistry][WARN] ⚠️ 导入跳过脏条目 {module_id!r}: {e}",
+                      file=sys.stderr)
+
+        # 语义保持：导入=整体替换 changelog（非追加，防重复导入叠加）
+        _new_changelog = []
+        for entry in data.get("changelog", []):
+            try:
+                _new_changelog.append(ChangelogEntry(**entry))
+            except Exception as e:
+                print(f"[VersionRegistry][WARN] ⚠️ 导入跳过脏变更日志条目 {entry!r:.120}: {e}",
+                      file=sys.stderr)
+        self._changelog = _new_changelog
+        # 🌟【根源汇点·一劳永逸】外部数据导入后同样重放权威治理引擎登记
+        # （防导入的 JSON 缺条目/被自动注册洗名）
+        self._ensure_authoritative_entries()
+
+
+# ==============================================================================
+# 便捷函数
+# ==============================================================================
+
+# 全局单例
+_global_registry: Optional[VersionRegistry] = None
+
+
+def get_version_registry() -> VersionRegistry:
+    """获取全局版本注册中心"""
+    global _global_registry
+    if _global_registry is None:
+        _global_registry = VersionRegistry()
+    return _global_registry
+
+
+def get_system_version() -> str:
+    """获取系统总版本号"""
+    return SYSTEM_VERSION
+
+
+def get_module_version(module_id: str) -> Optional[ModuleVersionInfo]:
+    """获取指定模块的版本信息"""
+    return get_version_registry().get_module_version(module_id)
+
+
+def check_compatibility(module_id: str, system_version: str = SYSTEM_VERSION) -> Dict[str, Any]:
+    """检查模块兼容性"""
+    return get_version_registry().check_compatibility(module_id, system_version)
+
+
+def generate_version_report() -> str:
+    """生成版本报告"""
+    return get_version_registry().generate_version_report()
+
+
+def generate_update_notice() -> str:
+    """生成更新提示"""
+    return get_version_registry().generate_update_notice()
+
+
+def get_changelog() -> List[ChangelogEntry]:
+    """获取变更日志"""
+    return get_version_registry().get_changelog()

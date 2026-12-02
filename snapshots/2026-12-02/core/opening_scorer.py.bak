@@ -1,0 +1,1522 @@
+# -*- coding: utf-8 -*-
+"""
+🌟 V20.5-OPENING-SCORER: 开篇专项评分引擎（OpeningScorer）
+=====================================================
+
+【架构定位】
+    开篇质量的"终审法院" — 比 QualityInspector 更严苛的专项评分
+    位于：质量检查流程的"专项深度检查层"，专门针对开篇章节进行多维度严苛评分
+
+【设计目标】
+    开篇写不好 = 没人看小说。这是小说生死存亡的第一道关卡。
+    本引擎的使命：用最严苛的标准，把好开篇质量关。
+
+【评分哲学】
+    - 严苛但公平：及格线 70 分（不是 60），优秀线 85 分
+    - 读者视角：完全站在普通读者的角度评估"愿不愿意继续看下去"
+    - 多维度交叉验证：规则级 + 结构级 + 语义级 三层校验
+    - 问题可追溯：每个扣分点都有明确的位置和改进建议
+
+【评分维度（总分100）】
+    1. 钩子强度（20分）- 首段/首屏能否抓住读者
+    2. 读者认知建立（20分）- 人物/世界/基调是否清晰
+    3. 开篇结构完整性（15分）- 五段式结构是否到位
+    4. 设定倾倒控制（15分）- 是否避免了信息轰炸
+    5. "中间感"排除（15分）- 是否真正像开头而非中间
+    6. 章末悬念强度（10分）- 能否驱动读者继续阅读
+    7. 题材契合度（5分）- 开篇节奏是否符题材预期
+
+【与现有系统的关系】
+    - QualityInspector._check_opening_quality_ai：现有开篇检查，本引擎是其强化版
+    - OpeningChapterEngine：提供结构模板和检查清单，本引擎消费其输出
+    - LoreRevelationManager：提供设定揭露节奏，本引擎验证其效果
+    - 教鞭规则（WhipEngine）：低分触发重写机制
+
+【降级策略】
+    - LLM 不可用时：纯规则评分（约覆盖 60% 的维度）
+    - 规则检查异常时：返回保守低分 + 明确标注"检查不完整"
+"""
+
+from typing import Dict, List, Any, Optional, Tuple
+import re
+import hashlib
+
+
+# =============================================================================
+#  评分权重配置（严苛模式）
+# =============================================================================
+OPENING_SCORE_WEIGHTS = {
+    "hook_strength": 20,        # 钩子强度（权重最高，开篇第一要务）
+    "reader_cognition": 20,     # 读者认知建立（第二重要，读者需要知道在看什么）
+    "structure_completeness": 15,  # 开篇结构完整性
+    "info_dump_control": 15,    # 设定倾倒控制（反向，分越高越好）
+    "no_middle_feeling": 15,    # "中间感"排除（反向，分越高越好）
+    "cliffhanger_quality": 10,  # 章末悬念质量
+    "genre_fit": 5,             # 题材契合度
+}
+
+# 严苛评分阈值
+OPENING_SCORE_THRESHOLDS = {
+    "excellent": 85,    # 优秀：可以直接发布
+    "good": 75,         # 良好：小幅优化即可
+    "pass": 70,         # 及格：达到最低要求（注意：不是60，是70！）
+    "weak": 60,         # 偏弱：需要重写部分内容
+    "fail": 50,         # 不合格：建议整章重写
+}
+
+
+# =============================================================================
+# 钩子强度检测关键词库
+# =============================================================================
+HOOK_STRONG_PATTERNS = [
+    # 异常/悬念型
+    r"突然", r"竟然", r"居然", r"没想到", r"不可思议",
+    r"怎么会", r"为什么", r"究竟", r"到底", r"真相",
+    r"秘密", r"谜团", r"诡异", r"不对劲", r"异常",
+    # 冲突/危险型
+    r"危机", r"危险", r"致命", r"生死", r"绝境",
+    r"追杀", r"逃亡", r"被困", r"孤立无援", r"千钧一发",
+    # 反转型
+    r"然而", r"但是", r"可就在这时", r"就在此时",
+    r"没想到的是", r"更让人震惊的是",
+]
+
+HOOK_WEAK_PATTERNS = [
+    # 设定介绍型（弱钩子）
+    r"这个世界", r"话说", r"自古以来", r"传说中",
+    r"在很久很久以前", r"从前",
+    # 外貌描写型（弱钩子）
+    r"他有一双", r"她长得", r"身高", r"面容",
+    # 背景交代型（弱钩子）
+    r"他是一个", r"她叫", r"今年", r"出生于",
+]
+
+
+# =============================================================================
+# 设定倾倒检测关键词
+# =============================================================================
+INFO_DUMP_PATTERNS = [
+    # 百科式说明
+    r"所谓", r"顾名思义", r"也就是说", r"简单来说",
+    r"事实上", r"其实", r"实际上",
+    # 分类列举
+    r"分为", r"包括", r"主要有", r"一共有", r"大致可分为",
+    # 制度/体系/规则介绍
+    r"制度", r"体系", r"等级", r"阶位", r"境界",
+    r"规则", r"法则", r"定律", r"原理",
+    # 历史/背景交代
+    r"历史", r"起源", r"由来", r"背景", r"传说",
+]
+
+
+# =============================================================================
+# "中间感"检测关键词
+# =============================================================================
+MIDDLE_FEELING_PATTERNS = [
+    # 直接回忆
+    r"回忆起", r"回想起", r"记得", r"忘不了",
+    r"那时候", r"那一年", r"那天", r"当时",
+    # 指代前文
+    r"正如之前", r"就像之前说的", r"如前所述",
+    r"前面提到", r"上文说过",
+    # 延续感词汇
+    r"继续", r"接着", r"随后", r"之后",
+    r"果然", r"不出所料",
+    # 关系确认（假设读者已知）
+    r"你知道的", r"你也清楚", r"正如你所知",
+]
+
+
+# =============================================================================
+# 场景建立检测关键词
+# =============================================================================
+SCENE_ESTABLISHMENT_PATTERNS = {
+    "time": [
+        "清晨", "早晨", "黎明", "破晓", "日出",
+        "中午", "正午", "午后", "下午", "傍晚",
+        "黄昏", "日落", "深夜", "夜晚", "午夜",
+        "凌晨", "三更", "子时",
+    ],
+    "place": [
+        "房间", "卧室", "客厅", "大厅", "走廊",
+        "街道", "巷子", "广场", "市场", "店铺",
+        "山林", "山谷", "山峰", "森林", "草原",
+        "宫殿", "城堡", "庄园", "府邸", "庭院",
+        "学院", "学校", "教室", "图书馆",
+        "宗门", "门派", "道观", "寺庙",
+        "天空", "地面", "海底", "太空", "飞船",
+    ],
+    "environment": [
+        "阳光", "月光", "灯光", "火光",
+        "雨声", "风声", "雷声", "寂静",
+        "温暖", "寒冷", "炎热", "凉爽",
+        "弥漫着", "充满了", "笼罩着",
+    ],
+}
+
+
+class OpeningScorer:
+    """
+    🌟 开篇专项评分引擎 — V20.5-OPENING-SCORER
+
+    对开篇章节进行多维度、严苛的专项评分。
+    这是开篇质量的最后一道防线。
+
+    设计原则：
+        - 读者第一：完全从读者体验出发评分
+        - 严苛标准：及格线70分，宁缺毋滥
+        - 可解释性：每个分数都有依据，每个扣分都有改进方向
+        - 多层次校验：规则级 + 结构级 + 语义级
+    """
+
+    def __init__(self):
+        self.weights = OPENING_SCORE_WEIGHTS.copy()
+        self.thresholds = OPENING_SCORE_THRESHOLDS.copy()
+        self._cache = {}
+
+    # -------------------------------------------------------------------------
+    #  主入口：综合评分
+    # -------------------------------------------------------------------------
+
+    def score_opening(
+        self,
+        content: str,
+        chapter_num: int = 1,
+        volume_num: int = 1,
+        genre_tags: Optional[List[str]] = None,
+        total_chapters: Optional[int] = None,
+        chapter_outline: Optional[Dict[str, Any]] = None,
+    ) -> Dict[str, Any]:
+        """对开篇章节进行综合评分
+
+        这是本引擎的核心入口，返回完整的评分报告。
+
+        Args:
+            content: 章节内容
+            chapter_num: 章节号
+            volume_num: 卷号
+            genre_tags: 题材标签
+            total_chapters: 第一卷总章节数（用于自适应判断）
+            chapter_outline: 章节大纲
+
+        Returns:
+            完整的评分报告字典，包含：
+            - total_score: 总分（0-100）
+            - grade: 等级（excellent/good/pass/weak/fail）
+            - dimensions: 各维度详细得分
+            - issues: 问题列表（按严重程度排序）
+            - suggestions: 改进建议列表
+            - red_flags: 红旗警告（严重问题，必须修复）
+            - check_method: 检查方法（rule_based / hybrid / full_ai）
+        """
+        content = content or ""
+        genre_tags = genre_tags or []
+
+        # 非开篇章节直接返回
+        if volume_num != 1:
+            return self._non_opening_result()
+
+        # 自适应判断是否为开篇章节
+        is_opening = self._is_opening_chapter(
+            chapter_num, total_chapters, genre_tags
+        )
+        if not is_opening:
+            return self._non_opening_result()
+
+        # 内容过短无法评分
+        if len(content.strip()) < 300:
+            return {
+                "total_score": 40,
+                "grade": "fail",
+                "dimensions": {},
+                "issues": ["章节内容过短（少于300字），无法进行有效开篇评分"],
+                "suggestions": ["建议增加章节内容，开篇章节至少需要1500字以上"],
+                "red_flags": ["开篇过短"],
+                "check_method": "rule_based",
+                "is_exception": True,
+            }
+
+        # 第一层：规则级评分（快速、确定性）
+        rule_scores = self._rule_based_scoring(content, chapter_num, genre_tags)
+
+        # 第二层：结构级评分（基于段落结构分析）
+        structure_scores = self._structure_based_scoring(
+            content, chapter_num, genre_tags
+        )
+
+        # 第三层：语义级评分（LLM 深度分析，此处预留接口）
+        # 注意：完整实现需要 LLM 调用，这里先做基于高级规则的语义近似
+        semantic_scores = self._semantic_approx_scoring(
+            content, chapter_num, genre_tags, chapter_outline
+        )
+
+        # 融合三层评分
+        final_result = self._merge_scores(
+            rule_scores, structure_scores, semantic_scores
+        )
+
+        # 生成等级
+        final_result["grade"] = self._get_grade(final_result["total_score"])
+
+        # 生成红旗警告
+        final_result["red_flags"] = self._detect_red_flags(
+            final_result["dimensions"], final_result["issues"]
+        )
+
+        return final_result
+
+    # -------------------------------------------------------------------------
+    #  第一层：规则级评分
+    # -------------------------------------------------------------------------
+
+    def _rule_based_scoring(
+        self,
+        content: str,
+        chapter_num: int,
+        genre_tags: List[str],
+    ) -> Dict[str, Any]:
+        """规则级评分：基于关键词、比例、位置等可量化特征"""
+
+        paragraphs = [p.strip() for p in content.split('\n\n') if p.strip()]
+        total_len = len(content)
+        first_para = paragraphs[0] if paragraphs else ""
+        first_para_len = len(first_para)
+
+        scores = {}
+        issues = []
+
+        # === 维度1：钩子强度（20分）===
+        hook_score = self._score_hook_strength(
+            first_para, content, total_len, issues
+        )
+        scores["hook_strength"] = hook_score
+
+        # === 维度2：读者认知建立（20分）===
+        cognition_score = self._score_reader_cognition(
+            content, paragraphs, total_len, issues
+        )
+        scores["reader_cognition"] = cognition_score
+
+        # === 维度3：设定倾倒控制（15分）===
+        info_dump_score = self._score_info_dump_control(
+            content, paragraphs, total_len, issues
+        )
+        scores["info_dump_control"] = info_dump_score
+
+        # === 维度4："中间感"排除（15分）===
+        middle_score = self._score_no_middle_feeling(
+            content, total_len, issues
+        )
+        scores["no_middle_feeling"] = middle_score
+
+        # === 维度5：章末悬念（10分）===
+        cliffhanger_score = self._score_cliffhanger(
+            paragraphs, content, issues
+        )
+        scores["cliffhanger_quality"] = cliffhanger_score
+
+        return {
+            "scores": scores,
+            "issues": issues,
+            "confidence": 0.7,  # 规则级评分置信度
+        }
+
+    def _score_hook_strength(
+        self,
+        first_para: str,
+        full_content: str,
+        total_len: int,
+        issues: List[str],
+    ) -> int:
+        """评估首段钩子强度（满分20分）
+
+        V20.5.1 修复：不再简单以长度论英雄。
+        短而有力的异常场景是顶级钩子，长而平铺直叙的介绍才是弱钩子。
+
+        检测维度：
+        1. 异常/反常模式检测（核心）
+        2. 强钩子关键词
+        3. 弱钩子模式反向检测
+        4. 悬念标志（问号等）
+        5. 长度适配评估
+        """
+        score = 10  # 基准分（降低基准，让真正的好钩子脱颖而出）
+        first_len = len(first_para)
+
+        # ===== 核心检测：异常/反常模式（最重要！）=====
+        anomaly_score = 0
+
+        # 模式1：违背常识的事物状态（"影子在跳舞"、"尸体在微笑"等）
+        # 检测：主语 + 反常动作/状态
+        anomaly_patterns = [
+            r'(影子|尸体|死人|雕像|画像|照片|镜子|木偶).{0,10}(跳舞|微笑|说话|动了|活了|睁开|看着|盯着)',
+            r'(居然|竟然|反倒|反而|偏偏|却|可是|但是).{0,20}(是|在|有|会|能)',
+            r'不是.{0,15}而是',
+            r'没有.{0,10}(影子|声音|气息|心跳|体温|重量)',
+            r'(凭空|突然|忽然|毫无征兆).{0,15}(出现|消失|浮现|降临)',
+        ]
+        anomaly_hits = 0
+        for pattern in anomaly_patterns:
+            if re.search(pattern, first_para):
+                anomaly_hits += 1
+
+        if anomaly_hits >= 2:
+            anomaly_score += 6
+        elif anomaly_hits >= 1:
+            anomaly_score += 4
+
+        # 模式2：矛盾/反差型表述
+        contradiction_words = ["但是", "可是", "然而", "不过", "偏偏", "反而", "却"]
+        contradiction_count = sum(first_para.count(w) for w in contradiction_words)
+        if contradiction_count >= 2:
+            anomaly_score += 2
+        elif contradiction_count >= 1:
+            anomaly_score += 1
+
+        # 模式3：悬念/疑问型
+        if '?' in first_para or '？' in first_para:
+            anomaly_score += 2
+        mystery_words = ["秘密", "谜团", "真相", "到底", "究竟", "为什么", "怎么会"]
+        mystery_count = sum(first_para.count(w) for w in mystery_words)
+        if mystery_count >= 2:
+            anomaly_score += 2
+        elif mystery_count >= 1:
+            anomaly_score += 1
+
+        # 模式4：危险/紧张/冲突
+        danger_words = ["危险", "危机", "致命", "生死", "绝境", "追杀", "逃亡",
+                       "被困", "千钧一发", "命悬一线", "死亡", "死了", "尸体", "血"]
+        danger_count = sum(first_para.count(w) for w in danger_words)
+        if danger_count >= 2:
+            anomaly_score += 2
+        elif danger_count >= 1:
+            anomaly_score += 1
+
+        score += anomaly_score
+
+        if anomaly_score >= 8:
+            pass  # 顶级钩子
+        elif anomaly_score >= 5:
+            pass  # 强钩子
+        elif anomaly_score >= 2:
+            pass  # 中等钩子
+        elif anomaly_score == 0:
+            issues.append("首段缺少异常/悬念/冲突元素，钩子力度不足")
+
+        # ===== 弱钩子模式检测（反向扣分）=====
+        weak_hits = 0
+
+        # 背景介绍型开头
+        weak_openings = [
+            r"^这个世界", r"^话说", r"^自古以来", r"^传说中",
+            r"^在很久很久以前", r"^从前", r"^我们这个",
+        ]
+        for pattern in weak_openings:
+            if re.match(pattern, first_para):
+                weak_hits += 3
+                break
+
+        # 外貌/人物介绍型（"他有一双..."、"她叫..."）
+        intro_patterns = [
+            r"^(他|她|它|主角|这个人).{0,5}(有一双|长得|身高|名叫|叫|是一个|今年)",
+            r"^今年.{0,10}岁",
+        ]
+        for pattern in intro_patterns:
+            if re.match(pattern, first_para):
+                weak_hits += 2
+                break
+
+        # 天气/环境开头（纯描写无冲突）
+        weather_patterns = [
+            r"^今天天气", r"^阳光明媚", r"^下雨了", r"^下雪了",
+            r"^天空", r"^月亮", r"^太阳", r"^风",
+        ]
+        for pattern in weather_patterns:
+            if re.match(pattern, first_para) and anomaly_score == 0:
+                # 只有当同时没有异常元素时才算弱钩子
+                weak_hits += 1
+                break
+
+        score -= weak_hits * 2
+        if weak_hits >= 3:
+            issues.append("首段是背景介绍/人物介绍式开头，钩子力度极弱")
+        elif weak_hits >= 2:
+            issues.append("首段偏向说明性文字，建议改为场景或冲突切入")
+
+        # ===== 长度评估（不再是核心指标，而是辅助判断）=====
+        # 短但有料 → 好钩子
+        # 短且平淡 → 弱钩子
+        # 长但有料 → 可以接受
+        # 长且平淡 → 差钩子
+
+        if first_len < 30:
+            if anomaly_score >= 4:
+                score += 2  # 短而有力，加分
+            elif anomaly_score == 0:
+                score -= 3  # 短且空洞，扣分
+                issues.append("首段过短且内容平淡，没有形成有效钩子")
+        elif first_len < 80:
+            if anomaly_score >= 4:
+                score += 1  # 短而有力
+        elif first_len > 500:
+            if weak_hits >= 1:
+                score -= 4
+                issues.append("首段过长且以说明为主，严重削弱钩子效果")
+            else:
+                score -= 2
+                issues.append("首段偏长，建议压缩到300字内以增强钩子冲击力")
+        elif first_len > 300:
+            if weak_hits >= 1:
+                score -= 2
+                issues.append("首段偏长且说明性强，建议压缩")
+
+        # ===== 位置验证：首句是否就是钩子 =====
+        first_sentence = re.split(r'[。！？!?]', first_para)[0] if first_para else ""
+        first_sent_score = 0
+        # 第一句话就有异常元素
+        for pattern in anomaly_patterns:
+            if re.search(pattern, first_sentence):
+                first_sent_score += 2
+                break
+        if first_sent_score > 0:
+            score += 1  # 开门见山型，加分
+
+        return max(0, min(20, score))
+
+    def _score_reader_cognition(
+        self,
+        content: str,
+        paragraphs: List[str],
+        total_len: int,
+        issues: List[str],
+    ) -> int:
+        """评估读者认知建立程度（满分20分）
+
+        V20.5.1 修复：不再是"信息越多分越高"。
+        关键区别：
+          - 自然认知（通过行动/场景/对话传递）→ 高分
+          - 倾倒认知（通过直接说明/百科介绍传递）→ 低分
+        读者记住的不是你告诉他的，而是他自己"悟"出来的。
+        """
+        score = 8  # 基准分（降低基准）
+        first_three = '\n'.join(paragraphs[:5]) if len(paragraphs) >= 5 else '\n'.join(paragraphs)
+        first_three_len = len(first_three)
+
+        # ===== 第一层：认知建立的"方式"评估（核心）=====
+        # 计算"说明型文字"占比 vs "场景/行动型文字"占比
+
+        # 说明型句式标志
+        exposition_markers = [
+            "是一个", "叫做", "名叫", "名为", "指的是",
+            "所谓", "也就是说", "简单来说", "事实上",
+            "分为", "包括", "主要有", "一共有",
+            "因为", "所以", "因此", "由于",
+        ]
+        exposition_count = sum(first_three.count(m) for m in exposition_markers)
+        exposition_density = exposition_count / max(first_three_len / 100, 1)
+
+        # 行动/对话型标志
+        action_markers = [
+            "说", "道", "喊", "叫", "问", "答",
+            "走", "跑", "站", "坐", "躺", "靠",
+            "看", "听", "摸", "拿", "推", "拉",
+            "想", "心里", "暗道", "暗想",
+        ]
+        action_count = sum(first_three.count(m) for m in action_markers)
+        action_density = action_count / max(first_three_len / 100, 1)
+
+        # 对话占比
+        dialogue_chars = len(re.findall(r'"[^"]*"', first_three)) + len(re.findall(r'"[^"]*"', first_three))
+        dialogue_ratio = dialogue_chars / max(first_three_len, 1)
+
+        # 自然认知 = 行动+对话多，说明少
+        natural_ratio = (action_density + dialogue_ratio * 2) / max(exposition_density, 0.1)
+
+        if natural_ratio >= 5:
+            score += 5  # 高度自然的认知建立
+        elif natural_ratio >= 2:
+            score += 3  # 比较自然
+        elif natural_ratio >= 1:
+            score += 1  # 一般
+        else:
+            score -= 3  # 说明性太强，认知建立方式差
+            issues.append("开篇以直接说明为主，读者认知是'被告知'而非'自己发现'")
+
+        # ===== 第二层：认知内容的"量"评估 =====
+        # （但只有自然建立的才算有效认知）
+
+        # 人物认知：主角是否有名字+行动
+        protagonist_found = False
+        # 检测是否有"名字+动作"的组合（自然介绍）
+        if re.search(r'[\u4e00-\u9fa5]{2,3}(说|道|想|看|听|走|站|坐)', first_three):
+            protagonist_found = True
+
+        if protagonist_found and natural_ratio >= 1:
+            score += 2
+        elif protagonist_found:
+            score += 1  # 有人物但是说明式介绍，半分
+        else:
+            score -= 2
+            issues.append("开篇前五段缺少明确的主角形象，读者难以建立人物认知")
+
+        # 场景认知：时间+地点
+        time_count = sum(first_three.count(kw) for kw in SCENE_ESTABLISHMENT_PATTERNS["time"])
+        place_count = sum(first_three.count(kw) for kw in SCENE_ESTABLISHMENT_PATTERNS["place"])
+        env_count = sum(first_three.count(kw) for kw in SCENE_ESTABLISHMENT_PATTERNS["environment"])
+
+        scene_score = 0
+        if time_count > 0:
+            scene_score += 2
+        if place_count > 0:
+            scene_score += 3
+        if env_count > 0:
+            scene_score += 1
+
+        # 场景信息也是：自然融入的才加分，纯说明的不加分
+        if scene_score >= 4 and natural_ratio >= 1:
+            score += 3
+        elif scene_score >= 4:
+            score += 1  # 有场景但是硬塞的，少加分
+        elif scene_score >= 2:
+            score += 1
+        else:
+            score -= 2
+            issues.append("开篇缺少明确的时空场景描写，读者不知道故事发生在何时何地")
+
+        # ===== 第三层：基调认知 =====
+        first_third = content[:total_len // 3]
+        tone_indicators = {
+            "suspense": ["诡异", "神秘", "可疑", "不对劲", "秘密"],
+            "warm": ["温暖", "温馨", "幸福", "开心", "快乐"],
+            "dark": ["黑暗", "冰冷", "绝望", "死寂", "阴森"],
+            "hot_blooded": ["热血", "燃烧", "斗志", "不屈", "昂扬"],
+        }
+        tone_found = False
+        for tone, keywords in tone_indicators.items():
+            if sum(first_third.count(kw) for kw in keywords) >= 2:
+                tone_found = True
+                break
+
+        if tone_found:
+            score += 2
+        else:
+            score -= 1
+            issues.append("开篇基调不够鲜明，读者可能不清楚这是什么类型的故事")
+
+        # ===== 第四层：信息密度控制 =====
+        # 好的开篇：信息密度适中，读者能消化
+        # 差的开篇：信息轰炸，读者接不住
+
+        # 前五段的新信息密度（粗略估计：不同字符数 / 总字符数）
+        if first_three_len > 100:
+            unique_chars = len(set(first_three))
+            info_density = unique_chars / first_three_len
+            # 过高的信息密度可能是设定倾倒
+            if info_density > 0.4 and exposition_density > 0.3:
+                score -= 2
+                issues.append("开篇信息密度过高，读者可能消化不良")
+
+        return max(0, min(20, score))
+
+    def _score_info_dump_control(
+        self,
+        content: str,
+        paragraphs: List[str],
+        total_len: int,
+        issues: List[str],
+    ) -> int:
+        """评估设定倾倒控制（满分15分，分越高说明控制越好）"""
+        score = 12  # 基准分
+
+        # 统计设定说明关键词
+        dump_count = sum(
+            len(re.findall(pattern, content))
+            for pattern in INFO_DUMP_PATTERNS
+        )
+        dump_density = dump_count / max(total_len / 1000, 1)  # 每千字
+
+        if dump_density > 5:
+            score -= 10
+            issues.append(f"设定说明密度极高（每千字{dump_density:.1f}次），严重设定倾倒")
+        elif dump_density > 3:
+            score -= 6
+            issues.append(f"设定说明密度偏高（每千字{dump_density:.1f}次），存在设定倾倒风险")
+        elif dump_density > 1.5:
+            score -= 3
+            issues.append(f"设定说明密度略高（每千字{dump_density:.1f}次），建议控制")
+
+        # 检测第一段的设定密度（最关键位置）
+        first_para = paragraphs[0] if paragraphs else ""
+        first_dump_count = sum(
+            len(re.findall(pattern, first_para))
+            for pattern in INFO_DUMP_PATTERNS
+        )
+        if first_dump_count >= 3:
+            score -= 5
+            issues.append("首段就有大量设定说明，这是开篇大忌")
+
+        # 检测是否有长段落的纯说明（超过200字且对话极少）
+        for i, para in enumerate(paragraphs[:5]):  # 只检查前五段
+            if len(para) > 300:
+                dialogue_marks = para.count('"') + para.count('"')
+                if dialogue_marks <= 2:  # 几乎没有对话
+                    score -= 2
+                    issues.append(f"第{i+1}段是超过300字的长说明段落，建议拆分或融入行动")
+                    break  # 只扣一次
+
+        return max(0, min(15, score))
+
+    def _score_no_middle_feeling(
+        self,
+        content: str,
+        total_len: int,
+        issues: List[str],
+    ) -> int:
+        """评估"中间感"排除程度（满分15分，分越高说明越不像中间）
+
+        V20.5.1 修复：大幅降低检测阈值，增加更多中间感模式。
+        真正的好开篇应该让读者感觉"这就是故事的起点"，
+        而不是"故事已经进行到一半，我来晚了"。
+        """
+        score = 10  # 基准分（降低基准，更容易拉开差距）
+
+        # ===== 第一层：回忆/往事检测 =====
+        # 扩展中间感关键词
+        middle_patterns = [
+            # 直接回忆
+            r"回忆(起)?", r"回想(起)?", r"记得", r"忘不了", r"想起",
+            r"那时候", r"那一年", r"那天", r"当时", r"以前", r"从前", r"过去",
+            r"小时候", r"当年", r"那时", r"往事", r"过去的",
+            # 指代前文
+            r"正如(之前|前面|上文)", r"就像之前(说的|提到)",
+            r"如前所述", r"前面提到", r"上文说过",
+            # 延续感
+            r"继续", r"接着", r"随后", r"之后",
+            r"果然", r"不出所料",
+            # 关系确认（假设读者已知）
+            r"你知道的", r"你也清楚", r"正如你所知",
+            # 补充说明型（暗示前面有内容）
+            r"对了", r"话说回来", r"顺便说一下",
+        ]
+
+        middle_count = 0
+        for pattern in middle_patterns:
+            middle_count += len(re.findall(pattern, content))
+
+        middle_density = middle_count / max(total_len / 1000, 1)  # 每千字
+
+        # 大幅降低阈值——好的开篇几乎不应该有这些词
+        if middle_density > 3:
+            score -= 7
+            issues.append(f"回忆/往事提及密度高（每千字{middle_density:.1f}次），有明显'中间感'")
+        elif middle_density > 1.5:
+            score -= 4
+            issues.append(f"回忆/往事提及偏多（每千字{middle_density:.1f}次），轻微'中间感'")
+        elif middle_density > 0.5:
+            score -= 2
+        else:
+            score += 2  # 几乎没有回忆词，说明是真正的起点
+
+        # ===== 第二层：设定倾倒型"中间感" =====
+        # 开篇就讲一堆背景设定，读者感觉像是"跳过了序章直接进正文"
+        first_20_percent = content[:total_len // 5]  # 前20%
+        dump_indicators = ["这个世界", "所谓", "也就是说", "分为", "包括", "制度",
+                          "体系", "等级", "境界", "历史", "起源", "自古以来"]
+        dump_in_opening = sum(first_20_percent.count(w) for w in dump_indicators)
+
+        if dump_in_opening >= 5:
+            score -= 4
+            issues.append("开篇就有大量设定介绍，读起来像'从故事中间开始的背景说明'")
+        elif dump_in_opening >= 3:
+            score -= 2
+
+        # ===== 第三层：人物关系假设检测 =====
+        # 如果开篇就出现复杂人物关系指代（暗示读者已经认识这些人）
+        relation_patterns = [
+            r"还是老样子", r"和往常一样", r"果然不出所料",
+            r"他又", r"她又", r"还是那个",
+        ]
+        relation_hits = sum(
+            len(re.findall(p, first_20_percent)) for p in relation_patterns
+        )
+        if relation_hits >= 2:
+            score -= 2
+
+        # ===== 第四层：正面检测——开篇标志 =====
+        # 检测是否有明确的"起点"感
+        opening_markers = [
+            r"第一次", r"从那天起", r"故事开始", r"一切的开始",
+            r"最初", r"起初", r"一开始",
+        ]
+        marker_count = sum(
+            len(re.findall(p, content)) for p in opening_markers
+        )
+        if marker_count >= 1 and middle_density < 1:
+            score += 2  # 有明确起点标志
+
+        return max(0, min(15, score))
+
+    def _score_cliffhanger(
+        self,
+        paragraphs: List[str],
+        content: str,
+        issues: List[str],
+    ) -> int:
+        """评估章末悬念强度（满分10分）
+
+        V20.5.1 修复：不再只看最后两段的关键词数量。
+        真正的章末悬念是"张力累积后的爆发"——
+        看最后15%内容的张力是否在上升，以及收尾是否留足钩子。
+        """
+        score = 4  # 基准分（降低基准）
+        total_len = len(content)
+
+        if len(paragraphs) < 2 or total_len < 200:
+            return 2
+
+        # ===== 第一层：章末张力曲线检测 =====
+        # 取最后15%内容，按位置分成前半和后半，看张力是否上升
+        last_15_percent = content[int(total_len * 0.85):]
+        midpoint = len(last_15_percent) // 2
+        last_first_half = last_15_percent[:midpoint]
+        last_second_half = last_15_percent[midpoint:]
+
+        tension_words = [
+            "突然", "忽然", "就在这时", "紧接着", "下一秒",
+            "危机", "危险", "降临", "袭来", "逼近", "迫近",
+            "没想到", "竟然", "居然", "难以置信", "不可思议",
+            "真相", "秘密", "发现", "露出", "揭晓",
+            "冲进来", "撞开", "破门", "闯入",
+            "尖叫", "惊呼", "大喊", "怒吼",
+            "浑身一震", "心头一紧", "脸色大变", "瞳孔骤缩",
+        ]
+
+        first_half_tension = sum(last_first_half.count(w) for w in tension_words)
+        second_half_tension = sum(last_second_half.count(w) for w in tension_words)
+
+        # 张力上升 → 加分
+        if second_half_tension > first_half_tension and second_half_tension >= 2:
+            score += 3
+        elif second_half_tension >= 3:
+            score += 2
+        elif second_half_tension >= 1:
+            score += 1
+
+        # 张力下降 → 扣分
+        if first_half_tension > second_half_tension * 2 and first_half_tension >= 2:
+            score -= 2
+            issues.append("章末张力呈下降趋势，收尾疲软")
+
+        # ===== 第二层：章末钩子类型检测 =====
+        # 检测最后5%内容中的钩子类型
+        last_5_percent = content[int(total_len * 0.95):]
+        hook_types_found = 0
+
+        # 类型1：危机降临型
+        crisis_patterns = [
+            r"就在这时", r"突然", r"忽然", r"下一秒", r"紧接着",
+            r"冲了进来", r"撞开", r"破门而入",
+            r"出事了", r"不好了", r"快", r"赶紧",
+        ]
+        if any(re.search(p, last_5_percent) for p in crisis_patterns):
+            hook_types_found += 1
+
+        # 类型2：真相/发现型
+        discovery_patterns = [
+            r"发现", r"看到", r"看清", r"认出", r"原来是",
+            r"真相", r"竟然是", r"居然是", r"没错",
+        ]
+        if any(re.search(p, last_5_percent) for p in discovery_patterns):
+            hook_types_found += 1
+
+        # 类型3：悬念疑问型
+        if '?' in last_5_percent or '？' in last_5_percent:
+            hook_types_found += 1
+
+        # 类型4：未知声音/信息型
+        message_patterns = [
+            r"声音(响起|传来|说)", r"脑海中(响起|浮现)",
+            r"系统提示", r"消息", r"通知",
+        ]
+        if any(re.search(p, last_5_percent) for p in message_patterns):
+            hook_types_found += 1
+
+        if hook_types_found >= 3:
+            score += 2
+        elif hook_types_found >= 2:
+            score += 1
+
+        # ===== 第三层：结尾方式检测 =====
+        # 取最后一段
+        last_para = paragraphs[-1] if paragraphs else ""
+        last_para_len = len(last_para)
+
+        # 好的结尾：短而有力（一句话或一个画面）
+        if last_para_len < 80 and second_half_tension >= 1:
+            score += 1  # 短而有力的收尾
+
+        # 坏的结尾：问题解决式
+        resolution_patterns = [
+            r"终于.{0,10}(解决了|结束了|完成了|成功了)",
+            r"一切都.{0,5}(结束了|过去了|好起来了)",
+            r"安然(入睡|无恙)", r"进入梦乡", r"沉沉睡去",
+            r"恢复了(平静|正常)", r"一切如常",
+        ]
+        resolution_hit = False
+        for p in resolution_patterns:
+            if re.search(p, last_15_percent):
+                resolution_hit = True
+                break
+
+        if resolution_hit:
+            score -= 3
+            issues.append("章末以问题解决/平静收尾，缺少钩子驱动读者继续阅读")
+
+        # ===== 第四层："下一章点击欲"评估 =====
+        # 章末留下未解问题的数量和强度
+        unresolved = 0
+        # 检测章末是否有明确的未知
+        if second_half_tension >= 2 and not resolution_hit:
+            unresolved += 1
+        # 有悬念疑问
+        if '?' in last_5_percent or '？' in last_5_percent:
+            unresolved += 1
+        # 有突发事件但没说结果
+        if any(re.search(p, last_5_percent) for p in crisis_patterns):
+            # 突发事件 + 短结尾 → 强钩子（读者想知道结果）
+            if last_para_len < 100:
+                unresolved += 1
+
+        if unresolved >= 3:
+            score += 1
+        elif unresolved == 0 and second_half_tension == 0:
+            score -= 1
+            issues.append("章末没有留下明确的悬念或钩子")
+
+        return max(0, min(10, score))
+
+    # -------------------------------------------------------------------------
+    #  第二层：结构级评分
+    # -------------------------------------------------------------------------
+
+    def _structure_based_scoring(
+        self,
+        content: str,
+        chapter_num: int,
+        genre_tags: List[str],
+    ) -> Dict[str, Any]:
+        """结构级评分：基于段落结构和内容分布分析"""
+        scores = {}
+        issues = []
+
+        paragraphs = [p.strip() for p in content.split('\n\n') if p.strip()]
+        total_len = len(content)
+
+        if total_len == 0 or len(paragraphs) == 0:
+            return {"scores": {}, "issues": ["空内容"], "confidence": 0}
+
+        # === 维度：开篇结构完整性（15分）===
+        structure_score = self._score_structure_completeness(
+            paragraphs, total_len, genre_tags, issues
+        )
+        scores["structure_completeness"] = structure_score
+
+        # === 维度：题材契合度（5分）===
+        genre_fit_score = self._score_genre_fit(
+            content, genre_tags, issues
+        )
+        scores["genre_fit"] = genre_fit_score
+
+        return {
+            "scores": scores,
+            "issues": issues,
+            "confidence": 0.6,
+        }
+
+    def _score_structure_completeness(
+        self,
+        paragraphs: List[str],
+        total_len: int,
+        genre_tags: List[str],
+        issues: List[str],
+    ) -> int:
+        """评估开篇结构完整性（满分15分）
+
+        V20.5.1 修复：不再生搬硬套五段式结构。
+        开篇没有唯一正确的结构，但有几种经典有效的模式。
+        检测的是"开篇是否有完整的起承转合"，而不是"是否符合某个模板"。
+
+        评估维度：
+        1. 结构类型识别（识别采用了哪种开篇结构）
+        2. 节奏曲线（张力是否合理演进）
+        3. 信息释放节奏（前密后疏 vs 前疏后密）
+        4. 结尾收束方式（钩子式 vs 解决式）
+        """
+        score = 6  # 基准分（降低基准）
+        num_paragraphs = len(paragraphs)
+
+        if num_paragraphs < 3:
+            return 3  # 段落太少，无法评估结构
+
+        # ===== 第一层：开篇结构类型识别 =====
+        # 检测前20%内容的特征，判断属于哪种开篇结构
+
+        first_20_pct = '\n'.join(paragraphs[:max(1, num_paragraphs // 5)])
+
+        # 结构类型A：异常先行型（先展示异常，再回过来介绍人物/世界）
+        # 特征：前段就有大量异常/悬念词
+        anomaly_front_words = ["突然", "奇怪", "异常", "不可思议", "竟然", "居然",
+                               "秘密", "真相", "发现", "没想到"]
+        anomaly_front_count = sum(first_20_pct.count(w) for w in anomaly_front_words)
+
+        # 结构类型B：日常渐进型（先建立日常，再出现异常）
+        daily_front_words = ["日常", "平时", "往常", "每天", "照例", "习惯"]
+        daily_front_count = sum(first_20_pct.count(w) for w in daily_front_words)
+
+        # 结构类型C：冲突切入型（直接从冲突/行动中间开始）
+        conflict_front_words = ["战斗", "打斗", "厮杀", "追杀", "逃亡", "危险", "危机"]
+        conflict_front_count = sum(first_20_pct.count(w) for w in conflict_front_words)
+
+        # 判断主结构类型
+        structure_type = "mixed"
+        if anomaly_front_count >= 3 and daily_front_count <= 1:
+            structure_type = "anomaly_first"
+        elif daily_front_count >= 2 and anomaly_front_count <= 1:
+            structure_type = "daily_first"
+        elif conflict_front_count >= 2:
+            structure_type = "conflict_first"
+
+        # ===== 第二层：各结构类型的完整性评估 =====
+        # 不同结构有不同的评估标准
+
+        if structure_type == "anomaly_first":
+            # 异常先行型的完整结构：
+            # 异常展示 → 人物/背景补充 → 异常加深/扩展 → 悬念升级
+            score += 2  # 异常先行本身就是很强的结构选择
+
+            # 检查：异常展示后，是否有人物/背景补充（中间部分）
+            mid_section = '\n'.join(paragraphs[num_paragraphs//4:num_paragraphs//2])
+            bg_indicators = ["是", "叫", "住在", "在", "从小", "因为", "所以"]
+            bg_count = sum(mid_section.count(w) for w in bg_indicators)
+            if bg_count >= 3:
+                score += 2  # 有背景补充
+            else:
+                score += 0
+                issues.append("异常先行型开篇缺少必要的人物/背景补充，读者可能跟不上")
+
+            # 检查：后半段是否有异常加深
+            second_half = '\n'.join(paragraphs[num_paragraphs//2:])
+            second_anomaly = sum(second_half.count(w) for w in anomaly_front_words)
+            if second_anomaly >= anomaly_front_count:
+                score += 2  # 异常在加深
+            elif second_anomaly >= 1:
+                score += 1
+            else:
+                score -= 1
+                issues.append("异常先行型开篇后半段缺少悬念升级，张力不足")
+
+        elif structure_type == "daily_first":
+            # 日常渐进型的完整结构：
+            # 日常建立 → 异样浮现 → 张力升级 → 章末悬念
+            score += 1  # 日常渐进是经典但偏慢的结构
+
+            # 检查：日常建立是否充分
+            if daily_front_count >= 2:
+                score += 1
+
+            # 检查：是否有异样浮现（中段）
+            mid_section = '\n'.join(paragraphs[num_paragraphs//3:2*num_paragraphs//3])
+            anomaly_indicators = ["不对劲", "奇怪", "异常", "意外", "突然", "没想到"]
+            anomaly_mid_count = sum(mid_section.count(w) for w in anomaly_indicators)
+            if anomaly_mid_count >= 2:
+                score += 2
+            elif anomaly_mid_count >= 1:
+                score += 1
+            else:
+                score -= 1
+                issues.append("日常渐进型开篇中段缺少异样浮现，节奏偏慢")
+
+            # 检查：后段是否有张力升级
+            tension_section = '\n'.join(paragraphs[2*num_paragraphs//3:])
+            tension_indicators = ["紧张", "危机", "危险", "冲突", "对抗", "挣扎"]
+            tension_count = sum(tension_section.count(w) for w in tension_indicators)
+            if tension_count >= 2:
+                score += 2
+            elif tension_count >= 1:
+                score += 1
+            else:
+                score -= 1
+
+        elif structure_type == "conflict_first":
+            # 冲突切入型的完整结构：
+            # 冲突现场 → 闪回/解释 → 冲突升级 → 更大危机
+            score += 2  # 冲突切入是很强的结构
+
+            # 检查：冲突中是否有人物介绍（自然融入）
+            if num_paragraphs >= 4:
+                early_section = '\n'.join(paragraphs[:num_paragraphs//3])
+                has_char_action = bool(re.search(
+                    r'[\u4e00-\u9fa5]{2,3}(说|道|想|看|听|走|站)',
+                    early_section
+                ))
+                if has_char_action:
+                    score += 2
+                else:
+                    score -= 1
+                    issues.append("冲突切入型开篇缺少人物形象建立，读者难以代入")
+
+            # 检查：冲突是否在升级
+            first_conflict = sum(first_20_pct.count(w) for w in conflict_front_words)
+            last_section = '\n'.join(paragraphs[2*num_paragraphs//3:])
+            last_conflict = sum(last_section.count(w) for w in conflict_front_words)
+            if last_conflict >= first_conflict:
+                score += 2  # 冲突在升级
+            else:
+                score -= 1
+
+        else:  # 混合型/不确定型
+            # 评估整体节奏是否有起伏
+            # 计算张力曲线的变化
+            tension_words = ["突然", "奇怪", "危机", "危险", "紧张", "冲突", "没想到"]
+            tension_by_third = []
+            third_size = max(1, num_paragraphs // 3)
+
+            for i in range(3):
+                start = i * third_size
+                end = (i + 1) * third_size if i < 2 else num_paragraphs
+                section = '\n'.join(paragraphs[start:end])
+                tension_by_third.append(sum(section.count(w) for w in tension_words))
+
+            # 张力递增 → 好结构
+            if tension_by_third[2] > tension_by_third[1] > tension_by_third[0]:
+                score += 3
+            elif tension_by_third[2] > tension_by_third[0]:
+                score += 2
+            elif tension_by_third[0] > tension_by_third[2]:
+                score -= 2
+                issues.append("开篇节奏前紧后松，整体呈下降趋势")
+            else:
+                score += 1
+
+        # ===== 第三层：通用结构质量检查 =====
+
+        # 检查：开头和结尾的呼应/对比
+        first_para = paragraphs[0]
+        last_para = paragraphs[-1]
+
+        # 开头结尾有反差 → 结构完整的标志（现状改变了）
+        first_anomaly = sum(first_para.count(w) for w in ["正常", "平常", "普通", "安静", "平静"])
+        last_anomaly = sum(last_para.count(w) for w in ["异常", "奇怪", "危机", "危险", "变了"])
+        if first_anomaly >= 1 and last_anomaly >= 1:
+            score += 1  # 有"日常→异常"的转变
+
+        # 检查：段落数是否合理（太少结构不完整，太多太散）
+        if num_paragraphs < 5:
+            score -= 1
+            if num_paragraphs < 3:
+                issues.append("开篇段落过少，结构不完整")
+        elif num_paragraphs > 50:
+            score -= 1
+            issues.append("开篇段落过多，结构偏松散")
+
+        return max(0, min(15, score))
+
+    def _score_genre_fit(
+        self,
+        content: str,
+        genre_tags: List[str],
+        issues: List[str],
+    ) -> int:
+        """评估题材契合度（满分5分）"""
+        if not genre_tags:
+            return 3  # 没有题材信息，给中间分
+
+        genre_str = ' '.join(genre_tags).lower()
+        score = 3  # 基准分
+
+        # 玄幻/仙侠：应该有修炼/境界/宗门等元素
+        xianxia_keywords = ["修炼", "灵力", "真气", "灵气", "境界", "修为", "宗门", "修仙"]
+        if any(g in genre_str for g in ["玄幻", "仙侠"]):
+            xianxia_count = sum(content.count(kw) for kw in xianxia_keywords)
+            if xianxia_count >= 3:
+                score += 2
+            elif xianxia_count >= 1:
+                score += 1
+            else:
+                score -= 1
+                issues.append("玄幻/仙侠题材开篇缺少修炼体系相关元素，题材辨识度不足")
+
+        # 悬疑/推理：应该有案件/谜团/线索等元素
+        mystery_keywords = ["案件", "尸体", "线索", "证据", "谜团", "真相", "嫌疑", "推理"]
+        if any(g in genre_str for g in ["悬疑", "推理"]):
+            mystery_count = sum(content.count(kw) for kw in mystery_keywords)
+            if mystery_count >= 3:
+                score += 2
+            elif mystery_count >= 1:
+                score += 1
+            else:
+                score -= 1
+                issues.append("悬疑/推理题材开篇缺少案件或谜团元素，题材辨识度不足")
+
+        # 言情：应该有情感/相遇等元素
+        romance_keywords = ["心动", "心跳", "喜欢", "爱", "相遇", "重逢", "眼神"]
+        if "言情" in genre_str:
+            romance_count = sum(content.count(kw) for kw in romance_keywords)
+            if romance_count >= 3:
+                score += 2
+            elif romance_count >= 1:
+                score += 1
+            # 言情即使没有也不扣分，因为可能是慢热型
+
+        # 科幻：应该有科技/未来/宇宙等元素
+        scifi_keywords = ["科技", "未来", "宇宙", "飞船", "机器人", "AI", "基因", "量子"]
+        if "科幻" in genre_str:
+            scifi_count = sum(content.count(kw) for kw in scifi_keywords)
+            if scifi_count >= 3:
+                score += 2
+            elif scifi_count >= 1:
+                score += 1
+            else:
+                score -= 1
+                issues.append("科幻题材开篇缺少科技/未来元素，题材辨识度不足")
+
+        return max(0, min(5, score))
+
+    # -------------------------------------------------------------------------
+    #  第三层：语义级近似评分
+    # -------------------------------------------------------------------------
+
+    def _semantic_approx_scoring(
+        self,
+        content: str,
+        chapter_num: int,
+        genre_tags: List[str],
+        chapter_outline: Optional[Dict[str, Any]],
+    ) -> Dict[str, Any]:
+        """语义级近似评分（不依赖LLM的高级规则分析）
+
+        这是 LLM 深度检查的轻量替代版，用于无 LLM 环境下的补充评分。
+        主要从内容连贯性、信息密度变化曲线等角度进行分析。
+        """
+        scores = {}
+        issues = []
+
+        paragraphs = [p.strip() for p in content.split('\n\n') if p.strip()]
+        total_len = len(content)
+
+        if total_len < 500:
+            return {"scores": {}, "issues": ["内容过短，无法进行语义级分析"], "confidence": 0.3}
+
+        # 信息密度曲线分析（每段的信息量变化）
+        # 简化：用每段的长度变化和新词出现率来近似
+        info_density_curve = []
+        seen_chars = set()
+        for para in paragraphs:
+            new_chars = len(set(para) - seen_chars)
+            seen_chars.update(set(para))
+            info_density_curve.append(new_chars / max(len(para), 1))
+
+        # 理想的开篇信息密度曲线：高 → 中 → 高（钩子高，日常中，悬念高）
+        # 这里做一个简化评估
+        if len(info_density_curve) >= 5:
+            first_third_avg = sum(info_density_curve[:len(info_density_curve)//3]) / (len(info_density_curve)//3)
+            middle_avg = sum(info_density_curve[len(info_density_curve)//3:2*len(info_density_curve)//3]) / (len(info_density_curve)//3)
+            last_third_avg = sum(info_density_curve[2*len(info_density_curve)//3:]) / max(len(info_density_curve) - 2*len(info_density_curve)//3, 1)
+
+            # 如果前1/3信息密度最低，说明开头在铺垫（可能偏弱）
+            if first_third_avg < middle_avg * 0.7:
+                issues.append("开篇前段信息密度偏低，可能缺少抓人的亮点")
+
+            # 如果最后1/3信息密度没有回升，说明结尾平淡
+            if last_third_avg < middle_avg * 0.8:
+                issues.append("章末信息密度下降，可能悬念感不足")
+
+        # 对话与叙述比例分析
+        dialogue_chars = len(re.findall(r'"[^"]*"', content)) + len(re.findall(r'"[^"]*"', content))
+        dialogue_ratio = dialogue_chars / max(total_len, 1)
+
+        # 开篇对话比例过高可能是问题（读者还不认识人物）
+        if chapter_num == 1 and dialogue_ratio > 0.4:
+            issues.append(f"第一章对话比例过高（{dialogue_ratio:.0%}），读者可能跟不上人物关系")
+
+        return {
+            "scores": scores,  # 语义级主要补充issues，分数融合时作为修正
+            "issues": issues,
+            "confidence": 0.4,
+        }
+
+    # -------------------------------------------------------------------------
+    #  评分融合
+    # -------------------------------------------------------------------------
+
+    def _merge_scores(
+        self,
+        rule_result: Dict[str, Any],
+        structure_result: Dict[str, Any],
+        semantic_result: Dict[str, Any],
+    ) -> Dict[str, Any]:
+        """融合三层评分结果"""
+
+        # 合并各维度分数
+        all_scores = {}
+        all_scores.update(rule_result.get("scores", {}))
+        all_scores.update(structure_result.get("scores", {}))
+        # semantic 不直接提供维度分数，而是作为修正
+
+        # 确保所有维度都有分数
+        for dim in self.weights.keys():
+            if dim not in all_scores:
+                all_scores[dim] = self._get_default_score(dim)
+
+        # 计算加权总分
+        total_weighted = 0
+        total_weight = 0
+        for dim, weight in self.weights.items():
+            score = all_scores.get(dim, 0)
+            # 按权重占比归一化
+            normalized = score  # 各维度分数已经是该维度的满分制
+            total_weighted += normalized
+            total_weight += weight
+
+        total_score = round(total_weighted) if total_weight > 0 else 0
+
+        # 合并所有问题
+        all_issues = []
+        all_issues.extend(rule_result.get("issues", []))
+        all_issues.extend(structure_result.get("issues", []))
+        all_issues.extend(semantic_result.get("issues", []))
+
+        # 去重并排序（问题严重程度近似：越先出现的规则问题通常越严重）
+        unique_issues = list(dict.fromkeys(all_issues))
+
+        # 生成改进建议
+        suggestions = self._generate_suggestions(all_scores, unique_issues)
+
+        return {
+            "total_score": max(0, min(100, total_score)),
+            "dimensions": all_scores,
+            "issues": unique_issues,
+            "suggestions": suggestions,
+            "check_method": "rule_based",
+        }
+
+    def _generate_suggestions(
+        self,
+        scores: Dict[str, int],
+        issues: List[str],
+    ) -> List[str]:
+        """根据低分维度生成具体的改进建议"""
+        suggestions = []
+
+        # 钩子弱
+        if scores.get("hook_strength", 20) < 12:
+            suggestions.append("强化首段钩子：用一个异常画面、冲突场景或悬念问题开篇，避免背景介绍")
+            suggestions.append("建议将最有冲击力的场景或问题放在第一段，不要铺垫太久")
+
+        # 读者认知弱
+        if scores.get("reader_cognition", 20) < 12:
+            suggestions.append("在前五段内明确建立：主角是谁、在哪里、在做什么")
+            suggestions.append("通过场景描写建立时空感，让读者知道故事发生在何时何地")
+
+        # 设定倾倒严重
+        if scores.get("info_dump_control", 15) < 8:
+            suggestions.append("大幅减少开篇的设定说明，把世界观信息融入角色的行动和遭遇中")
+            suggestions.append("不要用'这个世界...'、'所谓...'等百科式句式介绍设定")
+            suggestions.append("设定揭露要'按需分配'，读者需要知道的时候再告诉他们")
+
+        # 中间感强
+        if scores.get("no_middle_feeling", 15) < 8:
+            suggestions.append("减少开篇的回忆和往事提及，先建立'现在'再讲'过去'")
+            suggestions.append("避免使用'正如之前'、'你知道的'等假设读者有前置认知的表述")
+            suggestions.append("确保开篇有'从零开始'的感觉，而不是'故事已经进行到一半'")
+
+        # 结构不完整
+        if scores.get("structure_completeness", 15) < 8:
+            suggestions.append("参考五段式开篇结构：钩子 → 日常建立 → 异样浮现 → 张力升级 → 章末悬念")
+            suggestions.append("确保开篇有'日常建立'阶段，让读者先认识主角的正常生活")
+
+        # 章末悬念弱
+        if scores.get("cliffhanger_quality", 10) < 5:
+            suggestions.append("强化章末悬念：用一个惊人发现、意外反转或危机降临收尾")
+            suggestions.append("章末留一个读者想知道答案的问题，驱动他们点击下一章")
+
+        if not suggestions and issues:
+            suggestions.append("整体开篇质量尚可，但仍有优化空间，建议针对上述具体问题进行调整")
+
+        return suggestions
+
+    # -------------------------------------------------------------------------
+    #  辅助方法
+    # -------------------------------------------------------------------------
+
+    def _is_opening_chapter(
+        self,
+        chapter_num: int,
+        total_chapters: Optional[int],
+        genre_tags: List[str],
+    ) -> bool:
+        """判断是否为开篇章节（复用 OpeningChapterEngine 的算法）"""
+        try:
+            from .opening_chapter_engine import OpeningChapterEngine
+            tc = total_chapters if total_chapters and total_chapters > 0 else 10
+            return OpeningChapterEngine.calculate_opening_chapters(tc, genre_tags) >= chapter_num
+        except Exception:
+            # 降级：保守判断前3章
+            return chapter_num <= 3
+
+    def _get_grade(self, score: int) -> str:
+        """根据分数获取等级"""
+        if score >= self.thresholds["excellent"]:
+            return "excellent"
+        elif score >= self.thresholds["good"]:
+            return "good"
+        elif score >= self.thresholds["pass"]:
+            return "pass"
+        elif score >= self.thresholds["weak"]:
+            return "weak"
+        else:
+            return "fail"
+
+    def _detect_red_flags(
+        self,
+        dimensions: Dict[str, int],
+        issues: List[str],
+    ) -> List[str]:
+        """检测红旗警告（严重问题）"""
+        red_flags = []
+
+        # 钩子极弱
+        if dimensions.get("hook_strength", 20) < 8:
+            red_flags.append("开篇钩子极弱，读者可能看完第一段就放弃")
+
+        # 严重设定倾倒
+        if dimensions.get("info_dump_control", 15) < 5:
+            red_flags.append("严重设定倾倒，开篇像百科全书而不是小说")
+
+        # 强烈中间感
+        if dimensions.get("no_middle_feeling", 15) < 5:
+            red_flags.append("强烈的'中间感'，读起来像是从故事中间截取的一段")
+
+        # 读者认知严重缺失
+        if dimensions.get("reader_cognition", 20) < 8:
+            red_flags.append("读者认知严重缺失，读者不知道在看什么故事")
+
+        return red_flags
+
+    def _get_default_score(self, dimension: str) -> int:
+        """获取某维度的默认分数（中等偏下，保守估计）"""
+        max_score = self.weights.get(dimension, 10)
+        return int(max_score * 0.6)  # 60% 作为默认
+
+    def _non_opening_result(self) -> Dict[str, Any]:
+        """非开篇章节的返回结果"""
+        return {
+            "total_score": None,
+            "grade": "non_opening",
+            "dimensions": {},
+            "issues": [],
+            "suggestions": [],
+            "red_flags": [],
+            "check_method": "skipped",
+            "is_opening": False,
+        }
+
+    # -------------------------------------------------------------------------
+    #  报告生成
+    # -------------------------------------------------------------------------
+
+    def generate_report(self, score_result: Dict[str, Any]) -> str:
+        """生成人类可读的评分报告"""
+        if score_result.get("grade") == "non_opening":
+            return "非开篇章节，跳过开篇专项评分"
+
+        lines = []
+        lines.append("=" * 60)
+        lines.append("  开篇专项评分报告 · V20.5严苛版")
+        lines.append("=" * 60)
+        lines.append("")
+
+        # 总分和等级
+        total = score_result.get("total_score", 0)
+        grade = score_result.get("grade", "unknown")
+        grade_names = {
+            "excellent": "优秀 🌟",
+            "good": "良好 👍",
+            "pass": "及格 ⚠️",
+            "weak": "偏弱 ❌",
+            "fail": "不合格 🚨",
+        }
+        grade_name = grade_names.get(grade, grade)
+        lines.append(f"  总分：{total}/100   等级：{grade_name}")
+        lines.append("")
+
+        # 及格线提示
+        pass_line = self.thresholds["pass"]
+        if total < pass_line:
+            lines.append(f"  ⚠️  未达到开篇及格线（{pass_line}分），建议重写开篇")
+            lines.append("")
+
+        # 各维度得分
+        lines.append("-" * 60)
+        lines.append("  各维度得分")
+        lines.append("-" * 60)
+        lines.append("")
+
+        dim_names = {
+            "hook_strength": "钩子强度",
+            "reader_cognition": "读者认知建立",
+            "structure_completeness": "开篇结构完整性",
+            "info_dump_control": "设定倾倒控制",
+            "no_middle_feeling": "\"中间感\"排除",
+            "cliffhanger_quality": "章末悬念强度",
+            "genre_fit": "题材契合度",
+        }
+
+        dimensions = score_result.get("dimensions", {})
+        for dim, weight in self.weights.items():
+            score = dimensions.get(dim, 0)
+            name = dim_names.get(dim, dim)
+            # 进度条
+            bar_len = 20
+            filled = int(score / weight * bar_len)
+            bar = "█" * filled + "░" * (bar_len - filled)
+            lines.append(f"  {name:<15} {score:>2}/{weight:<2}  {bar}")
+
+        lines.append("")
+
+        # 红旗警告
+        red_flags = score_result.get("red_flags", [])
+        if red_flags:
+            lines.append("-" * 60)
+            lines.append("  🚨 红旗警告（严重问题）")
+            lines.append("-" * 60)
+            lines.append("")
+            for i, flag in enumerate(red_flags, 1):
+                lines.append(f"  {i}. {flag}")
+            lines.append("")
+
+        # 问题列表
+        issues = score_result.get("issues", [])
+        if issues:
+            lines.append("-" * 60)
+            lines.append("  发现的问题")
+            lines.append("-" * 60)
+            lines.append("")
+            for i, issue in enumerate(issues, 1):
+                lines.append(f"  {i}. {issue}")
+            lines.append("")
+
+        # 改进建议
+        suggestions = score_result.get("suggestions", [])
+        if suggestions:
+            lines.append("-" * 60)
+            lines.append("  改进建议")
+            lines.append("-" * 60)
+            lines.append("")
+            for i, suggestion in enumerate(suggestions, 1):
+                lines.append(f"  {i}. {suggestion}")
+            lines.append("")
+
+        lines.append("=" * 60)
+
+        return "\n".join(lines)

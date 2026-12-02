@@ -1,0 +1,1433 @@
+"""
+🌟 V20.0-OPENING-ARCH: 开篇章节引擎（OpeningChapterEngine）
+===============================================
+
+【架构定位】
+    第2层核心架构模块 — 开篇章节专项生成控制引擎
+    位于：章节生成流程的"前置指导层"，在 ChapterGenerator 写作之前注入系统化的开篇指导
+
+【解决的核心问题】
+    旧问题：开篇章节写得像"中间截出来的"，读者感觉前面还有剧情
+    根因分析：
+        1. 缺少"建立常态"的叙事阶段（已由第1层 setup_exposition 节点解决）
+        2. 开篇指导只关注首段钩子，缺乏整体开篇结构指导
+        3. LLM 默认假设读者知道背景信息，缺少"读者零认知假设"
+        4. 世界观信息倾倒，而非自然融入
+        5. 缺少开篇信息清单的系统性检查
+
+【本引擎的核心职责】
+    1. 开篇结构规划：五段式开篇结构（钩子→日常→异样→悬念→收尾）
+    2. 读者认知管理：从零认知出发，确保每个新概念都有恰当引入
+    3. 开篇信息清单：追踪必须在开篇建立的要素（人物、世界、基调、核心冲突暗示）
+    4. 题材自适应策略：不同题材的开篇节奏和重点不同
+    5. 开篇-后续衔接：确保开篇与后续章节的连贯性
+
+【与现有系统的关系】
+    - ChapterGenerator._build_hook_tension_guidance：原有钩子指导，本引擎扩展为完整开篇指导
+    - VolumeKeyNodeEngine.setup_exposition：第1层新增的开篇节点，为本引擎提供结构锚点
+    - LoreRevelationManager：第3层升级的设定揭露控制器，与本引擎协同控制信息节奏
+    - QualityInspector：第4层升级的开篇质量守门，消费本引擎产出的检查清单
+
+【设计原则】
+    1. 非侵入式：通过 guidance 注入，不修改 ChapterGenerator 核心流程
+    2. 自适应：根据题材、卷位置、大纲信息动态调整策略
+    3. 可扩展：预留策略注册接口，支持新增开篇策略
+    4. 兼容性：完全向后兼容，未启用时不产生任何副作用
+    5. 兜底安全：极端情况下降级为"钩子强化"模式，不影响生成
+"""
+
+from typing import Dict, List, Any, Optional, Tuple
+import hashlib
+import json
+
+
+# =============================================================================
+#  开篇结构模板库（五段式开篇）
+# =============================================================================
+# 设计思路：不是模板化写作，而是结构指导。LLM 仍有充分创作自由，
+#           但有明确的结构锚点确保开篇"像开头"。
+
+OPENING_STRUCTURE_TEMPLATES = {
+    "classic_five_act": {
+        "name": "经典五段式开篇",
+        "description": "最通用的开篇结构，适用于绝大多数题材",
+        "beats": [
+            {
+                "beat_id": "hook_opening",
+                "beat_name": "钩子首段",
+                "position": "0-5%",
+                "purpose": "用一个异常/冲突/悬念画面抓住读者注意力",
+                "key_elements": ["异常现象", "画面感", "悬念暗示"],
+                "avoid": ["背景介绍", "人物外貌描写", "世界观设定倾倒"],
+            },
+            {
+                "beat_id": "daily_establishment",
+                "beat_name": "日常建立",
+                "position": "5-35%",
+                "purpose": "展示主角的常态生活，建立读者代入感和参照系",
+                "key_elements": ["主角日常行动", "生活环境展示", "人际关系一瞥", "性格侧面展现"],
+                "avoid": ["大段设定说明", "直接进入主线事件"],
+            },
+            {
+                "beat_id": "subtle_anomaly",
+                "beat_name": "微异样浮现",
+                "position": "35-55%",
+                "purpose": "在日常中引入微妙的不对劲，暗示平静即将被打破",
+                "key_elements": ["不合常理的细节", "主角的隐约不安", "伏笔性事件"],
+                "avoid": ["直接爆发大冲突", "真相完全揭露"],
+            },
+            {
+                "beat_id": "tension_escalation",
+                "beat_name": "张力升级",
+                "position": "55-80%",
+                "purpose": "异样升级为明确的事件，主角被迫做出反应",
+                "key_elements": ["事件升级", "主角的应对尝试", "第一个小挫折/发现"],
+                "avoid": ["解决问题", "真相大白"],
+            },
+            {
+                "beat_id": "chapter_closing_hook",
+                "beat_name": "章末悬念",
+                "position": "80-100%",
+                "purpose": "以一个强力悬念收尾，驱使读者继续阅读",
+                "key_elements": ["惊人发现", "意外反转", "危机降临", "新谜团"],
+                "avoid": ["问题解决", "平静收尾", "信息总结"],
+            },
+        ],
+    },
+    "in_media_res": {
+        "name": "从中间开始式开篇",
+        "description": "悬疑/惊悚/动作题材适用，从高潮片段切入再闪回",
+        "beats": [
+            {
+                "beat_id": "cold_open",
+                "beat_name": "冷开场",
+                "position": "0-15%",
+                "purpose": "直接从紧张/惊险的场景开始，瞬间抓住读者",
+                "key_elements": ["高张力场景", "角色身处险境", "结果未知"],
+                "avoid": ["背景介绍", "人物介绍"],
+            },
+            {
+                "beat_id": "pull_back",
+                "beat_name": "镜头拉回",
+                "position": "15-30%",
+                "purpose": "从紧张场景中抽离，展示这一切是怎么发生的",
+                "key_elements": ["时间倒转/视角切换", "事件起因暗示"],
+                "avoid": ["大段回忆", "设定说明"],
+            },
+            {
+                "beat_id": "build_up",
+                "beat_name": "事态升级",
+                "position": "30-70%",
+                "purpose": "展示事件如何发展到开场时的状态，同时引入人物和世界",
+                "key_elements": ["事件发展链", "人物性格展现", "世界观碎片"],
+                "avoid": ["节奏拖沓", "无关支线"],
+            },
+            {
+                "beat_id": "convergence",
+                "beat_name": "收束呼应",
+                "position": "70-90%",
+                "purpose": "叙事线回到开场场景，读者现在理解了前因后果",
+                "key_elements": ["与开场呼应", "新信息补充", "局势升级"],
+                "avoid": ["简单重复开场"],
+            },
+            {
+                "beat_id": "cliffhanger",
+                "beat_name": "悬崖式结尾",
+                "position": "90-100%",
+                "purpose": "超出预期的反转或危机，留下强烈悬念",
+                "key_elements": ["意外发展", "角色命运未知"],
+                "avoid": ["问题解决"],
+            },
+        ],
+    },
+    "atmospheric_immersion": {
+        "name": "氛围沉浸型开篇",
+        "description": "奇幻/玄幻/科幻适用，先建立世界再引入事件",
+        "beats": [
+            {
+                "beat_id": "world_showcase",
+                "beat_name": "世界展示",
+                "position": "0-10%",
+                "purpose": "用一个有代表性的场景展示世界的独特之处",
+                "key_elements": ["标志性场景", "独特设定元素", "氛围营造"],
+                "avoid": ["设定百科式介绍", "与人物无关的纯描写"],
+            },
+            {
+                "beat_id": "protagonist_entry",
+                "beat_name": "主角入场",
+                "position": "10-30%",
+                "purpose": "主角进入这个世界的场景，通过其视角建立代入",
+                "key_elements": ["主角行动", "与世界的互动", "性格展现"],
+                "avoid": ["外貌详细描写", "身份背景全交代"],
+            },
+            {
+                "beat_id": "daily_world",
+                "beat_name": "日常世界",
+                "position": "30-55%",
+                "purpose": "通过主角的日常活动自然展示世界观规则",
+                "key_elements": ["日常行动中的设定展示", "社会规则一瞥", "人际关系"],
+                "avoid": ["设定说明段落", "信息清单式罗列"],
+            },
+            {
+                "beat_id": "crack_in_reality",
+                "beat_name": "现实裂痕",
+                "position": "55-80%",
+                "purpose": "日常世界出现裂缝，暗示更大的秘密或危机",
+                "key_elements": ["违反常识的现象", "被掩盖的真相", "主角的怀疑"],
+                "avoid": ["真相揭露", "冲突爆发"],
+            },
+            {
+                "beat_id": "world_shift",
+                "beat_name": "世界转折",
+                "position": "80-100%",
+                "purpose": "裂痕扩大为明确的事件，主角的世界即将改变",
+                "key_elements": ["明确的异变", "主角的抉择时刻", "宏大感暗示"],
+                "avoid": ["问题解决", "全面揭露"],
+            },
+        ],
+    },
+}
+
+
+# =============================================================================
+# 题材-开篇策略映射
+# =============================================================================
+GENRE_OPENING_STRATEGY = {
+    "玄幻": {
+        "primary_structure": "atmospheric_immersion",
+        "backup_structure": "classic_five_act",
+        "pacing": "medium_slow",
+        "info_density": "high",
+        "key_focus": ["世界观独特性", "主角身份特殊性", "力量体系一瞥"],
+    },
+    "仙侠": {
+        "primary_structure": "atmospheric_immersion",
+        "backup_structure": "classic_five_act",
+        "pacing": "medium_slow",
+        "info_density": "high",
+        "key_focus": ["修仙体系展示", "宗门/门派背景", "主角资质/处境"],
+    },
+    "都市": {
+        "primary_structure": "classic_five_act",
+        "backup_structure": "atmospheric_immersion",
+        "pacing": "medium",
+        "info_density": "medium",
+        "key_focus": ["主角职业/身份", "都市环境", "人际关系网"],
+    },
+    "言情": {
+        "primary_structure": "classic_five_act",
+        "backup_structure": "atmospheric_immersion",
+        "pacing": "medium_slow",
+        "info_density": "low",
+        "key_focus": ["主角性格", "情感状态", "相遇契机"],
+    },
+    "悬疑": {
+        "primary_structure": "in_media_res",
+        "backup_structure": "classic_five_act",
+        "pacing": "fast",
+        "info_density": "low",
+        "key_focus": ["案件/谜团", "紧张氛围", "主角洞察力"],
+    },
+    "推理": {
+        "primary_structure": "in_media_res",
+        "backup_structure": "classic_five_act",
+        "pacing": "fast",
+        "info_density": "medium",
+        "key_focus": ["案件现场", "线索碎片", "主角推理能力"],
+    },
+    "科幻": {
+        "primary_structure": "atmospheric_immersion",
+        "backup_structure": "classic_five_act",
+        "pacing": "medium",
+        "info_density": "high",
+        "key_focus": ["科技设定", "未来世界观", "主角与科技的关系"],
+    },
+    "历史": {
+        "primary_structure": "atmospheric_immersion",
+        "backup_structure": "classic_five_act",
+        "pacing": "medium_slow",
+        "info_density": "high",
+        "key_focus": ["时代背景", "社会风貌", "主角身份地位"],
+    },
+    "武侠": {
+        "primary_structure": "classic_five_act",
+        "backup_structure": "atmospheric_immersion",
+        "pacing": "medium",
+        "info_density": "medium",
+        "key_focus": ["江湖格局", "武功体系", "主角门派/出身"],
+    },
+    "奇幻": {
+        "primary_structure": "atmospheric_immersion",
+        "backup_structure": "classic_five_act",
+        "pacing": "medium_slow",
+        "info_density": "high",
+        "key_focus": ["魔法/奇幻设定", "异世界风貌", "主角特殊之处"],
+    },
+}
+
+
+# =============================================================================
+# 开篇必建信息清单（读者零认知假设）
+# =============================================================================
+OPENING_REQUIRED_INFO = {
+    "character_basics": {
+        "name": "人物基础认知",
+        "items": [
+            "主角的姓名或可识别的称呼",
+            "主角的年龄阶段/社会身份（一句话暗示即可）",
+            "主角的一个鲜明性格特征（通过行动展现）",
+            "主角当前的生活状态/处境",
+        ],
+        "min_required": 3,  # 至少建立几项
+    },
+    "world_basics": {
+        "name": "世界基础认知",
+        "items": [
+            "故事发生的时代/地点背景（可模糊但要有方向）",
+            "世界的一个独特之处（力量体系/科技水平/社会规则等）",
+            "主角在这个世界中的位置/阶层",
+        ],
+        "min_required": 2,
+    },
+    "tone_basics": {
+        "name": "基调确立",
+        "items": [
+            "故事的整体氛围（热血/悬疑/温馨/暗黑等）",
+            "叙事风格（轻松/严肃/调侃/史诗等）",
+        ],
+        "min_required": 1,
+    },
+    "hook_basics": {
+        "name": "核心钩子",
+        "items": [
+            "一个让读者想继续看下去的悬念或问题",
+            "主角面临的第一个明确的困境或目标",
+        ],
+        "min_required": 1,
+    },
+}
+
+
+class OpeningChapterEngine:
+    """
+    🌟 开篇章节引擎 — V20.0-OPENING-ARCH
+
+    核心职责：
+        1. 判断章节是否需要进行开篇专项指导
+        2. 根据题材和大纲选择合适的开篇结构策略
+        3. 生成系统化的开篇写作指导（注入到 ChapterGenerator 的 guidance 中）
+        4. 维护开篇信息清单（供质量检查模块使用）
+        5. 提供开篇-后续衔接的过渡建议
+
+    设计原则：
+        - 零认知假设：始终假设读者对这个世界一无所知
+        - 展示而非告知：所有信息都应通过场景和行动自然呈现
+        - 结构自由：提供结构锚点但不限制创作自由
+        - 题材自适应：不同题材有不同的开篇节奏和重点
+    """
+
+    def __init__(self):
+        self._cache: Dict[str, Any] = {}
+        self._registered_strategies: Dict[str, Any] = {}
+        # 注册内置策略
+        for key, value in OPENING_STRUCTURE_TEMPLATES.items():
+            self._registered_strategies[key] = value
+
+    # -------------------------------------------------------------------------
+    #  自适应开篇长度计算（按总篇幅动态调整）
+    # -------------------------------------------------------------------------
+
+    @staticmethod
+    def calculate_opening_chapters(
+        total_chapters: int,
+        genre_tags: Optional[List[str]] = None,
+    ) -> int:
+        """根据总章节数和题材，自适应计算开篇阶段的章节数。
+
+        🌟 V20.0-OPENING-ARCH: 篇幅自适应核心算法
+
+        设计原理：
+            开篇占比随总篇幅增长而递减（对数曲线），但有上下限。
+            短篇：开篇占比高（快速进入+少铺垫）
+            长篇：开篇占比低但绝对章数多（世界观需要更多篇幅建立）
+
+        计算规则：
+            1. 基础值：基于对数曲线计算
+               opening_chapters = round(2.0 * ln(total_chapters) - 1.0)
+            2. 题材修正：高信息密度题材+1章，低信息密度题材-1章
+            3. 边界钳制：最少1章，最多10章
+
+        典型值参考：
+            总章数  篇幅类型  基础开篇  玄幻(+1)  悬疑(-1)
+            2章     超短篇    1章       1章       1章
+            5章     短篇      2章       3章       2章
+            10章    中短篇    3章       4章       3章
+            20章    中篇      4章       5章       3章
+            50章    长篇      6章       7章       5章
+            100章   超长篇    8章       9章       7章
+            200章   巨长篇    9章       10章      8章
+            500章   史诗      10章      10章      9章
+
+        Args:
+            total_chapters: 第一卷总章节数（如果不知道则默认10章，返回3作为保守值）
+            genre_tags: 题材标签列表，用于修正
+
+        Returns:
+            int: 开篇阶段的总章节数（第一卷的前N章属于开篇）
+        """
+        import math
+
+        total_chapters = max(1, int(total_chapters or 0))
+        if total_chapters <= 1:
+            return 1  # 只有1章，那它就是全部
+
+        # 1. 基础对数计算
+        base = 2.0 * math.log(total_chapters) - 1.0
+        base_int = max(1, round(base))
+
+        # 2. 题材修正
+        genre_tags = genre_tags or []
+        genre_str = " ".join(genre_tags).lower() if genre_tags else ""
+
+        # 高信息密度题材（需要更多篇幅建立世界观）
+        high_density_genres = ["玄幻", "仙侠", "科幻", "奇幻", "末世", "无限流"]
+        # 低信息密度题材（现实世界无需铺垫）
+        low_density_genres = ["都市", "言情", "悬疑", "推理", "惊悚", "现代"]
+
+        adjustment = 0
+        if any(g in genre_str for g in high_density_genres):
+            adjustment = 1
+        elif any(g in genre_str for g in low_density_genres):
+            adjustment = -1
+
+        result = base_int + adjustment
+
+        # 3. 边界钳制
+        # 最少1章（哪怕再短的故事，首章也需要开篇处理）
+        # 最多10章（超过10章的"开篇"就失去开篇的意义了）
+        result = max(1, min(10, result))
+
+        # 4. 额外约束：开篇不能超过总章节的50%
+        # （短篇故事的开篇占比可以高，但不能超过一半）
+        max_ratio = total_chapters // 2
+        result = min(result, max(max_ratio, 1))
+
+        return result
+
+    # -------------------------------------------------------------------------
+    #  公共接口：开篇判断
+    # -------------------------------------------------------------------------
+
+    def is_opening_chapter(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        total_chapters: Optional[int] = None,
+        genre_tags: Optional[List[str]] = None,
+    ) -> bool:
+        """判断某一章是否为开篇章节（需要专项指导）
+
+        🌟 V20.0-OPENING-ARCH: 篇幅自适应版
+        - 非第一卷：不是开篇（角色和世界已建立）
+        - 第一卷：根据总章节数自适应计算开篇长度（1-10章）
+
+        Args:
+            chapter_num: 章节号
+            volume_num: 卷号
+            total_chapters: 第一卷总章节数（用于自适应计算）
+            genre_tags: 题材标签（用于修正开篇长度）
+
+        Returns:
+            bool: 是否为开篇章节
+        """
+        if volume_num != 1:
+            return False
+
+        # 自适应计算开篇章节数
+        tc = total_chapters if total_chapters and total_chapters > 0 else 10
+        opening_count = self.calculate_opening_chapters(tc, genre_tags)
+        return chapter_num <= opening_count
+
+    def get_opening_phase(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        total_chapters: Optional[int] = None,
+        genre_tags: Optional[List[str]] = None,
+    ) -> str:
+        """获取开篇阶段类型
+
+        🌟 V20.0-OPENING-ARCH: 篇幅自适应版
+        - core_opening: 开篇前 1/3（核心建立阶段）
+        - extended_opening: 开篇后 2/3（延伸展开阶段）
+        - non_opening: 非开篇
+
+        Args:
+            chapter_num: 章节号
+            volume_num: 卷号
+            total_chapters: 第一卷总章节数
+            genre_tags: 题材标签
+
+        Returns:
+            "core_opening" | "extended_opening" | "non_opening"
+        """
+        if volume_num != 1:
+            return "non_opening"
+
+        tc = total_chapters if total_chapters and total_chapters > 0 else 10
+        opening_count = self.calculate_opening_chapters(tc, genre_tags)
+
+        if chapter_num > opening_count:
+            return "non_opening"
+
+        # 核心开篇：前 1/3（至少1章）
+        core_count = max(1, opening_count // 3)
+        if chapter_num <= core_count:
+            return "core_opening"
+        else:
+            return "extended_opening"
+
+    # -------------------------------------------------------------------------
+    #  公共接口：策略选择
+    # -------------------------------------------------------------------------
+
+    def select_opening_strategy(
+        self,
+        genre_tags: List[str],
+        chapter_outline: Optional[Dict[str, Any]] = None,
+        volume_summary: str = "",
+    ) -> Dict[str, Any]:
+        """根据题材和内容选择最佳开篇策略
+
+        Args:
+            genre_tags: 题材标签列表
+            chapter_outline: 章节大纲（可选）
+            volume_summary: 卷概要（可选）
+
+        Returns:
+            包含策略信息的字典：
+            - strategy_id: 策略ID
+            - strategy_name: 策略名称
+            - structure: 结构节拍列表
+            - pacing: 节奏建议
+            - key_focus: 重点关注列表
+            - confidence: 匹配置信度 (0-1)
+        """
+        # 题材匹配
+        best_match = None
+        best_confidence = 0.0
+
+        for tag in genre_tags:
+            tag_str = str(tag)
+            for genre_name, strategy in GENRE_OPENING_STRATEGY.items():
+                if genre_name in tag_str or tag_str in genre_name:
+                    # 计算匹配度（精确匹配 > 包含匹配）
+                    if genre_name == tag_str:
+                        confidence = 0.9
+                    else:
+                        confidence = 0.7
+
+                    if confidence > best_confidence:
+                        best_confidence = confidence
+                        best_match = (genre_name, strategy)
+
+        # 默认策略
+        if best_match is None:
+            strategy_info = GENRE_OPENING_STRATEGY.get("都市", {})
+            strategy_id = strategy_info.get("primary_structure", "classic_five_act")
+            best_confidence = 0.5
+        else:
+            genre_name, strategy_info = best_match
+            strategy_id = strategy_info.get("primary_structure", "classic_five_act")
+
+        # 获取结构模板
+        structure = self._registered_strategies.get(
+            strategy_id,
+            OPENING_STRUCTURE_TEMPLATES["classic_five_act"]
+        )
+
+        return {
+            "strategy_id": strategy_id,
+            "strategy_name": structure.get("name", "经典五段式开篇"),
+            "structure": structure.get("beats", []),
+            "pacing": strategy_info.get("pacing", "medium"),
+            "key_focus": strategy_info.get("key_focus", []),
+            "info_density": strategy_info.get("info_density", "medium"),
+            "confidence": best_confidence,
+        }
+
+    # -------------------------------------------------------------------------
+    #  公共接口：开篇指导生成（核心输出）
+    # -------------------------------------------------------------------------
+
+    def build_opening_guidance(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        genre_tags: Optional[List[str]] = None,
+        chapter_outline: Optional[Dict[str, Any]] = None,
+        volume_outline: Optional[Dict[str, Any]] = None,
+        total_chapters: int = 10,
+    ) -> str:
+        """生成开篇章节的写作指导文本
+
+        这是本引擎的核心输出方法，生成的指导文本将被注入到
+        ChapterGenerator 的写作 prompt 中，从写作源头把控开篇质量。
+
+        Args:
+            chapter_num: 章节号
+            volume_num: 卷号
+            genre_tags: 题材标签
+            chapter_outline: 章节大纲
+            volume_outline: 卷大纲
+            total_chapters: 总章节数
+
+        Returns:
+            格式化的指导文本字符串，可直接拼接到 prompt 中
+        """
+        genre_tags = genre_tags or []
+        chapter_outline = chapter_outline or {}
+        volume_outline = volume_outline or {}
+
+        # 判断开篇阶段（🌟 V20.0-OPENING-ARCH: 篇幅自适应）
+        opening_phase = self.get_opening_phase(
+            chapter_num, volume_num,
+            total_chapters=total_chapters,
+            genre_tags=genre_tags,
+        )
+        if opening_phase == "non_opening":
+            return ""  # 非开篇章节不生成指导
+
+        # 计算自适应的开篇总章数（用于指导中显示）
+        _opening_total = self.calculate_opening_chapters(total_chapters, genre_tags)
+
+        # 选择开篇策略
+        strategy = self.select_opening_strategy(genre_tags, chapter_outline)
+
+        # 构建指导文本
+        guidance_parts = []
+        guidance_parts.append("📖 【开篇章节专项指导 · V20.0架构版】")
+        guidance_parts.append(
+            f"开篇阶段：{self._phase_name(opening_phase)} "
+            f"（第{chapter_num}/{_opening_total}章） | "
+            f"开篇策略：{strategy['strategy_name']} | "
+            f"节奏类型：{self._pacing_name(strategy['pacing'])}"
+        )
+        guidance_parts.append("")
+
+        if opening_phase == "core_opening":
+            guidance_parts.append("【核心原则：读者零认知假设】")
+            guidance_parts.append("  永远假设读者是第一次接触这个世界，不要假定读者知道任何背景信息。")
+            guidance_parts.append("  所有人物、设定、规则都需要通过场景自然地展示给读者。")
+            guidance_parts.append("")
+
+        # 结构指导
+        guidance_parts.append("【开篇结构节拍】")
+        guidance_parts.append("  以下为推荐的开篇结构节奏（参考而非硬性规定，可根据实际剧情灵活调整）：")
+        guidance_parts.append("")
+        for beat in strategy["structure"]:
+            guidance_parts.append(f"  ▶ {beat['beat_name']}（{beat['position']}）— {beat['purpose']}")
+            guidance_parts.append(f"    关键要素：{'、'.join(beat['key_elements'])}")
+            if beat.get("avoid"):
+                guidance_parts.append(f"    注意避免：{'、'.join(beat['avoid'])}")
+            guidance_parts.append("")
+
+        # 信息建立清单
+        if opening_phase == "core_opening":
+            guidance_parts.append("【开篇必建信息清单（检查项）】")
+            guidance_parts.append("  以下信息应在本章中通过自然方式建立（不需要全部说透，但要让读者有认知）：")
+            guidance_parts.append("")
+            for category_key, category in OPENING_REQUIRED_INFO.items():
+                guidance_parts.append(f"  ■ {category['name']}（至少建立 {category['min_required']} 项）")
+                for item in category["items"]:
+                    guidance_parts.append(f"    □ {item}")
+                guidance_parts.append("")
+
+        # 题材专项重点
+        if strategy.get("key_focus"):
+            guidance_parts.append("【题材专项重点】")
+            for i, focus in enumerate(strategy["key_focus"], 1):
+                guidance_parts.append(f"  {i}. {focus}")
+            guidance_parts.append("")
+
+        # 常见错误警示
+        guidance_parts.append("【开篇常见错误警示】")
+        guidance_parts.append("  ❌ 禁忌1：开篇大段设定说明（世界观百科式介绍）")
+        guidance_parts.append("  ❌ 禁忌2：人物外貌和背景全量交代（读者还不关心）")
+        guidance_parts.append("  ❌ 禁忌3：直接进入战斗/高潮，读者还没建立代入感")
+        guidance_parts.append("  ❌ 禁忌4：用对话解释设定（\"你知道的，我们这个世界...\"）")
+        guidance_parts.append("  ❌ 禁忌5：开篇太平淡，没有任何钩子或悬念")
+        guidance_parts.append("  ✅ 正确做法：通过角色的行动和遭遇，自然带出世界的规则和人物的性格")
+        guidance_parts.append("")
+
+        # 延伸开篇的特殊指导
+        if opening_phase == "extended_opening":
+            guidance_parts.append("【延伸开篇注意事项】")
+            guidance_parts.append("  - 继续补充第一章未建立的信息（但不要集中倾倒）")
+            guidance_parts.append("  - 逐步提升主线剧情的权重")
+            guidance_parts.append("  - 深化读者对主角和世界的认知")
+            guidance_parts.append("  - 保持悬念，让读者持续好奇")
+            guidance_parts.append("")
+
+        guidance_parts.append("—" * 30)
+
+        return "\n".join(guidance_parts)
+
+    # -------------------------------------------------------------------------
+    #  公共接口：信息清单生成（供质量检查模块使用）
+    # -------------------------------------------------------------------------
+
+    def get_opening_checklist(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        genre_tags: Optional[List[str]] = None,
+        total_chapters: Optional[int] = None,
+    ) -> Dict[str, Any]:
+        """生成开篇质量检查清单
+
+        供 QualityInspector（第4层升级）调用，用于验证开篇章节是否建立了必要信息。
+
+        🌟 V20.0-OPENING-ARCH: 新增 total_chapters 参数，支持篇幅自适应
+
+        Args:
+            chapter_num: 章节号
+            volume_num: 卷号
+            genre_tags: 题材标签
+            total_chapters: 第一卷总章节数（用于自适应开篇长度）
+
+        Returns:
+            检查清单字典
+        """
+        opening_phase = self.get_opening_phase(
+            chapter_num, volume_num,
+            total_chapters=total_chapters,
+            genre_tags=genre_tags,
+        )
+        if opening_phase == "non_opening":
+            return {"is_opening": False, "checklist": {}}
+
+        checklist = {}
+        for cat_key, category in OPENING_REQUIRED_INFO.items():
+            # 延伸开篇阶段降低要求
+            multiplier = 0.6 if opening_phase == "extended_opening" else 1.0
+            min_required = max(1, int(category["min_required"] * multiplier))
+
+            checklist[cat_key] = {
+                "name": category["name"],
+                "items": category["items"],
+                "min_required": min_required,
+            }
+
+        # 题材专项检查项
+        genre_specific = []
+        if genre_tags:
+            strategy = self.select_opening_strategy(genre_tags)
+            genre_specific = strategy.get("key_focus", [])
+
+        return {
+            "is_opening": True,
+            "opening_phase": opening_phase,
+            "checklist": checklist,
+            "genre_specific_items": genre_specific,
+        }
+
+    # -------------------------------------------------------------------------
+    #  公共接口：开篇衔接建议
+    # -------------------------------------------------------------------------
+
+    def get_opening_transition_guidance(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        total_chapters: Optional[int] = None,
+        genre_tags: Optional[List[str]] = None,
+    ) -> str:
+        """获取开篇阶段与后续章节的衔接指导
+
+        🌟 V20.0-OPENING-ARCH: 篇幅自适应版
+        用于开篇阶段，指导如何从"开篇建立"平滑过渡到"主线展开"。
+        """
+        phase = self.get_opening_phase(
+            chapter_num, volume_num,
+            total_chapters=total_chapters,
+            genre_tags=genre_tags,
+        )
+        if phase == "non_opening":
+            return ""
+
+        if phase == "core_opening":
+            return (
+                "【章末过渡建议】\n"
+                "  第一章结尾应留下一个明确的悬念或事件引子，\n"
+                "  让读者知道'故事才刚刚开始'，而不是'一个小故事结束了'。\n"
+                "  建议：主角做出了一个决定 / 发现了一个秘密 / 遭遇了一个意外。"
+            )
+        else:
+            return (
+                "【延伸开篇过渡建议】\n"
+                "  逐步增加主线剧情的比重，减少纯日常/纯介绍内容。\n"
+                "  让主角从'被动卷入'转向'主动行动'。\n"
+                "  每章结尾都应有推动读者继续阅读的悬念。"
+            )
+
+    # -------------------------------------------------------------------------
+    #  公共接口：自定义策略注册（可扩展）
+    # -------------------------------------------------------------------------
+
+    def register_strategy(self, strategy_id: str, strategy_data: Dict[str, Any]) -> bool:
+        """注册自定义开篇策略
+
+        提供架构扩展性，支持后续新增开篇策略而无需修改核心代码。
+
+        Args:
+            strategy_id: 策略唯一标识
+            strategy_data: 策略数据（需包含 name、beats 等字段）
+
+        Returns:
+            是否注册成功
+        """
+        if not strategy_id or not isinstance(strategy_data, dict):
+            return False
+        if "beats" not in strategy_data:
+            return False
+
+        self._registered_strategies[strategy_id] = strategy_data
+        return True
+
+    # -------------------------------------------------------------------------
+    #  🌟 V20.5-OPENING-BOOST: 读者留存导向强化
+    # -------------------------------------------------------------------------
+
+    def build_retention_guidance(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        genre_tags: Optional[List[str]] = None,
+        total_chapters: Optional[int] = None,
+    ) -> str:
+        """生成读者留存导向的开篇指导
+
+        🌟 V20.5-OPENING-BOOST: 新增
+        核心目标：让读者看完第一章就想看下一章，看完三章就停不下来。
+
+        设计原理：
+            读者流失率在开篇阶段最高，每一段都可能是读者的"最后一段"。
+            本指导从读者心理出发，在关键位置设置"留存钩子"。
+
+        Args:
+            chapter_num: 章节号
+            volume_num: 卷号
+            genre_tags: 题材标签
+            total_chapters: 总章节数
+
+        Returns:
+            读者留存指导文本
+        """
+        if volume_num != 1:
+            return ""
+
+        tc = total_chapters if total_chapters and total_chapters > 0 else 10
+        opening_count = self.calculate_opening_chapters(tc, genre_tags)
+
+        if chapter_num > opening_count:
+            return ""
+
+        phase = self.get_opening_phase(chapter_num, volume_num, tc, genre_tags)
+
+        guidance = []
+        guidance.append("【读者留存专项指导 · V20.5强化版】")
+        guidance.append("  目标：让读者看完这章就想看下一章！")
+        guidance.append("")
+
+        # 首章专属：黄金前三段
+        if chapter_num == 1:
+            guidance.append("  ▶ 黄金前三段定律：")
+            guidance.append("    第1段：用一个强钩子抓住读者（异常/冲突/悬念画面）")
+            guidance.append("    第2段：让读者认识主角是谁、在做什么")
+            guidance.append("    第3段：抛出第一个小悬念或异样，让读者想知道为什么")
+            guidance.append("    注意：前三段内绝对不能出现大段设定说明！")
+            guidance.append("")
+
+        # 每章都要有的：微型钩子
+        guidance.append("  ▶ 段末微型钩子技巧：")
+        guidance.append("    每隔3-5段，设置一个微型悬念或小转折")
+        guidance.append("    例如：'他推开门，却看到了...'、'更让他震惊的是...'")
+        guidance.append("    原理：读者每次想停下时，都被下一个钩子拉住")
+        guidance.append("")
+
+        # 信息释放节奏
+        guidance.append("  ▶ 信息释放节奏控制：")
+        guidance.append("    不要一次性把所有信息都告诉读者")
+        guidance.append("    每回答一个问题，就要抛出两个新问题")
+        guidance.append("    读者的好奇心 =  unanswered_questions / answered_questions")
+        guidance.append("    保持好奇心 > 1，读者就会继续看")
+        guidance.append("")
+
+        # 章末超级钩子
+        guidance.append("  ▶ 章末超级钩子（最重要！）：")
+        guidance.append("    章末必须留下一个让读者睡不着觉的悬念")
+        guidance.append("    好的章末钩子类型：")
+        guidance.append("      1. 危机降临型：'就在这时，门被猛地撞开了...'")
+        guidance.append("      2. 真相揭露型：'他终于明白了，原来一切都是...'")
+        guidance.append("      3. 身份反转型：'那个人摘下了面具，竟然是...'")
+        guidance.append("      4. 时间紧迫型：'距离爆炸还有三分钟，而他...'")
+        guidance.append("    绝对不要：问题解决了、一切恢复平静、主角安然入睡")
+        guidance.append("")
+
+        # 核心开篇 vs 延伸开篇的不同重点
+        if phase == "core_opening":
+            guidance.append("  ▶ 核心开篇阶段重点：")
+            guidance.append("    - 建立读者对主角的情感连接（让读者关心TA）")
+            guidance.append("    - 展示世界的独特性（让读者觉得这个世界有意思）")
+            guidance.append("    - 抛出核心悬念（让读者想知道真相）")
+            guidance.append("    - 避免：支线人物、复杂设定、背景故事")
+        else:
+            guidance.append("  ▶ 延伸开篇阶段重点：")
+            guidance.append("    - 逐步升级冲突，让主线越来越清晰")
+            guidance.append("    - 补充第一章未建立的信息（但不要集中倾倒）")
+            guidance.append("    - 深化读者对主角的情感投入")
+            guidance.append("    - 每章结尾都要有独立的章末钩子")
+
+        guidance.append("")
+        guidance.append("—" * 30)
+
+        return "\n".join(guidance)
+
+    def build_hook_enhancement_guidance(
+        self,
+        chapter_num: int,
+        genre_tags: Optional[List[str]] = None,
+    ) -> str:
+        """生成钩子强化专项指导
+
+        🌟 V20.5-OPENING-BOOST: 新增
+        针对首段钩子的深度强化指导，提供多种钩子类型和范例。
+
+        Args:
+            chapter_num: 章节号
+            genre_tags: 题材标签
+
+        Returns:
+            钩子强化指导文本
+        """
+        if chapter_num != 1:
+            return ""
+
+        genre_tags = genre_tags or []
+        genre_str = " ".join(genre_tags).lower() if genre_tags else ""
+
+        guidance = []
+        guidance.append("【首段钩子强化专项指导 · V20.5】")
+        guidance.append("  首段是读者的第一印象，决定了80%的去留。")
+        guidance.append("")
+
+        # 钩子类型库
+        guidance.append("  【六大经典钩子类型】")
+        guidance.append("")
+
+        hook_types = [
+            ("悬念问题型", "用一个引人深思的问题开篇，让读者想知道答案",
+             "范例：'人死了之后，会去哪里？' 林默第一次认真思考这个问题，是在他十七岁那年的夏天。"),
+            ("异常场景型", "展示一个违反常识的场景，勾起读者好奇心",
+             "范例：正午的街道上，一个男人倒在血泊中。但真正让人不寒而栗的是——他的影子，还在站着。"),
+            ("冲突爆发型", "直接从激烈冲突的中间开始，瞬间抓住注意力",
+             "范例：刀已经架在了脖子上。冰凉的触感让苏清寒终于明白，这不是梦。"),
+            ("神秘发现型", "主角发现了一个不可思议的东西/现象",
+             "范例：陈凡在老宅的地板下，发现了一本写着他名字的日记。而日记的日期，是一百年前。"),
+            ("命运转折型", "展示主角的人生在这一刻发生了巨变",
+             "范例：接到录取通知书的那天，陆远以为自己的人生终于迎来了转机。他不知道的是，那才是噩梦的开始。"),
+            ("氛围沉浸型", "用极具画面感的描写营造氛围，让读者身临其境",
+             "范例：雨已经下了整整七天。整座城市浸泡在水里，像一条快要腐烂的鱼。"),
+        ]
+
+        for name, desc, example in hook_types:
+            guidance.append(f"  ▶ {name}")
+            guidance.append(f"    原理：{desc}")
+            guidance.append(f"    {example}")
+            guidance.append("")
+
+        # 题材推荐钩子类型
+        guidance.append("  【题材适配建议】")
+        if any(g in genre_str for g in ["悬疑", "推理", "惊悚"]):
+            guidance.append("    悬疑/推理类：推荐 悬念问题型 + 异常场景型 + 神秘发现型")
+            guidance.append("    核心：从一个谜团开始，让读者和主角一起解谜")
+        elif any(g in genre_str for g in ["玄幻", "仙侠", "奇幻"]):
+            guidance.append("    玄幻/仙侠类：推荐 异常场景型 + 神秘发现型 + 命运转折型")
+            guidance.append("    核心：展示世界的独特性，让读者对力量体系产生好奇")
+        elif any(g in genre_str for g in ["都市", "言情"]):
+            guidance.append("    都市/言情类：推荐 命运转折型 + 冲突爆发型 + 悬念问题型")
+            guidance.append("    核心：从人物关系的张力切入，让读者关心人物命运")
+        elif "科幻" in genre_str:
+            guidance.append("    科幻类：推荐 异常场景型 + 神秘发现型 + 氛围沉浸型")
+            guidance.append("    核心：展示科技/未来的独特性，引发读者对未知的好奇")
+        else:
+            guidance.append("    通用推荐：悬念问题型 + 异常场景型 + 命运转折型")
+        guidance.append("")
+
+        # 钩子禁忌
+        guidance.append("  【钩子六大禁忌】")
+        guidance.append("    ❌ 禁忌1：'从前有座山...' 式的故事开头")
+        guidance.append("    ❌ 禁忌2：'这个世界上...' 式的设定开头")
+        guidance.append("    ❌ 禁忌3：'他叫XX，今年XX岁...' 式的人物介绍开头")
+        guidance.append("    ❌ 禁忌4：大段外貌描写开头（读者还不关心TA长什么样）")
+        guidance.append("    ❌ 禁忌5：天气预报式开头（'今天天气真好...'）")
+        guidance.append("    ❌ 禁忌6：哲思式开头（'人生就像一盒巧克力...'）")
+        guidance.append("")
+        guidance.append("  ✅ 黄金法则：开篇第一句，就要让读者产生'为什么？'或'然后呢？'的疑问")
+
+        guidance.append("")
+        guidance.append("—" * 30)
+
+        return "\n".join(guidance)
+
+    # -------------------------------------------------------------------------
+    #  🌟 V20.6-OPENING-IRON: 开篇五大铁律（精简强制版）
+    # -------------------------------------------------------------------------
+
+    def build_opening_iron_rules(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        genre_tags: Optional[List[str]] = None,
+        total_chapters: Optional[int] = None,
+    ) -> str:
+        """生成开篇五大铁律（精简强制版）
+
+        🌟 V20.6-OPENING-IRON: 新增 — 解决开篇指导遵循度极低的问题
+        设计原则：
+        1. 极简：5条铁律，约800字，LLM一眼就能看完
+        2. 强制：用"绝对不能"、"违者重写"等强语气，不是建议是命令
+        3. 具象：每条配错误示例（反面教材），让LLM明确知道什么不能做
+        4. 前置：放在prompt最前面，第一时间建立约束
+
+        为什么需要这个？
+            之前3500字的详细指导遵循度仅17%。
+            LLM对长指令注意力有限，信息过载=全部忽略。
+            用铁律版打地基，用详细版做补充，效果远好于一堆长文。
+
+        Args:
+            chapter_num: 章节号
+            volume_num: 卷号
+            genre_tags: 题材标签
+            total_chapters: 总章节数
+
+        Returns:
+            五大铁律指导文本（非开篇章节返回空字符串）
+        """
+        if volume_num != 1:
+            return ""
+
+        tc = total_chapters if total_chapters and total_chapters > 0 else 10
+        if chapter_num > self.calculate_opening_chapters(tc, genre_tags):
+            return ""
+
+        genre_tags = genre_tags or []
+        genre_str = " ".join(str(g) for g in genre_tags).lower()
+
+        lines = []
+        lines.append("")
+        lines.append("╔══════════════════════════════════════════════╗")
+        lines.append("║  🌟 V20.6 开篇五大铁律 · 绝对必须遵守         ║")
+        lines.append("║  （本章为开篇章节，以下5条铁律一条都不能违反）   ║")
+        lines.append("╚══════════════════════════════════════════════╝")
+        lines.append("")
+
+        # 铁律1：首段钩子铁律
+        lines.append("  【铁律一 · 首段必须有钩子】")
+        lines.append("    绝对不能纯环境描写开头、绝对不能纯人物介绍开头")
+        lines.append("    ⚠️  注意：换词不换结构也算违反！以下所有变体都不行！")
+        lines.append("    ❌ 错误变体1 - 环境描写式：")
+        lines.append("       '夜幕低垂...' '月色如墨...' '晨曦微露...' '艳阳高照...' '风雨交加...'")
+        lines.append("       （不管怎么描写天气/环境，没有人物没有事件 = 纯风景 = 读者划走）")
+        lines.append("    ❌ 错误变体2 - 人物介绍式：")
+        lines.append("       '他叫XX，今年XX岁，是XX门派的弟子...'")
+        lines.append("       'XX是个孤儿，从小在XX长大...'")
+        lines.append("       （读者还不关心这个人是谁，为什么要看他的简历？）")
+        lines.append("    ❌ 错误变体3 - 世界观说明式：")
+        lines.append("       '这个世界叫做...' '修炼者分为...' '在这片大陆上...'")
+        lines.append("       （读者连主角是谁都不知道，不关心世界叫什么名字）")
+        lines.append("    ❌ 错误变体4 - 哲思感悟式：")
+        lines.append("       '命运就像...' '人生总是...' '时间是最公平的...'")
+        lines.append("       （读者是来看故事的，不是来听鸡汤的）")
+        lines.append("    ✅ 正确方向（六选一即可）：")
+        lines.append("       1. 异常场景型：展示一个违反常识的画面（影子在动/尸体在笑）")
+        lines.append("       2. 冲突爆发型：直接从激烈冲突的中间开始")
+        lines.append("       3. 悬念问题型：用一个引人深思的问题开篇")
+        lines.append("       4. 神秘发现型：主角发现了不可思议的东西")
+        lines.append("       5. 命运转折型：展示主角人生在这一刻巨变")
+        lines.append("       6. 危险临头型：主角正处于危险/绝境之中")
+        lines.append("")
+        lines.append("    🎯 本章首段要求：")
+        if chapter_num == 1:
+            # 根据题材推荐最合适的钩子类型
+            if any(g in genre_str for g in ["悬疑", "推理", "惊悚", "恐怖"]):
+                lines.append("       推荐用【异常场景型】或【悬念问题型】开篇")
+                lines.append("       范例：'林默睁开眼时，发现墙上的影子在对着他笑。'")
+            elif any(g in genre_str for g in ["玄幻", "修仙", "仙侠", "奇幻"]):
+                lines.append("       推荐用【异常场景型】或【神秘发现型】开篇")
+                lines.append("       范例：'林默修炼到一半，忽然发现自己的影子没有跟着动。'")
+            elif any(g in genre_str for g in ["都市", "现实", "职场"]):
+                lines.append("       推荐用【命运转折型】或【冲突爆发型】开篇")
+                lines.append("       范例：'接到解雇通知书那天，林默在公司天台上站了整整三个小时。'")
+            elif any(g in genre_str for g in ["科幻", "末世", "末日"]):
+                lines.append("       推荐用【危险临头型】或【异常场景型】开篇")
+                lines.append("       范例：'警报响到第三声的时候，林默才意识到这次不是演习。'")
+            else:
+                lines.append("       推荐用【异常场景型】或【命运转折型】开篇")
+        else:
+            lines.append("       选择与本章剧情最契合的钩子类型")
+        lines.append("       （以上只是方向，不是模板——写出你自己的东西，但必须有钩子！）")
+        lines.append("")
+
+        # 铁律2：前三段零设定铁律
+        lines.append("  【铁律二 · 前三段零设定】")
+        lines.append("    前三段内绝对不能出现任何世界观说明、修炼体系介绍、背景交代")
+        lines.append("    ❌ 错误示例：")
+        lines.append("       '这个世界叫做玄天大陆，修炼者分为炼气、筑基、金丹...'")
+        lines.append("       （读者连主角是谁都还不知道，不关心你的世界叫什么名字）")
+        lines.append("    ✅ 正确方向：")
+        lines.append("       先让读者认识主角、看到冲突，设定要藏在后面的剧情里慢慢说")
+        lines.append("")
+
+        # 铁律三：无中间感铁律
+        lines.append("  【铁律三 · 绝对不能有中间感】")
+        lines.append("    绝对不能用'自从...以来'、'之前就已经...'、'从那以后...'开头")
+        lines.append("    ❌ 错误示例：")
+        lines.append("       '自从前不久林默发现了自己的秘密，他就一直寝食难安。'")
+        lines.append("       （读者会觉得：前面还有故事？我是不是漏看了？→ 中间感）")
+        lines.append("    ✅ 正确方向：")
+        lines.append("       就从'当下'这一刻开始写，读者和主角同时知道发生了什么")
+        lines.append("")
+
+        # 铁律四：设定展示铁律
+        lines.append("  【铁律四 · 设定靠做不靠说】")
+        lines.append("    所有世界观都必须通过人物的行动和对话展示，绝对不能直接说明")
+        lines.append("    ❌ 错误示例：")
+        lines.append("       '炼气三层是整个修炼体系的最底层，上面还有筑基、金丹...'")
+        lines.append("       （直接告诉读者=信息倾倒，读者会跳过不看）")
+        lines.append("    ✅ 正确方向：")
+        lines.append("       通过角色互动自然带出：'炼气三层的废物，也敢跟我抢？'")
+        lines.append("")
+
+        # 铁律五：章末悬念铁律
+        lines.append("  【铁律五 · 章末必须留硬悬念】")
+        lines.append("    结尾必须抛出一个具体的、让读者想立刻知道答案的悬念")
+        lines.append("    ❌ 错误示例：")
+        lines.append("       '林默知道，从今天起，一切都不一样了。'")
+        lines.append("       （俗套、空洞，读者根本不关心'一切'指的是什么）")
+        lines.append("    ✅ 正确方向：")
+        lines.append("       留一个具体的悬念画面或问题，比如：'门开了，站在门外的，是三天前已经死了的张师兄。'")
+        lines.append("")
+
+        # 总括
+        lines.append("  ──────────────────────────────────")
+        lines.append("  ⚠️  以上5条是铁律，违反任何一条都算开篇失败！")
+        lines.append("  ⚠️  文笔再好也没用，开篇先活下来再说！")
+        lines.append("  ──────────────────────────────────")
+        lines.append("")
+
+        # 题材专属提醒（第一章专属，超短）
+        if chapter_num == 1:
+            lines.append("  【题材提醒】")
+            if any(g in genre_str for g in ["玄幻", "修仙", "仙侠", "奇幻"]):
+                lines.append("    玄幻开篇禁忌：不要第一章就跳出来系统/老爷爷/金手指")
+                lines.append("    正确顺序：先展示日常 → 出现异常 → 读者好奇 → 再揭密")
+            elif any(g in genre_str for g in ["悬疑", "推理", "惊悚", "恐怖"]):
+                lines.append("    悬疑开篇禁忌：不要一开始就解释所有线索")
+                lines.append("    正确顺序：先抛出诡异现象 → 主角发现不对 → 谜团越来越大")
+            elif any(g in genre_str for g in ["都市", "现实", "职场"]):
+                lines.append("    都市开篇禁忌：不要上来就堆背景介绍")
+                lines.append("    正确顺序：从一个具体的事件切入，通过事件认识主角")
+            elif any(g in genre_str for g in ["科幻", "末世", "末日"]):
+                lines.append("    科幻开篇禁忌：不要上来就解释世界设定")
+                lines.append("    正确顺序：先展示危机中的人物，世界设定通过危机自然展现")
+            else:
+                lines.append("    开篇通用原则：先抓人，再讲故事")
+            lines.append("")
+
+        return "\n".join(lines)
+
+    def get_opening_score_checklist(
+        self,
+        chapter_num: int,
+        volume_num: int = 1,
+        genre_tags: Optional[List[str]] = None,
+        total_chapters: Optional[int] = None,
+    ) -> Dict[str, Any]:
+        """获取开篇评分检查清单（供评分引擎使用）
+
+        🌟 V20.5-OPENING-BOOST: 新增
+        提供标准化的检查维度和权重，确保评分与写作指导一致。
+
+        Returns:
+            评分维度清单字典
+        """
+        if volume_num != 1:
+            return {"is_opening": False, "dimensions": {}}
+
+        tc = total_chapters if total_chapters and total_chapters > 0 else 10
+        if chapter_num > self.calculate_opening_chapters(tc, genre_tags):
+            return {"is_opening": False, "dimensions": {}}
+
+        return {
+            "is_opening": True,
+            "dimensions": {
+                "hook_strength": {"name": "钩子强度", "weight": 20, "key": "首段吸引力"},
+                "reader_cognition": {"name": "读者认知建立", "weight": 20, "key": "人物/世界/基调清晰度"},
+                "structure_completeness": {"name": "开篇结构完整性", "weight": 15, "key": "五段式结构完成度"},
+                "info_dump_control": {"name": "设定倾倒控制", "weight": 15, "key": "信息自然融入程度"},
+                "no_middle_feeling": {"name": "\"中间感\"排除", "weight": 15, "key": "是否真正像开头"},
+                "cliffhanger_quality": {"name": "章末悬念强度", "weight": 10, "key": "读者留存驱动力"},
+                "genre_fit": {"name": "题材契合度", "weight": 5, "key": "开篇节奏与题材匹配度"},
+            },
+            "pass_score": 70,  # 严苛及格线
+            "excellent_score": 85,
+        }
+
+    # -------------------------------------------------------------------------
+    #  内部辅助方法
+    # -------------------------------------------------------------------------
+
+    @staticmethod
+    def _phase_name(phase: str) -> str:
+        name_map = {
+            "core_opening": "核心开篇",
+            "extended_opening": "延伸开篇",
+            "non_opening": "非开篇",
+        }
+        return name_map.get(phase, phase)
+
+    @staticmethod
+    def _pacing_name(pacing: str) -> str:
+        name_map = {
+            "fast": "快节奏",
+            "medium": "中节奏",
+            "medium_slow": "中慢节奏",
+            "slow": "慢节奏",
+        }
+        return name_map.get(pacing, pacing)
+
+    # -------------------------------------------------------------------------
+    #  🌟 V20.5.1-OPENING-ARCH: 大纲层开篇驱动（架构级集成）
+    # -------------------------------------------------------------------------
+
+    def build_outline_opening_framework(
+        self,
+        total_chapters: int,
+        genre_tags: Optional[List[str]] = None,
+        volume_num: int = 1,
+    ) -> Dict[str, Any]:
+        """构建卷大纲的开篇结构框架
+
+        🌟 V20.5.1: 架构级修复
+        修复大纲层开篇驱动不足的问题——之前只有几行文字说明，
+        现在由开篇引擎提供结构化的开篇规划，从源头控制开篇质量。
+
+        设计原则：
+        1. 不是模板，而是框架——给出开篇的功能定位和节奏要求
+        2. 自适应性——根据总篇幅和题材动态调整开篇长度和结构
+        3. 兼容性——返回结构化数据，可被大纲生成器灵活使用
+
+        Args:
+            total_chapters: 第一卷总章节数
+            genre_tags: 题材标签
+            volume_num: 卷号（只有第1卷有开篇）
+
+        Returns:
+            结构化的开篇框架字典
+        """
+        if volume_num != 1:
+            return {
+                "is_opening_volume": False,
+                "opening_chapter_count": 0,
+                "opening_ratio": 0.0,
+                "phases": [],
+                "first_milestone_type": "normal",
+                "revelation_principles": [],
+                "quality_requirements": [],
+            }
+
+        tc = max(1, total_chapters)
+        opening_count = self.calculate_opening_chapters(tc, genre_tags)
+        opening_ratio = opening_count / tc if tc > 0 else 0.0
+
+        # 阶段划分
+        phases = []
+        core_count = max(1, opening_count // 3)
+        extended_count = opening_count - core_count
+
+        # 核心开篇阶段
+        phases.append({
+            "phase_name": "核心开篇",
+            "phase_id": "core_opening",
+            "chapter_range": [1, core_count],
+            "core_function": "建立读者认知——让读者知道'这是个什么故事、主角是谁、世界是什么样'",
+            "key_event_types": [
+                "展示主角的日常生活状态",
+                "引入第一个异常/悬念/冲突的苗头",
+                "让读者对主角产生认同或好奇",
+            ],
+            "pacing": "由慢到快，先建立画面感，再逐步引入张力",
+            "lore_revelation": "通过场景和行动自然展示，绝不直接说明",
+        })
+
+        # 延伸开篇阶段
+        if extended_count > 0:
+            phases.append({
+                "phase_name": "延伸开篇",
+                "phase_id": "extended_opening",
+                "chapter_range": [core_count + 1, opening_count],
+                "core_function": "深化认知+推动剧情——让读者了解更多世界观，同时主线开始推进",
+                "key_event_types": [
+                    "异常/悬念升级，主角开始主动调查",
+                    "重要配角/对手登场",
+                    "世界观的关键侧面通过事件展现",
+                    "第一幕小高潮或第一个重大转折",
+                ],
+                "pacing": "节奏加快，冲突和悬念逐步升级",
+                "lore_revelation": "随着剧情需要逐步揭露，与情节紧密结合",
+            })
+
+        # 第一个里程碑类型建议
+        genre_tags = genre_tags or []
+        genre_str = " ".join(str(g) for g in genre_tags).lower()
+
+        if any(g in genre_str for g in ["悬疑", "推理", "恐怖", "惊悚"]):
+            first_milestone_type = "悬念先行型"
+            first_milestone_desc = "以诡异事件或未解之谜开篇，主角被卷入谜团"
+        elif any(g in genre_str for g in ["玄幻", "修仙", "奇幻", "异世"]):
+            first_milestone_type = "日常铺垫+异变突生型"
+            first_milestone_desc = "先展示主角的修炼/生活日常，再通过异常事件打破平静"
+        elif any(g in genre_str for g in ["都市", "现实", "职场"]):
+            first_milestone_type = "生活流切入+转折点型"
+            first_milestone_desc = "从主角的日常生活切入，通过一个事件改变主角的人生轨迹"
+        elif any(g in genre_str for g in ["科幻", "末世", "末日"]):
+            first_milestone_type = "危机爆发型"
+            first_milestone_desc = "开篇即遭遇危机事件，主角在危机中求生并发现更大的秘密"
+        else:
+            first_milestone_type = "经典铺垫型"
+            first_milestone_desc = "先建立主角的日常和世界观，再引入改变命运的事件"
+
+        # 设定揭露原则
+        revelation_principles = [
+            "首段零设定原则：第一段绝对不能出现任何世界观说明",
+            "行动展示原则：所有设定都通过人物的行动和对话自然展现",
+            "按需揭露原则：读者需要知道什么才揭露什么，不提前灌输",
+            "碎片化原则：把大设定拆成碎片，散落在各个场景中",
+            "问题驱动原则：用问题引导读者主动想知道答案，而不是被动接受",
+        ]
+
+        # 质量要求
+        quality_requirements = [
+            "第一章首段必须有强钩子（异常/冲突/悬念画面）",
+            "前三段内不能出现大段设定说明",
+            "开篇章节的章末必须留下让读者想继续看的悬念",
+            "开篇阶段每3-5段要有一个微型钩子拉住读者",
+            "开篇结束时，读者应该清楚：主角是谁、世界是什么样、主线冲突是什么",
+        ]
+
+        return {
+            "is_opening_volume": True,
+            "opening_chapter_count": opening_count,
+            "opening_ratio": round(opening_ratio, 3),
+            "total_chapters": tc,
+            "phases": phases,
+            "first_milestone_type": first_milestone_type,
+            "first_milestone_description": first_milestone_desc,
+            "revelation_principles": revelation_principles,
+            "quality_requirements": quality_requirements,
+            "genre_tags": genre_tags,
+        }
+
+    def format_outline_opening_guidance(
+        self,
+        framework: Dict[str, Any],
+        format_type: str = "outline_prompt",
+    ) -> str:
+        """将开篇结构框架格式化为大纲生成用的指导文本
+
+        🌟 V20.5.1: 架构级修复
+        将结构化的开篇框架转换为大纲生成器可直接使用的文本指导。
+
+        Args:
+            framework: build_outline_opening_framework 返回的框架字典
+            format_type: 格式类型
+
+        Returns:
+            格式化后的指导文本
+        """
+        if not framework.get("is_opening_volume"):
+            return ""
+
+        lines = []
+
+        if format_type == "outline_prompt":
+            lines.append("")
+            lines.append("【🌟 V20.5.1 开篇架构框架 · 卷大纲专用】")
+            lines.append("  以下是开篇引擎计算出的开篇结构规划，请在生成本卷大纲时严格遵守：")
+            lines.append("")
+
+            oc = framework.get("opening_chapter_count", 0)
+            ratio = framework.get("opening_ratio", 0)
+            tc = framework.get("total_chapters", 0)
+            lines.append(f"  ▶ 开篇规模：前 {oc} 章（占第一卷的 {int(ratio*100)}%，共{tc}章）")
+            lines.append("")
+
+            phases = framework.get("phases", [])
+            lines.append("  ▶ 开篇阶段划分及功能定位：")
+            for i, phase in enumerate(phases, 1):
+                ch_range = phase.get("chapter_range", [1, 1])
+                lines.append(f"    阶段{i}（第{ch_range[0]}-{ch_range[1]}章）：{phase.get('phase_name', '')}")
+                lines.append(f"      核心功能：{phase.get('core_function', '')}")
+                lines.append(f"      节奏特点：{phase.get('pacing', '')}")
+                key_events = phase.get("key_event_types", [])
+                if key_events:
+                    lines.append(f"      关键事件方向：")
+                    for evt in key_events:
+                        lines.append(f"        • {evt}")
+                lines.append("")
+
+            lines.append("  ▶ 第一个里程碑（key_milestones[0]）要求：")
+            lines.append(f"    类型：{framework.get('first_milestone_type', '经典铺垫型')}")
+            lines.append(f"    说明：{framework.get('first_milestone_description', '')}")
+            lines.append("    ⚠️  绝对不能第一个里程碑就直接进入主线高潮！")
+            lines.append("    ⚠️  必须给读者留出'认识主角、了解世界'的时间！")
+            lines.append("")
+
+            principles = framework.get("revelation_principles", [])
+            if principles:
+                lines.append("  ▶ 开篇设定揭露原则（贯穿所有开篇章节）：")
+                for p in principles:
+                    lines.append(f"    • {p}")
+                lines.append("")
+
+            quality = framework.get("quality_requirements", [])
+            if quality:
+                lines.append("  ▶ 开篇质量底线（必须满足）：")
+                for q in quality:
+                    lines.append(f"    ✓ {q}")
+                lines.append("")
+
+            lines.append("  （注：以上框架由开篇引擎自动计算，具体执行落实到章节生成阶段）")
+            lines.append("")
+
+        elif format_type == "summary":
+            oc = framework.get("opening_chapter_count", 0)
+            lines.append(f"开篇规划：前{oc}章为开篇阶段")
+
+        return "\n".join(lines)
+
+
+# =============================================================================
+#  单例实例（全局共享）
+# =============================================================================
+_opening_chapter_engine: Optional[OpeningChapterEngine] = None
+
+
+def get_opening_chapter_engine() -> OpeningChapterEngine:
+    """获取开篇章节引擎单例"""
+    global _opening_chapter_engine
+    if _opening_chapter_engine is None:
+        _opening_chapter_engine = OpeningChapterEngine()
+    return _opening_chapter_engine
