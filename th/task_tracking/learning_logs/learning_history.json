@@ -1,0 +1,184 @@
+{
+  "logs": [
+    {
+      "id": "ab54ceda25a83688",
+      "gap_id": "db6f8be9c9de2232",
+      "method_id": "strategy_005",
+      "method_name": "网络搜索学习",
+      "start_time": "2026-04-27T14:14:08.655814",
+      "end_time": "2026-04-27T14:14:08.718319",
+      "steps_completed": [
+        {
+          "step": 1,
+          "description": "1. 生成搜索关键词",
+          "success": true,
+          "result": "找到 5 个资源"
+        },
+        {
+          "step": 2,
+          "description": "2. 执行网络搜索",
+          "success": true,
+          "result": "步骤完成：2. 执行网络搜索"
+        },
+        {
+          "step": 3,
+          "description": "3. 筛选高质量结果",
+          "success": true,
+          "result": "步骤完成：3. 筛选高质量结果"
+        },
+        {
+          "step": 4,
+          "description": "4. 提取有用信息",
+          "success": true,
+          "result": "步骤完成：4. 提取有用信息"
+        },
+        {
+          "step": 5,
+          "description": "5. 验证信息准确性",
+          "success": true,
+          "result": "步骤完成：5. 验证信息准确性"
+        }
+      ],
+      "resources_used": [],
+      "success": true,
+      "knowledge_gained": [],
+      "errors": [],
+      "time_spent_minutes": 0.0010417500000000001
+    },
+    {
+      "id": "9da333d525e69ce8",
+      "gap_id": "06953366f3864551",
+      "method_id": "strategy_005",
+      "method_name": "网络搜索学习",
+      "start_time": "2026-04-27T14:14:15.338894",
+      "end_time": "2026-04-27T14:14:15.354529",
+      "steps_completed": [
+        {
+          "step": 1,
+          "description": "1. 生成搜索关键词",
+          "success": true,
+          "result": "找到 5 个资源"
+        },
+        {
+          "step": 2,
+          "description": "2. 执行网络搜索",
+          "success": true,
+          "result": "步骤完成：2. 执行网络搜索"
+        },
+        {
+          "step": 3,
+          "description": "3. 筛选高质量结果",
+          "success": true,
+          "result": "步骤完成：3. 筛选高质量结果"
+        },
+        {
+          "step": 4,
+          "description": "4. 提取有用信息",
+          "success": true,
+          "result": "步骤完成：4. 提取有用信息"
+        },
+        {
+          "step": 5,
+          "description": "5. 验证信息准确性",
+          "success": true,
+          "result": "步骤完成：5. 验证信息准确性"
+        }
+      ],
+      "resources_used": [],
+      "success": true,
+      "knowledge_gained": [],
+      "errors": [],
+      "time_spent_minutes": 0.0002605833333333333
+    },
+    {
+      "id": "0f8fc20015e0c7e0",
+      "gap_id": "ae9358e584060668",
+      "method_id": "strategy_005",
+      "method_name": "网络搜索学习",
+      "start_time": "2026-04-27T14:14:21.806815",
+      "end_time": "2026-04-27T14:14:21.822435",
+      "steps_completed": [
+        {
+          "step": 1,
+          "description": "1. 生成搜索关键词",
+          "success": true,
+          "result": "找到 5 个资源"
+        },
+        {
+          "step": 2,
+          "description": "2. 执行网络搜索",
+          "success": true,
+          "result": "步骤完成：2. 执行网络搜索"
+        },
+        {
+          "step": 3,
+          "description": "3. 筛选高质量结果",
+          "success": true,
+          "result": "步骤完成：3. 筛选高质量结果"
+        },
+        {
+          "step": 4,
+          "description": "4. 提取有用信息",
+          "success": true,
+          "result": "步骤完成：4. 提取有用信息"
+        },
+        {
+          "step": 5,
+          "description": "5. 验证信息准确性",
+          "success": true,
+          "result": "步骤完成：5. 验证信息准确性"
+        }
+      ],
+      "resources_used": [],
+      "success": true,
+      "knowledge_gained": [],
+      "errors": [],
+      "time_spent_minutes": 0.00026033333333333334
+    },
+    {
+      "id": "6eb4abab0f0f9ceb",
+      "gap_id": "281f4b2d22881d89",
+      "method_id": "strategy_005",
+      "method_name": "网络搜索学习",
+      "start_time": "2026-04-27T14:14:31.641745",
+      "end_time": "2026-04-27T14:14:31.641745",
+      "steps_completed": [
+        {
+          "step": 1,
+          "description": "1. 生成搜索关键词",
+          "success": true,
+          "result": "找到 5 个资源"
+        },
+        {
+          "step": 2,
+          "description": "2. 执行网络搜索",
+          "success": true,
+          "result": "步骤完成：2. 执行网络搜索"
+        },
+        {
+          "step": 3,
+          "description": "3. 筛选高质量结果",
+          "success": true,
+          "result": "步骤完成：3. 筛选高质量结果"
+        },
+        {
+          "step": 4,
+          "description": "4. 提取有用信息",
+          "success": true,
+          "result": "步骤完成：4. 提取有用信息"
+        },
+        {
+          "step": 5,
+          "description": "5. 验证信息准确性",
+          "success": true,
+          "result": "步骤完成：5. 验证信息准确性"
+        }
+      ],
+      "resources_used": [],
+      "success": true,
+      "knowledge_gained": [],
+      "errors": [],
+      "time_spent_minutes": 0.0
+    }
+  ]
+}

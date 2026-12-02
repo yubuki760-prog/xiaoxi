@@ -1,0 +1,20 @@
+{
+    "sources": [
+        {
+            "id": "weather_api",
+            "name": "OpenWeatherMap",
+            "url": "https://openweathermap.org/api",
+            "type": "api",
+            "description": "天气 API 文档",
+            "enabled": true
+        },
+        {
+            "id": "wttr",
+            "name": "wttr.in",
+            "url": "https://wttr.in",
+            "type": "api",
+            "description": "免费天气服务",
+            "enabled": true
+        }
+    ]
+}

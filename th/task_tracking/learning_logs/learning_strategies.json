@@ -1,0 +1,105 @@
+{
+  "strategies": [
+    {
+      "id": "strategy_001",
+      "name": "多源对比学习",
+      "type": "multi_source",
+      "steps": [
+        "1. 搜索至少 3 个独立来源",
+        "2. 对比内容一致性",
+        "3. 评估来源权威度",
+        "4. 提取共同知识点",
+        "5. 存储高置信度知识"
+      ],
+      "suitable_for": [
+        "事实性知识",
+        "API 用法",
+        "技术概念"
+      ],
+      "success_rate": 0.85,
+      "avg_time_minutes": 10,
+      "usage_count": 0
+    },
+    {
+      "id": "strategy_002",
+      "name": "实践验证学习",
+      "type": "practice",
+      "steps": [
+        "1. 获取知识内容",
+        "2. 编写测试代码",
+        "3. 执行测试",
+        "4. 分析结果",
+        "5. 记录成功/失败"
+      ],
+      "suitable_for": [
+        "代码知识",
+        "命令用法",
+        "功能实现"
+      ],
+      "success_rate": 0.9,
+      "avg_time_minutes": 15,
+      "usage_count": 0
+    },
+    {
+      "id": "strategy_003",
+      "name": "文档深度学习",
+      "type": "documentation",
+      "steps": [
+        "1. 找到官方文档",
+        "2. 阅读相关章节",
+        "3. 提取关键信息",
+        "4. 整理知识结构",
+        "5. 存储到知识库"
+      ],
+      "suitable_for": [
+        "API 文档",
+        "库的使用",
+        "规范标准"
+      ],
+      "success_rate": 0.95,
+      "avg_time_minutes": 20,
+      "usage_count": 0
+    },
+    {
+      "id": "strategy_004",
+      "name": "试错学习",
+      "type": "trial_error",
+      "steps": [
+        "1. 根据已有知识尝试",
+        "2. 记录错误信息",
+        "3. 分析错误原因",
+        "4. 调整方案重试",
+        "5. 成功后记录方案"
+      ],
+      "suitable_for": [
+        "探索性任务",
+        "未知问题",
+        "创新需求"
+      ],
+      "success_rate": 0.6,
+      "avg_time_minutes": 30,
+      "usage_count": 0
+    },
+    {
+      "id": "strategy_005",
+      "name": "网络搜索学习",
+      "type": "web_search",
+      "steps": [
+        "1. 生成搜索关键词",
+        "2. 执行网络搜索",
+        "3. 筛选高质量结果",
+        "4. 提取有用信息",
+        "5. 验证信息准确性"
+      ],
+      "suitable_for": [
+        "新知识",
+        "最新信息",
+        "问题解决方案"
+      ],
+      "success_rate": 1.0,
+      "avg_time_minutes": 10,
+      "usage_count": 4,
+      "success_count": 4
+    }
+  ]
+}

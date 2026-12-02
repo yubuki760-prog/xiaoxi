@@ -12,7 +12,7 @@
 - 本仓库由 GitHub 账号 **`yubuki760-prog`** 发布。
 - 原作者早期曾使用 GitHub 账号 **`ibuki-laffey`** 发布过同一项目（公开仓库 [ibuki-laffey/xiaoxi](https://github.com/ibuki-laffey/xiaoxi)，内含 `th7.1` 早期源码存档）。
 - **`ibuki-laffey` 与 `yubuki760-prog` 为同一作者**。因旧账号 `ibuki-laffey` 开启两步验证（2FA）后丢失了全部恢复因子（恢复码 / 已验证设备 / SSH 密钥均不可用），无法登录旧账号，故在新账号 `yubuki760-prog` 下**复刻并补充**一份更完整的历史存档，以延续存证链。
-- 本仓库中 `th7.1/` 目录的源码与旧仓库 `ibuki-laffey/xiaoxi` 中的 `th7.1/` 内容一致；本仓库额外公开了从 `th` 到 `th7.1` 的全部 28 个历史版本快照（见 `versions/` 与 [`VERSION_HISTORY.md`](./VERSION_HISTORY.md)）。
+- 本仓库中 `th7.1/` 目录的源码与旧仓库 `ibuki-laffey/xiaoxi` 中的 `th7.1/` 内容一致；本仓库额外公开了从 `th` 到 `th7.1` 的全部 28 个历史版本快照（见 `versions/` 与 [`VERSION_HISTORY.md`](./VERSION_HISTORY.md)），并将**最初版本 `th`** 额外解压为根目录下的 `th/` 目录（与 `versions/th.zip` 内容完全一致，便于直接在线浏览最初版本的源码原貌）。
 
 > 本仓库的提交时间戳与文件内容，共同构成「筱溪早期版本由本人独立开发、开发时间不晚于 2026 年 6 月」的存证。
 
@@ -70,6 +70,7 @@ xiaoxi/
 ├── VERSION_HISTORY.md   ← 从 th 到 th7.1 的完整版本演进与更新总结
 ├── LICENSE              ← 专有软件许可协议（历史原文，署名 ibuki-laffey，与新账号为同一作者）
 ├── sha256sums.txt       ← versions/ 下各版本包的 SHA256 校验
+├── th/                  ← 最初版本（th，2026-04-27）解压源码，保留打包原貌（与 versions/th.zip 一致）
 ├── th7.1/               ← th7.1 早期源码存档（约 86 个核心模块 + 测试 + 入口）
 └── versions/            ← 28 个历史版本压缩包快照（th → th7.1），文件名即开发日志
 ```

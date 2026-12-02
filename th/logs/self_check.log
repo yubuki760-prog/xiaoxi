@@ -1,0 +1,98 @@
+{
+  "start_time": "2026-04-27T14:13:55.063859",
+  "end_time": "2026-04-27T14:13:55.105114",
+  "duration_minutes": 0.0006875833333333333,
+  "scans_performed": [
+    {
+      "type": "permanent_rules",
+      "result": {
+        "status": "completed",
+        "total_rules": 0,
+        "by_category": {},
+        "invalid_rules": 0,
+        "suggestions": {
+          "success": true,
+          "suggestions": [],
+          "analysis": {
+            "total": 0,
+            "unused": 0,
+            "high_usage": 0,
+            "unused_rules": [],
+            "high_usage_rules": []
+          }
+        }
+      }
+    },
+    {
+      "type": "knowledge_base",
+      "result": {
+        "status": "completed",
+        "total_knowledge": 0,
+        "verified_knowledge": 0,
+        "avg_confidence": 0,
+        "pending_verification": 0,
+        "by_topic": {}
+      }
+    },
+    {
+      "type": "learning_logs",
+      "result": {
+        "status": "completed",
+        "total_sessions": 0,
+        "success_rate": 0,
+        "avg_time_minutes": 0,
+        "method_performance": {}
+      }
+    },
+    {
+      "type": "operation_logs",
+      "result": {
+        "status": "no_logs",
+        "message": "没有操作日志"
+      }
+    },
+    {
+      "type": "failure_records",
+      "result": {
+        "status": "no_records",
+        "message": "失败记录表不存在（正常）"
+      }
+    },
+    {
+      "type": "conversation_history",
+      "result": {
+        "status": "completed",
+        "files_scanned": 1,
+        "potential_rules_found": 0
+      }
+    },
+    {
+      "type": "plugin_status",
+      "result": {
+        "status": "completed",
+        "total_plugins": 0,
+        "active_plugins": 0,
+        "total_errors": 0,
+        "auto_fixed": 0
+      }
+    },
+    {
+      "type": "backup_status",
+      "result": {
+        "status": "completed",
+        "total_backups": 0,
+        "expired": 0,
+        "storage_mb": 0.0
+      }
+    }
+  ],
+  "issues_found": [],
+  "learning_triggered": [
+    {
+      "topics_learned": [],
+      "time_spent_minutes": 1.6661485036214194e-05,
+      "success": true
+    }
+  ],
+  "recommendations": []
+}
