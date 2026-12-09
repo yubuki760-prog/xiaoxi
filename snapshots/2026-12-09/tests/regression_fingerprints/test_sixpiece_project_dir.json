@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_sixpiece_project_dir.py": {
+      "class_count": 6,
+      "file_name": "tests/test_sixpiece_project_dir.py",
+      "last_modified": 1796460206.1578906,
+      "line_count": 193,
+      "md5": "009bac7c229b20ec207f0964645db0e1",
+      "method_count": 20,
+      "size": 8254,
+      "version_tags": []
+    }
+  },
+  "group": "test_sixpiece_project_dir",
+  "schema_version": 2
+}

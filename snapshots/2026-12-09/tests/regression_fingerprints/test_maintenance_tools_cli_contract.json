@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_maintenance_tools_cli_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_maintenance_tools_cli_contract.py",
+      "last_modified": 1796726243.9409242,
+      "line_count": 86,
+      "md5": "aae090b6cf5b53168ab857815965b636",
+      "method_count": 5,
+      "size": 3222,
+      "version_tags": []
+    }
+  },
+  "group": "test_maintenance_tools_cli_contract",
+  "schema_version": 2
+}

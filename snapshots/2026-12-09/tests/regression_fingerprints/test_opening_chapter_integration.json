@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_opening_chapter_integration.py": {
+      "class_count": 1,
+      "file_name": "tests/test_opening_chapter_integration.py",
+      "last_modified": 1796534232.349956,
+      "line_count": 151,
+      "md5": "3d1630456764bb12ff0b1787ff9a2e20",
+      "method_count": 12,
+      "size": 7110,
+      "version_tags": [
+        "V20.6"
+      ]
+    }
+  },
+  "group": "test_opening_chapter_integration",
+  "schema_version": 2
+}

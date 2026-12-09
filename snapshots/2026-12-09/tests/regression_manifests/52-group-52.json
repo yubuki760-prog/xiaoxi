@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "group": "52-group-52",
+  "name": "质量工具单元契约",
+  "purpose": "验证 AC 证据追踪、真实写作基准编排、长篇状态对账、工具审计和 prompt 关键证据核验；不调用真实模型。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_tool_registry_audit.py",
+    "tests/test_ac_trace.py",
+    "tests/test_writing_benchmark.py",
+    "tests/test_long_form_state_audit.py",
+    "tests/test_long_form_audit_layers.py",
+    "tests/test_prompt_required_evidence.py",
+    "tests/test_context_state_bridge.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

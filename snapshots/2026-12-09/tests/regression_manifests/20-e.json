@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "20-e",
+  "name": "合规安全闸（质量增强批E）",
+  "purpose": "防止合规闸退化为评分或漏接：敏感词分级（禁发 L0 拦截/提示不拦）/分隔符归一边界改写仍命中/词库 JSON 可配置/正负样本报告（命中率/误杀率/边界命中率）/挂 unified_quality_pipeline 内置策略且闸非评分显式标注（extra.gate_not_score）/to_fallback_issue 归 SAFETY 类目。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_compliance_gate.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_quality_tracker_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_quality_tracker_wiring.py",
+      "last_modified": 1791751473.6696968,
+      "line_count": 82,
+      "md5": "f46268dfa2f15a9743a04a14a7e185b8",
+      "method_count": 3,
+      "size": 3651,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_quality_tracker_wiring",
+  "schema_version": 2
+}

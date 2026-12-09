@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_baseline_review_regressions.py": {
+      "class_count": 1,
+      "file_name": "tests/test_baseline_review_regressions.py",
+      "last_modified": 1796706101.8750372,
+      "line_count": 158,
+      "md5": "2d6729ec4784288e4016e5911f375b75",
+      "method_count": 11,
+      "size": 6319,
+      "version_tags": []
+    }
+  },
+  "group": "test_baseline_review_regressions",
+  "schema_version": 2
+}

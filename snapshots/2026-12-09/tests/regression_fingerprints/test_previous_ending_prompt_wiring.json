@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_previous_ending_prompt_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_previous_ending_prompt_wiring.py",
+      "last_modified": 1796743409.7066445,
+      "line_count": 25,
+      "md5": "a00a15883fa49ff8b82c71bd545cdc4b",
+      "method_count": 2,
+      "size": 1094,
+      "version_tags": []
+    }
+  },
+  "group": "test_previous_ending_prompt_wiring",
+  "schema_version": 2
+}

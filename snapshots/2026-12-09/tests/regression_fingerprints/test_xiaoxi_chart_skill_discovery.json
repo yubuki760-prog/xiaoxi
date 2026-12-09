@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_xiaoxi_chart_skill_discovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_xiaoxi_chart_skill_discovery.py",
+      "last_modified": 1796628558.3149753,
+      "line_count": 13,
+      "md5": "ea3465ebaf9eec1b1a1f55d1f7d54795",
+      "method_count": 1,
+      "size": 370,
+      "version_tags": []
+    }
+  },
+  "group": "test_xiaoxi_chart_skill_discovery",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task7_asset_terminal.py": {
+      "class_count": 1,
+      "file_name": "tests/test_task7_asset_terminal.py",
+      "last_modified": 1796403824.2412126,
+      "line_count": 214,
+      "md5": "8965cbce3cbab0f46b34a85698942c65",
+      "method_count": 15,
+      "size": 8006,
+      "version_tags": []
+    }
+  },
+  "group": "test_task7_asset_terminal",
+  "schema_version": 2
+}

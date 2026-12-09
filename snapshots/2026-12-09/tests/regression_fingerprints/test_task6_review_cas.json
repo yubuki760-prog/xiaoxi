@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task6_review_cas.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task6_review_cas.py",
+      "last_modified": 1796649566.7055223,
+      "line_count": 190,
+      "md5": "99a94826dececd3469714b230843e7a6",
+      "method_count": 12,
+      "size": 7906,
+      "version_tags": []
+    }
+  },
+  "group": "test_task6_review_cas",
+  "schema_version": 2
+}

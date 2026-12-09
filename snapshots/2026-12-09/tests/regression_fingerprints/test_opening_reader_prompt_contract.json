@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_reader_prompt_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_reader_prompt_contract.py",
+      "last_modified": 1796804043.1666427,
+      "line_count": 48,
+      "md5": "f7c664c8da19fdf5d31310cde97afd6b",
+      "method_count": 4,
+      "size": 2045,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_reader_prompt_contract",
+  "schema_version": 2
+}

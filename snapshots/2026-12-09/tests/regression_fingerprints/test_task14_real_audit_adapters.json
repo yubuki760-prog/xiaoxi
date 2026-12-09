@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task14_real_audit_adapters.py": {
+      "class_count": 1,
+      "file_name": "tests/test_task14_real_audit_adapters.py",
+      "last_modified": 1796752982.278576,
+      "line_count": 348,
+      "md5": "2ed7f0d2432ca3fe6e9bf8e347f0cb70",
+      "method_count": 17,
+      "size": 15766,
+      "version_tags": []
+    }
+  },
+  "group": "test_task14_real_audit_adapters",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reasoning_logs_path_source.py": {
+      "class_count": 0,
+      "file_name": "tests/test_reasoning_logs_path_source.py",
+      "last_modified": 1796241042.7509406,
+      "line_count": 63,
+      "md5": "84d75fe70fb50cb6e0d63466050982a7",
+      "method_count": 4,
+      "size": 3210,
+      "version_tags": []
+    }
+  },
+  "group": "test_reasoning_logs_path_source",
+  "schema_version": 2
+}

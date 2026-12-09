@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_recovery_control_application_service.py": {
+      "class_count": 9,
+      "file_name": "tests/test_recovery_control_application_service.py",
+      "last_modified": 1796621926.0708303,
+      "line_count": 541,
+      "md5": "174e712707256c04b122c7a080a6c1d2",
+      "method_count": 68,
+      "size": 19197,
+      "version_tags": []
+    }
+  },
+  "group": "test_recovery_control_application_service",
+  "schema_version": 2
+}

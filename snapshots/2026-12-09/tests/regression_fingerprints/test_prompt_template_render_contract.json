@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prompt_template_render_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prompt_template_render_contract.py",
+      "last_modified": 1796196224.3456385,
+      "line_count": 97,
+      "md5": "5cdec83ebb1b1b2a5de6f70d5ff4be28",
+      "method_count": 6,
+      "size": 4237,
+      "version_tags": []
+    }
+  },
+  "group": "test_prompt_template_render_contract",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_r3_callable_fallback_fixes.py": {
+      "class_count": 4,
+      "file_name": "tests/test_r3_callable_fallback_fixes.py",
+      "last_modified": 1796656306.840119,
+      "line_count": 193,
+      "md5": "43059db6aa5243029386e04ea5c85404",
+      "method_count": 21,
+      "size": 8157,
+      "version_tags": []
+    }
+  },
+  "group": "test_r3_callable_fallback_fixes",
+  "schema_version": 2
+}

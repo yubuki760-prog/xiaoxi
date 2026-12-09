@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_install_data_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_install_data_safety.py",
+      "last_modified": 1796571525.2295365,
+      "line_count": 180,
+      "md5": "0d2aae0e2e099ebb9b5263285c7249f1",
+      "method_count": 10,
+      "size": 8274,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_install_data_safety",
+  "schema_version": 2
+}

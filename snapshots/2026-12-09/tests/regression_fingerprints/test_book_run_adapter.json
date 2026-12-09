@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_adapter.py": {
+      "class_count": 3,
+      "file_name": "tests/test_book_run_adapter.py",
+      "last_modified": 1796713163.3493667,
+      "line_count": 343,
+      "md5": "b5c009894fc66dfeee32c1fa7fb7cddf",
+      "method_count": 35,
+      "size": 14426,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_adapter",
+  "schema_version": 2
+}

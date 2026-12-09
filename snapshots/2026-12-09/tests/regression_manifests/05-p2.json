@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "05-p2",
+  "name": "默认值中性化（题材软化P2）",
+  "purpose": "题材软化改革 P2：题材默认值/兜底接口中性化降级（恒返通用常量+兜底标注 N3），消费点改记录软标签，题材资料保留可检索(R4)",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_genre_soften_p2.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

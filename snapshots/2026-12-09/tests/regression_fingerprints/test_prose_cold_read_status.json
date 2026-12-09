@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_cold_read_status.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_cold_read_status.py",
+      "last_modified": 1796666148.8735092,
+      "line_count": 265,
+      "md5": "e257239d84a214681b1d5e126b691816",
+      "method_count": 23,
+      "size": 11332,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_cold_read_status",
+  "schema_version": 2
+}

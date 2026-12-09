@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_provider_config_validate.py": {
+      "class_count": 0,
+      "file_name": "tests/test_provider_config_validate.py",
+      "last_modified": 1796743701.631904,
+      "line_count": 34,
+      "md5": "e2261eac526c255cb45ceb6d8e509a10",
+      "method_count": 3,
+      "size": 1441,
+      "version_tags": []
+    }
+  },
+  "group": "test_provider_config_validate",
+  "schema_version": 2
+}

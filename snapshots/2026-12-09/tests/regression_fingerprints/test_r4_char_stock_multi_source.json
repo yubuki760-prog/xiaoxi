@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_r4_char_stock_multi_source.py": {
+      "class_count": 8,
+      "file_name": "tests/test_r4_char_stock_multi_source.py",
+      "last_modified": 1796124970.5199063,
+      "line_count": 996,
+      "md5": "a95ece713d4ff239113e301671b311cc",
+      "method_count": 65,
+      "size": 33780,
+      "version_tags": []
+    }
+  },
+  "group": "test_r4_char_stock_multi_source",
+  "schema_version": 2
+}

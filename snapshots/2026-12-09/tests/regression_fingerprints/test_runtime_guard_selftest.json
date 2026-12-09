@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_runtime_guard_selftest.py": {
+      "class_count": 1,
+      "file_name": "tests/test_runtime_guard_selftest.py",
+      "last_modified": 1792076001.6188002,
+      "line_count": 142,
+      "md5": "3aaa7b8280a4c03034bff3c638670941",
+      "method_count": 7,
+      "size": 8403,
+      "version_tags": []
+    }
+  },
+  "group": "test_runtime_guard_selftest",
+  "schema_version": 2
+}

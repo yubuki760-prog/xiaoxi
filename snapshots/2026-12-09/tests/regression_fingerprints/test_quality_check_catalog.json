@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_check_catalog.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_check_catalog.py",
+      "last_modified": 1796735174.9980128,
+      "line_count": 50,
+      "md5": "8138618dafe7aa6cca5356567044d63b",
+      "method_count": 3,
+      "size": 1891,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_check_catalog",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_beat_budget.py": {
+      "class_count": 0,
+      "file_name": "tests/test_arc_beat_budget.py",
+      "last_modified": 1796819985.9754035,
+      "line_count": 50,
+      "md5": "67e00efd37b07b552aef6d4537e83dfa",
+      "method_count": 5,
+      "size": 1958,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_beat_budget",
+  "schema_version": 2
+}

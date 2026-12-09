@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_command_service.py": {
+      "class_count": 2,
+      "file_name": "tests/test_writing_command_service.py",
+      "last_modified": 1796626460.112614,
+      "line_count": 385,
+      "md5": "6d7419bc8b93ba9c6b338fe0263ea157",
+      "method_count": 28,
+      "size": 15094,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_command_service",
+  "schema_version": 2
+}

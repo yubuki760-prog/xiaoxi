@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plan_manifest_store.py": {
+      "class_count": 2,
+      "file_name": "tests/test_plan_manifest_store.py",
+      "last_modified": 1796804761.005709,
+      "line_count": 278,
+      "md5": "9bfd1934027a166eda24b387bf497ed4",
+      "method_count": 13,
+      "size": 10370,
+      "version_tags": []
+    }
+  },
+  "group": "test_plan_manifest_store",
+  "schema_version": 2
+}

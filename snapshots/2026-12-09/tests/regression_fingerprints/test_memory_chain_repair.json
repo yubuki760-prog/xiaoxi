@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_memory_chain_repair.py": {
+      "class_count": 6,
+      "file_name": "tests/test_memory_chain_repair.py",
+      "last_modified": 1796452279.1234202,
+      "line_count": 1689,
+      "md5": "0041f1d2ff97a04f4c762a6ca46e8c83",
+      "method_count": 50,
+      "size": 83352,
+      "version_tags": []
+    }
+  },
+  "group": "test_memory_chain_repair",
+  "schema_version": 2
+}

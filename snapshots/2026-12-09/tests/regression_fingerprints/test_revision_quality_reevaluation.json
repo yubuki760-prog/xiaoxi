@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_revision_quality_reevaluation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_revision_quality_reevaluation.py",
+      "last_modified": 1796752387.0251045,
+      "line_count": 166,
+      "md5": "884bc9e05c587400d28f4ff5bf40dbb9",
+      "method_count": 11,
+      "size": 6636,
+      "version_tags": []
+    }
+  },
+  "group": "test_revision_quality_reevaluation",
+  "schema_version": 2
+}

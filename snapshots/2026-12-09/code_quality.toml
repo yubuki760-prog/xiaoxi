@@ -1,0 +1,532 @@
+# ============================================================================
+# 筱溪代码质量扫描器配置（tools/code_quality_scan.py 的唯一事实源）
+# ============================================================================
+# 说明：本文件集中声明 43 个检测工具的规则选择、跳过项与阈值；扫描器据此翻译为
+# 各工具 CLI 参数，避免多处配置漂移。改这里即可调整检测口径，无需改脚本。
+#
+# 工具分组（--groups 选择；缺省=全部分组）：
+#   static       静态质量   ruff、vulture、radon、xenon、complexipy、tryceratops、
+#                           refurb、deadcode、pylint、vermin、lizard、pygount、
+#                           eradicate、cohesion、wemake
+#   security     安全       bandit、pip-audit、semgrep、detect-secrets、dlint
+#   type         类型检查   mypy、pyright、basedpyright、ty、pyrefly
+#   docs         文档拼写   codespell、interrogate、pydocstyle、darglint2、pymarkdown、pydoclint、
+#                           docformatter、rstcheck
+#   deps         依赖卫生   deptry、pipdeptree、pip-licenses、validate-pyproject、
+#                           check-jsonschema、yamllint
+#   architecture 架构       import-linter、pycycle、pydeps、importtime
+#
+# 离线策略（全部工具均可离线运行）：
+#   - semgrep 用本地规则集（tools/semgrep_rules/local.yaml）；
+#   - pip-audit / semgrep 带 offline_tolerant，联网环节失败时标记「跳过」而非判红；
+#   - detect-secrets 用 --all-files，不依赖 git；pymarkdown/pip-licenses/import-linter 纯本地；
+#   - check-jsonschema 不拉远端 schema，仅用本地 tools/schemas 或宽松兜底 schema。
+# ============================================================================
+
+[scan]
+# 扫描目标（相对项目根）。覆盖引擎核心与全部核心代码目录，确保后续新增/修改均被纳入：
+#   core（引擎核心）、launcher（启动器）、plugins（插件）、tools（工具链）、
+#   packaging（打包）、macros（宏）、migrations（迁移）、main.py（入口）。
+targets = ["core", "launcher", "plugins", "tools", "packaging", "macros", "migrations", "main.py"]
+# 报告输出目录（JSON + Markdown + 基线）
+report_dir = "code_fix_report"
+# 每个工具在报告中最多保留的明细条数（防止报告过大；不影响统计计数）
+max_items = 4000
+# 回归总闸（--baseline-check）纳入棘轮的工具白名单。
+# 只放"快且高信号"的工具：mypy/pyright/basedpyright 合计约 90s、pip-audit 需联网，故不入闸，
+# 避免拖慢总闸与增大发热（用户温控约束）。需要纳入时把工具名加进来即可。
+# 2026-10-17 P0-1a：纳入 ty(3.2s)+pyrefly(2.1s) 两个快速类型检查器，把类型债（含 Optional/None 族）
+# 纳入基线棘轮；二者均产 ratchet_counts（ty|文件|码 / pyrefly|文件|码），复用同一份
+# code_quality_baseline.json 单基线（不自造第二份、不动 mypy 宽松档）。
+gate_tools = ["ruff", "vulture", "radon", "bandit", "ty", "pyrefly"]
+
+[ruff]
+# 高信号规则集：
+#   F=pyflakes（未定义名/未使用导入变量）、E9=语法与运行期错误、
+#   E7=语句级隐患（如 bare except E722）、B=flake8-bugbear（可变默认参数、循环闭包等）。
+#   第四批新增「高信号、低噪音」规则族（补上此前完全没扫的维度）：
+#   T20=遗留 print、T10=调试器（pdb/breakpoint）、TD/FIX=TODO/FIXME 标记、
+#   LOG=日志规范、DTZ=时区隐患、PERF=性能反模式（替代因强制 pylint<4 而弃用的 perflint）。
+#   第五批（B 组）再扩「高信号、低误报」规则族，补齐并发/参数/命名/重构/异常/路径等维度：
+#   ASYNC=asyncio 误用、ARG=未使用参数、N=pep8-naming 命名、RUF=Ruff 自有规则、
+#   RET=冗余 return、SIM=可简化写法、C4=推导式优化、PIE=杂项改进、RSE=多余 raise、
+#   EM=异常消息反模式、PTH=建议 pathlib、FBT=布尔位置参数、ISC=隐式字符串拼接、
+#   TID=导入整洁、EXE=shebang/可执行位、A=内建名遮蔽、PGH=pygrep 钩子类。
+# 第七批（B 组再扩）补上此前刻意未选的「导入排序 / 语法现代化」维度，并新增日志与
+# 盲捕获、pytest 风格三个高信号族：
+#   I=isort 导入排序（此前完全未扫）、UP=pyupgrade 语法现代化（此前完全未扫）、
+#   G=logging 格式（惰性格式化 %s 参数化）、BLE=盲捕获 except Exception、
+#   PT=flake8-pytest-style（测试用例风格，本项目有 tests/）。
+# 仍刻意不选 ANN（缺类型注解存量数千，噪音过大）、ERA（注释代码已由 eradicate 专管，避免重复计数）。
+# ignore 追加 RUF001/002/003（歧义 Unicode 字符：中文全角标点被误报为"易混淆字符"，本项目
+# 大量中文注释/字符串会触发 6 万+ 条纯噪音）——保留 RUF 其余规则（RUF 是 Ruff 自有高信号规则）。
+select = ["F", "E9", "E7", "B", "T20", "T10", "TD", "FIX", "LOG", "DTZ", "PERF",
+          "ASYNC", "ARG", "N", "RUF", "RET", "SIM", "C4", "PIE", "RSE", "EM",
+          "PTH", "FBT", "ISC", "TID", "EXE", "A", "PGH",
+          "I", "UP", "G", "BLE", "PT"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003"]
+line_length = 120
+
+# ---------------------------------------------------------------------------
+# advisory：仍纳入扫描、在报告中「完整可见」，但**不计入棘轮 / 回归总闸**的规则族。
+# 判定原则：该族命中的是「与项目既定架构或风格约定冲突、但不构成缺陷」的写法——
+# 既不能用「删规则」把它藏起来（那会掩盖信息），也不该把它当回归去污染闸门。
+# 每个族的理由都对应项目里**既有且刻意**的约定，逐条列明如下：
+#   BLE001  盲捕获 except Exception：项目有专门的 core/except_pass_governance.py +
+#           core/degradation_registry.py + core/degradation_contract.py 治理子系统，
+#           且降级契约（失败可见化）本身要求宽捕获；BLE001 与该治理体系重复且更粗。
+#   PTH*    建议改用 pathlib：纯现代化偏好，os.path 是标准库且正确；两者在 bytes 路径、
+#           部分边缘语义上并不等价，全量迁移属大规模重构而非缺陷修复。
+#   T201    遗留 print：本桌面程序（GUI + CLI 启动器）用 print 输出控制台/引导状态；
+#           项目自身 pyproject 的 ruff 标准（E/F/I/UP/B）也**未**启用 T20。
+#   ARG*    未使用参数：多为接口/回调/信号槽签名一致性所必需（保留形参以匹配协议）。
+#   FBT*    布尔位置参数：项目公开 API 的既定风格（如 enable_xxx=True 的位置传参）。
+#   DTZ*    朴素本地时间：项目刻意统一使用本地朴素时间；改成 tz-aware 会改变已序列化
+#           时间戳语义，并与存量 naive datetime 比较冲突（TypeError）。
+advisory = ["BLE001", "PTH", "T201", "ARG", "FBT", "DTZ"]
+
+[vulture]
+# 死代码检测置信度下限（越高越准、越少误报）
+min_confidence = 80
+# 白名单：列出被动态引用（反射/插件注册/框架回调）而误报的名称
+# 注意：vulture 无 --whitelist 选项，白名单文件由扫描器作为「位置参数」传入
+whitelist = ".vulture_whitelist.py"
+# 死代码检测目标（排除 tests：测试函数天然"未被引用"）；与 [scan].targets 对齐
+targets = ["core", "launcher", "plugins", "tools", "packaging", "macros", "migrations", "main.py"]
+
+[radon]
+# 复杂度分级：A(1-5) B(6-10) C(11-20) D(21-30) E(31-40) F(41+)
+# report_min_rank 起，明细进入"高复杂度"清单
+report_min_rank = "C"
+worst_limit = 60
+# 可维护性指数（MI）最差的文件保留数量
+mi_worst_limit = 20
+
+[bandit]
+# 跳过项（与项目既有治理引擎重叠或属预期用法）：
+#   B101 assert              → 测试/工具大量使用
+#   B110/B112 try/except pass|continue → 另有 core/except_pass_governance 专管
+#   B311 伪随机              → 小说生成需要
+#   B404 import subprocess   → 有意的本地子进程调用（B603/B607 仍保留）
+skips = ["B101", "B110", "B112", "B311", "B404"]
+exclude_dirs = ["tests", ".venv", ".runtime", "backup_files", "novel_projects", "knowledge_base", "logs"]
+
+[coverage]
+# 覆盖率默认关闭：全量 pytest 耗时长、发热高（用户温控约束），
+# 需要时用 `--with-coverage` 显式开启，或在下方改为 true 常开。
+enabled = false
+source = ["core"]
+# 覆盖率不设硬门槛（存量未知），仅报告；如需强制，设为 0-100
+fail_under = 0
+
+# ----------------------------------------------------------------------------
+# 类型检查组（type）
+# ----------------------------------------------------------------------------
+[mypy]
+# 说明：mypy 输出 --output=json（逐行 JSON），按 `mypy|文件|错误码` 计棘轮。
+# extra_args 追加在扫描器内置参数之后；此处用宽松档降低存量噪音：
+#   --ignore-missing-imports  第三方库无 stub 时不报缺失导入
+#   --follow-imports=silent   只报目标文件错误，不刷依赖库噪音
+#   --no-error-summary        关闭汇总行，保持输出纯 JSON 行
+enabled = true
+timeout = 900
+extra_args = ["--ignore-missing-imports", "--no-error-summary", "--show-error-codes", "--follow-imports=silent"]
+
+[pyright]
+# 说明：pyright --outputjson，按 `pyright|文件|规则名` 计棘轮。约 60s，故不入总闸。
+enabled = true
+timeout = 900
+
+# ----------------------------------------------------------------------------
+# 文档拼写组（docs）
+# ----------------------------------------------------------------------------
+[codespell]
+# 说明：拼写检查（按 `codespell|文件|错词` 计棘轮）。
+# skip 用 glob 排除非源码/二进制；ignore_words_list 是 codespell 的标准校准机制，
+# 登记"领域术语/缩写/CLI 参数"这类非拼写错误的词（已逐条核实，非掩盖真错）。
+enabled = true
+timeout = 300
+builtin = "clear"
+skip = ["*.json", "*.log", "*.csv", "*.tsv", "*.png", "*.jpg", "*.jpeg", "*.gif", "*.ico", "*.svg", "*.lock", "*.min.js", "*.min.css", "*.pyc"]
+# SpecField=设定字段类名；NCE=narrative_coherence 类缩写；FO=tasklist /FO 命令行参数；
+# strat=strategy 变量名；mige=module_integrity_governance_engine 模块别名；
+# te=core.task_executor 模块别名；wasn/couldn=英文停用词表里的缩写词根；
+# unparseable=与 codespell 偏好的 unparsable 同义的合法英文词。
+ignore_words_list = ["SpecField", "NCE", "FO", "strat", "mige", "te", "wasn", "couldn", "unparseable"]
+
+[interrogate]
+# 说明：docstring 覆盖率（按 `interrogate|文件|missing-docstring` 计棘轮）。
+# fail_under 仅作参考不设硬门槛（存量覆盖率低）；扫描器只报告与棘轮。
+enabled = true
+timeout = 300
+fail_under = 0
+
+# ----------------------------------------------------------------------------
+# 依赖卫生组（deps）
+# ----------------------------------------------------------------------------
+[deptry]
+# 说明：依赖卫生（DEP001 未声明 / DEP002 未使用 / DEP003 传递依赖 / DEP004 开发依赖）。
+# deptry 固定以项目根为扫描域，规则与排除项在 pyproject.toml [tool.deptry] 中声明；
+# 此处仅控制是否启用与超时。
+enabled = true
+timeout = 600
+
+# ----------------------------------------------------------------------------
+# 安全组（security）补充：依赖漏洞
+# ----------------------------------------------------------------------------
+[pip_audit]
+# 说明：pip-audit 按 requirements.txt 审计已安装依赖的已知漏洞（按 `pip-audit|包|漏洞号` 计棘轮）。
+# offline_tolerant=true：拉取 PyPI 漏洞库失败（无网络）时标记"跳过"而非"环境失败"，
+# 不让离线环境把总闸/报告判红。
+enabled = true
+timeout = 600
+requirements = "requirements.txt"
+offline_tolerant = true
+
+[semgrep]
+# 说明：语义模式匹配引擎（按 `semgrep|文件|规则id` 计棘轮）。用**本地规则集**离线运行，
+# 与 bandit 互补（bandit 查 AST 模式，semgrep 查语义/数据流模式）。
+# 规则文件：tools/semgrep_rules/local.yaml（可自行增补规则）。
+# offline_tolerant=true：若将来把 config 改为联网 registry 规则（如 "p/python"）而拉取失败，
+# 标记"跳过"而非环境失败，保证离线可运行。
+enabled = true
+timeout = 900
+config = "tools/semgrep_rules/local.yaml"
+# 排除目录（正则，相对项目根；由扫描器拼成 --exclude）
+exclude_dirs = ["tests", ".venv", ".runtime", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本"]
+offline_tolerant = true
+
+# ----------------------------------------------------------------------------
+# 静态质量组（static）补充：复杂度门禁 + 认知复杂度 + 异常处理
+# ----------------------------------------------------------------------------
+[xenon]
+# 说明：xenon 是 radon 的「阈值门禁」封装（按 `xenon|文件|rank>=X` 计棘轮）。
+# radon 只报告复杂度、不判红；xenon 对超阈值块直接非 0 退出，可作 CI 门禁。
+# 阈值比 radon 的 report_min_rank(C) 更严，只聚焦最严重的块，避免与 radon 明细重复。
+enabled = true
+timeout = 300
+max_absolute = "D"   # 单块绝对复杂度上限（D 级以上才报）
+max_modules = "C"    # 单模块平均复杂度上限
+max_average = "C"    # 全项目平均复杂度上限
+
+[complexipy]
+# 说明：认知复杂度（cognitive complexity，按 `complexipy|文件|认知复杂度>=N` 计棘轮）。
+# 与 radon 的圈复杂度互补：圈复杂度数分支，认知复杂度数「人理解时的脑力负担」，
+# 更贴近重构优先级。Rust 实现，速度快；JSON 输出。
+enabled = true
+timeout = 300
+max_complexity_allowed = 15   # 单函数认知复杂度上限，超过记为问题
+
+[tryceratops]
+# 说明：异常处理反模式检查（按 `tryceratops|文件|TRYxxx` 计棘轮）。
+# 覆盖 ruff/bandit 未管的异常规范：过宽 except、吞异常、裸 raise、try 块过大等。
+enabled = true
+timeout = 300
+exclude = ["tests", ".venv", ".runtime", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本"]
+
+# ----------------------------------------------------------------------------
+# 文档拼写组（docs）补充：docstring 规范
+# ----------------------------------------------------------------------------
+[pydocstyle]
+# 说明：PEP257 docstring 规范检查（按 `pydocstyle|文件|Dxxx` 计棘轮）。
+# 与 interrogate 互补：interrogate 管「有没有 docstring」（覆盖率），pydocstyle 管「写得规不规范」。
+# select 只保留对中文项目也通用的「结构性」规则，规避风格分歧与标点误报：
+#   D201/D202 函数 docstring 前后空行、D205 摘要与正文间空行、D209 多行结尾引号独立行、
+#   D210 单行 docstring 内不加多余空格、D301 含反斜杠须用 r"""、D402 首行勿重复函数签名。
+enabled = true
+timeout = 300
+select = ["D201", "D202", "D205", "D209", "D210", "D301", "D402"]
+
+# ----------------------------------------------------------------------------
+# 依赖卫生组（deps）补充：依赖冲突
+# ----------------------------------------------------------------------------
+[pipdeptree]
+# 说明：已安装依赖树的版本冲突检测（按 `pipdeptree|包|conflict` 计棘轮）。
+# 与 deptry 互补：deptry 管「声明与导入是否一致」，pipdeptree 管「实际安装的依赖树里
+# 传递依赖的版本约束是否被满足」。用 packaging 比对 required_version 与 installed_version。
+enabled = true
+timeout = 300
+
+# ============================================================================
+# 静态质量组（static）补充：refurb / deadcode / pylint
+# ============================================================================
+[refurb]
+# 说明：现代 Python 惯用法与 API 现代化建议（按 `refurb|文件|FURBxxx` 计棘轮）。
+# 与 ruff 互补：ruff 的 UP 只管「语法层」现代化，refurb 管「API/写法层」现代化
+# （如 dict() → {}、不必要推导式、可简化的条件表达式等）。纯本地、离线。
+enabled = true
+timeout = 600
+
+[deadcode]
+# 说明：死代码检测（按 `deadcode|文件|DCxx` 计棘轮）。与 vulture 交叉验证：
+# vulture 基于名称出现次数（偏召回），deadcode 基于 AST 作用域精确判定（偏低误报）。
+# 两者并存可互相印证，减少单一工具漏报/误报。
+enabled = true
+timeout = 600
+
+[pylint]
+# 说明：综合静态检查（按 `pylint|文件|消息码` 计棘轮）。刻意只取「ruff/其他工具查不到」的
+# 高信号部分，规避 pylint 默认 convention(C) 命名/风格的海量噪音：
+#   E     真实错误（如 not-callable、unsubscriptable-object 等，mypy/pyright 之外的角度）
+#   R0801 跨文件重复代码（jscpd 类能力，本项目独有信号）
+#   R09xx 设计异味（函数/方法参数过多、分支过多、局部变量过多等，重构优先级信号）
+# extra_disable 在 enable 之后生效（pylint 按命令行顺序处理 enable/disable）：
+#   E0401 导入错误、E1101 动态属性 no-member、E0611 模块成员缺失——与 mypy/pyright 重叠，
+#   且对本项目大量动态导入（插件/反射）误报高。
+enabled = true
+timeout = 1800
+enable = ["E", "R0801", "R0901", "R0902", "R0904", "R0911", "R0912", "R0913", "R0914", "R0915", "R0916", "R0917"]
+extra_disable = ["E0401", "E1101", "E0611"]
+# 重复代码判定的最小相似行数（越大越少误报）
+min_similarity_lines = 8
+max_line_length = 120
+
+# ============================================================================
+# 安全组（security）补充：detect-secrets（密钥/令牌扫描）
+# ============================================================================
+[detect_secrets]
+# 说明：密钥/令牌/私钥扫描（按 `detect-secrets|文件|检测器类型` 计棘轮）。正则 + 熵双重检测，
+# 覆盖 .py/.json/配置/脚本等，比 bandit B105（仅硬编码口令、仅 .py）范围更广。
+# --all-files：不依赖 git（本机无 git 时仍可离线运行，避免 detect-secrets 走 git 追踪列表崩溃）。
+enabled = true
+timeout = 600
+exclude_files = "backup_files|\\.runtime|\\.venv|novel_projects|knowledge_base|learning_resources|logs|旧版本"
+
+# ============================================================================
+# 类型检查组（type）补充：basedpyright（严格模式）
+# ============================================================================
+[basedpyright]
+# 说明：pyright 的严格分支（typeCheckingMode=recommended），按 `basedpyright|文件|规则名` 计棘轮。
+# 相对 pyright 的 basic 档，额外强制类型完备：reportAny / reportUnknownVariableType /
+# reportUnknownMemberType / reportExplicitAny / reportDeprecated 等，逼出「隐式 Any」与
+# 弃用 API 使用。纯本地、离线（自带 node，无需外网）。
+enabled = true
+timeout = 900
+
+# ============================================================================
+# 文档拼写组（docs）补充：darglint2（文档一致性）/ pymarkdown（Markdown 规范）
+# ============================================================================
+[darglint2]
+# 说明：docstring 内容与函数签名的一致性（按 `darglint2|文件|DARxxx` 计棘轮）。
+# 与 pydocstyle 互补：pydocstyle 管「docstring 格式规范」，darglint2 管「Args/Returns/Raises
+# 是否与真实签名一致」（写了 Args 却漏参数、有返回值却没写 Returns 等）。
+# 输出为默认格式 `文件:函数:行: DARxxx: 说明`（darglint2 的 --verbosity 仅接受 1/2，
+# 默认输出已足够解析，故不传该参数）。
+enabled = true
+timeout = 1200
+
+[pymarkdown]
+# 说明：Markdown 规范检查（按 `pymarkdown|文件|MDxxx` 计棘轮）。纯本地、离线。
+# targets 为 Markdown 专用目标（顶层 *.md 与 docs/），与 Python 目标分离；
+# 非递归扫描，避免递归进 .runtime/build 等目录造成污染。
+enabled = true
+timeout = 600
+targets = [".", "docs"]
+# 禁用对中文文档无意义或高误报的风格规则：
+#   MD013 行长度（中文不适用）、MD024 重复标题（CHANGELOG/FAQ 常见）、
+#   MD026 标题结尾标点（中文常用「：」）、MD036 强调代标题、MD033 内联 HTML（文档允许）。
+disable_rules = ["MD013", "MD024", "MD026", "MD036", "MD033"]
+
+# ============================================================================
+# 依赖卫生组（deps）补充：pip-licenses（许可证审计）
+# ============================================================================
+[pip_licenses]
+# 说明：依赖许可证清单与合规审计（按 `pip-licenses|包|规则` 计棘轮）。离线读已安装元数据。
+# 命中两类问题：
+#   license-unknown  许可证未知/缺失（合规缺口）
+#   license-denied   许可证命中 deny_patterns（默认强 copyleft：AGPL/GPL/SSPL）
+# deny_patterns 为正则；`\bGPL` 不会误匹配 `LGPL`（L 与 G 之间无词边界）。
+enabled = true
+timeout = 300
+deny_patterns = ["\\bAGPL", "\\bGPL", "\\bSSPL"]
+
+# ============================================================================
+# 架构组（architecture）：import-linter（分层契约）
+# ============================================================================
+[import_linter]
+# 说明：架构分层契约强制（按 `import-linter|契约名|broken` 计棘轮）。契约声明在
+# pyproject.toml [tool.importlinter]，静态分析导入图（grimp），不执行代码、不联网。
+# no_logo：隐藏启动 ASCII 横幅，输出更干净便于解析；
+# no_cache：不落 .import_linter_cache 缓存目录，避免污染工作区。
+enabled = true
+timeout = 300
+no_logo = true
+no_cache = true
+
+# ============================================================================
+# 第三批新增工具（静态质量补充）：vermin / lizard / pygount
+# ============================================================================
+[vermin]
+# 说明：探测代码所需的「最低 Python 版本」，并列出超出目标版本的语法特性
+# （按 `vermin|文件|py3>x.y` 计棘轮）。纯 AST/字节码静态分析，不执行、不联网。
+# target 取本项目 requires-python（>=3.11）：低于/等于目标版本的特性不算问题，
+# 只有"误用更高版本语法"才计问题（防止在 3.11 项目里悄悄引入 3.12+ 语法）。
+enabled = true
+timeout = 600
+target = "3.11"
+exclude = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report"]
+
+[lizard]
+# 说明：多语言圈复杂度 / 函数长度 / 参数个数（按 `lizard|文件|ccn>N` 等计棘轮）。
+# 只统计超阈值函数；worst_limit 决定报告里"最复杂函数"榜单长度。
+# ccn/length/arguments 为阈值（lizard 默认 length=1000 偏松，这里收紧到 200）。
+enabled = true
+timeout = 600
+languages = ["python"]
+ccn = 15
+length = 200
+arguments = 10
+worst_limit = 40
+
+[pygount]
+# 说明：代码行 / 注释行 / 空行统计（含文档占比）。依赖 gitpython，本机无 git 时
+# 用 GIT_PYTHON_REFRESH=quiet 绕过。问题口径：Python 文件中
+# 「代码行 >= min_code_lines 且注释/文档行 = 0」的文件（按 `pygount|文件|no-doc-comment` 计棘轮）。
+enabled = true
+timeout = 600
+min_code_lines = 50
+exclude_dirs = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report", "__pycache__"]
+
+# ============================================================================
+# 第三批新增工具（安全补充）：dlint
+# ============================================================================
+[dlint]
+# 说明：flake8 插件，补齐 ruff 未覆盖的危险坏味道规则（DUO 系列，按 `dlint|文件|DUOxxx` 计棘轮）。
+# CLI 即 flake8（--isolated 忽略外部配置，--select=DUO 只保留 dlint 规则）。
+enabled = true
+timeout = 600
+select = ["DUO"]
+exclude = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report"]
+
+# ============================================================================
+# 第三批新增工具（架构补充）：pycycle / pydeps / importtime
+# ============================================================================
+[pycycle]
+# 说明：循环导入检测（基于 AST，不执行代码）。`--here` 以项目根为扫描根，
+# ignore 排除非目标目录（否则会去解析 .runtime / backup_files 下的文件而失败）。
+# pycycle 0.0.8 对个别 Python 3 文件会解析失败并抛异常——扫描器按「跳过并标注」处理，
+# 环检测由 pydeps 兜底（两者互补，避免单点失效）。
+enabled = true
+timeout = 600
+ignore = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report", ".git"]
+
+[pydeps]
+# 说明：模块依赖图 + 环检测。`--show-deps` 输出依赖图 JSON（带 BOM，扫描器已剥离），
+# 扫描器对「项目内部模块」建图并跑 Tarjan 求强连通分量（>1 即循环依赖）。
+# targets 为参与分析的顶层包；外部依赖（site-packages）自动排除。
+enabled = true
+timeout = 900
+targets = ["core", "plugins"]
+exclude_dirs = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report"]
+
+[importtime]
+# 说明：模块导入耗时排行（用 CPython 内建 `-X importtime`，importtime 包本身无 CLI）。
+# 对每个目标包在独立子进程里导入一次，解析 self/cumulative 全树，列出 self 耗时
+# >= min_self_ms 的模块（按 `importtime|模块|slow-import` 计棘轮），用于定位启动/导入瓶颈。
+# 注意：导入会执行目标包的 __init__（可能有副作用/较慢）——失败或超时按「跳过并标注」处理。
+enabled = true
+timeout = 900
+targets = ["core", "plugins"]
+top_n = 40
+min_self_ms = 20.0
+
+# ============================================================================
+# 第五批新增工具（类型检查补充）：ty / pyrefly
+# ============================================================================
+[ty]
+# 说明：Astral 出品的极速类型检查器，与 mypy/pyright 互补——会检查「无注解函数体」
+# （mypy 默认跳过），独立推理引擎交叉验证。输出 GitLab Code Quality JSON（数组）。
+enabled = true
+timeout = 900
+
+[pyrefly]
+# 说明：Facebook 出品的类型检查器，内置 Pydantic/Django 支持（无需插件），独立推理引擎
+# 再交叉验证一遍。输出 JSON（{errors:[...]}）。
+enabled = true
+timeout = 900
+
+# ============================================================================
+# 第五批新增工具（打包/配置卫生）：validate-pyproject / check-jsonschema
+# ============================================================================
+[validate_pyproject]
+# 说明：按 PEP 621/518 规范校验 pyproject.toml（打包配置是否合法、字段类型是否正确）。
+# 纯离线。命中即记 `validate-pyproject|pyproject.toml|invalid`。
+enabled = true
+timeout = 300
+files = ["pyproject.toml"]
+
+[check_jsonschema]
+# 说明：校验项目内 JSON/YAML 配置文件。每个文件优先用 `<schemas_dir>/<文件名>.schema.json`；
+# 无专用 schema 时退回 fallback_schema（宽松 schema，仅做语法/可解析性校验，防配置损坏）。
+# 纯离线，不联网拉取远端 schema。
+enabled = true
+timeout = 300
+schemas_dir = "tools/schemas"
+fallback_schema = "tools/schemas/_permissive.schema.json"
+extensions = [".json", ".yaml", ".yml"]
+exclude = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report", "__pycache__", "node_modules", "data"]
+
+# ============================================================================
+# 第六批新增工具（静态质量补充）：wemake-python-styleguide（WPS）
+# ============================================================================
+[wemake]
+# 说明：flake8 插件族（WPS 规则），强约束「一致性/复杂度/命名/重构提示」，与
+# ruff/pylint/refurb 互补。CLI 即 flake8：--isolated 忽略外部配置，--select=WPS 只取 WPS 码。
+# max_per_file 限制单文件条目数，防止个别文件淹没报告（不影响其它文件的采集）。
+enabled = true
+timeout = 1800
+max_line_length = 120
+max_per_file = 200
+exclude = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report", "__pycache__"]
+
+# ============================================================================
+# 第六批新增工具（依赖/配置卫生补充）：yamllint
+# ============================================================================
+[yamllint]
+# 说明：YAML 配置文件规范检查（缩进/行宽/文档起始/重复键等），补 check-jsonschema
+# 只校验「结构合法性」之外的「书写规范」维度。纯离线。
+enabled = true
+timeout = 300
+max_line_length = 120
+exclude = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report", "__pycache__", "node_modules"]
+
+# ============================================================================
+# 第七批新增工具（文档拼写补充）：docformatter / rstcheck
+# ============================================================================
+[docformatter]
+# 说明：按 PEP 257 规范化文档字符串（摘要行句号/首行空行/换行宽度）。以 `--check --diff`
+# 只读运行（绝不改文件），解析 unified diff 得到「文件:行」级定位。
+# 与 pydocstyle（判「是否合规」）、pydoclint（判「与签名是否一致」）互补——本工具回答
+# 「格式该怎么改」，且可直接套用其 diff 自动修复。纯离线。
+enabled = true
+timeout = 600
+wrap_summaries = 120
+wrap_descriptions = 120
+# 单文件最多保留条目数（防止个别文件淹没报告，不影响其它文件采集）
+max_per_file = 50
+exclude = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report", "__pycache__"]
+
+# ============================================================================
+# 文件体积防膨胀守卫（tools/file_size_guard.py）
+# ============================================================================
+# 基线：code_fix_report/file_size_baseline.json；豁免：file_size_exemptions.json
+# 新文件 >1200 行直接红；基线中 >1800 行的存量文件只允许缩小；
+# 其余文件较基线净增 >100 行需按职责拆分。禁止用 --update-baseline 掩盖增长。
+[file_size_guard]
+max_new_lines = 1200
+large_file_threshold = 1800
+max_growth_lines = 100
+targets = ["core", "launcher", "tools", "plugins", "shared", "tests", "test_50w", "packaging", "macros", "migrations", "*.py"]
+exclude_parts = ["__pycache__", ".runtime", ".venv", "backup_files", "backup_gui_20261010", "build_release", "superseded_backups", "test_output", "novel_projects", "legacy_th71_work", "dist"]
+exclude_globs = ["*_pb2.py", "*_pb2_grpc.py"]
+
+[rstcheck]
+# 说明：reStructuredText 语法/引用校验（按 `rstcheck|文件|LEVEL` 计棘轮），补 pymarkdown
+# （Markdown）之外的 RST 维度。report_level 只收 WARNING 及以上，避免 INFO 噪音。纯离线。
+enabled = true
+timeout = 600
+report_level = "WARNING"
+extensions = [".rst"]
+# RST 常落在 docs/，故在 [scan].targets 之外显式纳入 docs
+targets = ["docs", "core", "launcher", "plugins", "tools", "packaging", "macros", "migrations"]
+exclude = [".runtime", ".venv", "backup_files", "novel_projects", "knowledge_base", "logs", "旧版本", "code_fix_report", "__pycache__", "node_modules", "build", "dist"]

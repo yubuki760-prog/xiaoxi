@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "19-c",
+  "name": "读者反馈闭环（质量增强批C）",
+  "purpose": "防止读者反馈闭环硬化或 schema 漂移：JSONL schema 消费（字段名严格按规范）+趋势聚合+大纲软建议（L2 不判罚），看趋势不追单条、指错类例外优先、文案三段句式无硬命令词。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_reader_feedback_loop.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

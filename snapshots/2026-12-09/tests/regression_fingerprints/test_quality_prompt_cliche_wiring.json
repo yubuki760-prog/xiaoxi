@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_prompt_cliche_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_prompt_cliche_wiring.py",
+      "last_modified": 1796658708.9903848,
+      "line_count": 75,
+      "md5": "d670edbbc6d47e3dd7d1f42db411b4f9",
+      "method_count": 5,
+      "size": 2726,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_prompt_cliche_wiring",
+  "schema_version": 2
+}

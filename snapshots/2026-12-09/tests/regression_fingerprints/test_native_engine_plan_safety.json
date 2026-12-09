@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_native_engine_plan_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_native_engine_plan_safety.py",
+      "last_modified": 1796792775.3417997,
+      "line_count": 141,
+      "md5": "81e63202e1f0bb5054c9054d8f77a7d6",
+      "method_count": 9,
+      "size": 5459,
+      "version_tags": []
+    }
+  },
+  "group": "test_native_engine_plan_safety",
+  "schema_version": 2
+}

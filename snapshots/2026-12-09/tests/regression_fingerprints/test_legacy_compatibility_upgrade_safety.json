@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_compatibility_upgrade_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_compatibility_upgrade_safety.py",
+      "last_modified": 1796790645.8217509,
+      "line_count": 88,
+      "md5": "b3ce82de4bd1ea8f2af36d9c971ef6cc",
+      "method_count": 6,
+      "size": 3680,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_compatibility_upgrade_safety",
+  "schema_version": 2
+}

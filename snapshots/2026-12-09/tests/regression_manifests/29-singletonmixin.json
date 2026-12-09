@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "29-singletonmixin",
+  "name": "SingletonMixin 行为契约",
+  "purpose": "守住单例混入零行为变化契约：35 站点迁移前后单例语义严格等价，防止迁移引入共享锁/实例串槽/守卫失效。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_singleton_mixin.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

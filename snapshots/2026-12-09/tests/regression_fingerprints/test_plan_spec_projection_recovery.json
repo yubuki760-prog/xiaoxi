@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plan_spec_projection_recovery.py": {
+      "class_count": 2,
+      "file_name": "tests/test_plan_spec_projection_recovery.py",
+      "last_modified": 1796804191.944514,
+      "line_count": 399,
+      "md5": "72d1bf34f4e04746fa318ecc0fe1bf6c",
+      "method_count": 14,
+      "size": 14079,
+      "version_tags": []
+    }
+  },
+  "group": "test_plan_spec_projection_recovery",
+  "schema_version": 2
+}

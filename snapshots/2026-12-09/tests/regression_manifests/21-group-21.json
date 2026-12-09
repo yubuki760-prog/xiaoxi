@@ -1,0 +1,14 @@
+{
+  "schema_version": 2,
+  "group": "21-group-21",
+  "name": "高级动作能力路由",
+  "purpose": "防止未注册高级动作退回尚未实现死路；验证显式签名绑定、取消/预算分类、路由轨迹与能力缺口。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_ai_controller_capability_routing.py",
+    "tests/test_route_contract.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

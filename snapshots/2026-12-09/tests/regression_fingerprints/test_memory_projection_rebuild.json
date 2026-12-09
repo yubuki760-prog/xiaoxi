@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_memory_projection_rebuild.py": {
+      "class_count": 0,
+      "file_name": "tests/test_memory_projection_rebuild.py",
+      "last_modified": 1796722935.953035,
+      "line_count": 164,
+      "md5": "cf2d70f191a3f235732c5d3d22bd4dd0",
+      "method_count": 8,
+      "size": 7568,
+      "version_tags": []
+    }
+  },
+  "group": "test_memory_projection_rebuild",
+  "schema_version": 2
+}

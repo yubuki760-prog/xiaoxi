@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_quick_actions.py": {
+      "class_count": 2,
+      "file_name": "tests/test_writing_quick_actions.py",
+      "last_modified": 1796540307.659408,
+      "line_count": 47,
+      "md5": "f752949655982ec3d1b0097e3c4d8d67",
+      "method_count": 6,
+      "size": 1539,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_quick_actions",
+  "schema_version": 2
+}

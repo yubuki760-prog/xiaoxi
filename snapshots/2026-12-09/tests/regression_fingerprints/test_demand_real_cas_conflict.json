@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_real_cas_conflict.py": {
+      "class_count": 1,
+      "file_name": "tests/test_demand_real_cas_conflict.py",
+      "last_modified": 1796626582.4291265,
+      "line_count": 209,
+      "md5": "bbd50a4f9f0c0b67bec7745c70943847",
+      "method_count": 9,
+      "size": 8513,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_real_cas_conflict",
+  "schema_version": 2
+}

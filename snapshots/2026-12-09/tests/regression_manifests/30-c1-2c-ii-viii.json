@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "30-c1-2c-ii-viii",
+  "name": "c1 批2c-ii~viii 迁移行为等价契约",
+  "purpose": "守住核心中枢 5 + 语言/设定 5 + 质量/自愈 5 + 叙事/规划 3 + 股票 6 + 基建杂项 6 + 余量 4 类站点迁入 SingletonMixin 后的零行为变化：单例语义/初始化守卫/锁隔离/实例数据锁 shadow 与迁移前严格等价，防止迁移引入实例串槽或守卫失效。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_c1_b2c_migration_sites.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

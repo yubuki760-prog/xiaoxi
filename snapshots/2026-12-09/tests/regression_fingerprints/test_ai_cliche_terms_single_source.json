@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ai_cliche_terms_single_source.py": {
+      "class_count": 4,
+      "file_name": "tests/test_ai_cliche_terms_single_source.py",
+      "last_modified": 1796661355.1049483,
+      "line_count": 159,
+      "md5": "224e0a3e8bc5d3087bb878f3ff36b1ee",
+      "method_count": 10,
+      "size": 6816,
+      "version_tags": []
+    }
+  },
+  "group": "test_ai_cliche_terms_single_source",
+  "schema_version": 2
+}

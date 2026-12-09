@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_doubao_validate_outline_phantom.py": {
+      "class_count": 0,
+      "file_name": "tests/test_doubao_validate_outline_phantom.py",
+      "last_modified": 1791452717.2986732,
+      "line_count": 32,
+      "md5": "ebd8025829f3f11e42522cd6e54ee3b8",
+      "method_count": 1,
+      "size": 1684,
+      "version_tags": []
+    }
+  },
+  "group": "test_doubao_validate_outline_phantom",
+  "schema_version": 2
+}

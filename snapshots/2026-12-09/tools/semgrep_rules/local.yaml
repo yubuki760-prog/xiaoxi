@@ -1,0 +1,95 @@
+rules:
+  - id: xiaoxi-eval-exec
+    languages: [python]
+    severity: WARNING
+    message: >-
+      使用 eval/exec 执行动态字符串，存在代码注入风险。若输入可被外部影响，请改用安全的白名单解析。
+    patterns:
+      - pattern-either:
+          - pattern: eval(...)
+          - pattern: exec(...)
+
+  - id: xiaoxi-subprocess-shell-true
+    languages: [python]
+    severity: WARNING
+    message: >-
+      subprocess 调用使用 shell=True，存在命令注入风险。建议传列表参数并保持 shell=False。
+    patterns:
+      - pattern-either:
+          - pattern: subprocess.$FUNC(..., shell=True, ...)
+          - pattern: subprocess.$FUNC(..., $K = True, ...)
+      - metavariable-regex:
+          metavariable: $K
+          regex: (?i)shell
+
+  - id: xiaoxi-os-system
+    languages: [python]
+    severity: WARNING
+    message: >-
+      os.system 通过 shell 执行命令，存在命令注入风险。建议改用 subprocess 传列表参数。
+    patterns:
+      - pattern: os.system(...)
+
+  - id: xiaoxi-pickle-deserialize
+    languages: [python]
+    severity: WARNING
+    message: >-
+      pickle 反序列化不受信任数据会执行任意代码。请确认数据来源可信，或改用 json 等安全格式。
+    patterns:
+      - pattern-either:
+          - pattern: pickle.load(...)
+          - pattern: pickle.loads(...)
+
+  - id: xiaoxi-yaml-unsafe-load
+    languages: [python]
+    severity: WARNING
+    message: >-
+      yaml.load 未指定 SafeLoader 可能执行任意代码。请改用 yaml.safe_load 或显式指定 Loader=yaml.SafeLoader。
+    patterns:
+      - pattern: yaml.load(...)
+      - pattern-not: yaml.load(..., Loader=yaml.SafeLoader, ...)
+      - pattern-not: yaml.load(..., Loader=$SAFE, ...)
+      - metavariable-regex:
+          metavariable: $SAFE
+          regex: (?i).*(safe).*
+
+  - id: xiaoxi-hardcoded-credential
+    languages: [python]
+    severity: WARNING
+    message: >-
+      疑似硬编码凭据（变量名含 password/secret/token/key 且赋值为字面量）。建议改为读取环境变量或配置文件。
+    patterns:
+      - pattern: $VAR = "..."
+      - metavariable-regex:
+          metavariable: $VAR
+          regex: (?i)^.*(password|passwd|secret|token|api_?key|access_?key).*$
+      # 误报豁免（2026-12-04 实证）：空串默认值（""）与脱敏占位符（"***"）不是凭据。
+      # 非锚定：匹配片段可带行尾注释/三元尾部（实测三处误报行均带行尾注释，锚定 $ 会漏豁免）。
+      # 真凭据（如 password = "s3cret..."）仍会命中——只排除"值为空/全星号"的赋值。
+      - pattern-not-regex: =\s*(""|''|"\*+"|'\*+')
+
+  - id: xiaoxi-bare-except
+    languages: [python]
+    severity: INFO
+    message: >-
+      裸 except 会吞掉所有异常（含 KeyboardInterrupt/SystemExit）。建议捕获具体异常类型。
+    patterns:
+      - pattern: |
+          try:
+            ...
+          except:
+            ...
+
+  - id: xiaoxi-mutable-default-arg
+    languages: [python]
+    severity: WARNING
+    message: >-
+      函数默认参数使用可变对象（list/dict/set），会在多次调用间共享状态。建议默认 None 并在函数体内初始化。
+    patterns:
+      - pattern-either:
+          - pattern: |
+              def $F(..., $A = [], ...):
+                ...
+          - pattern: |
+              def $F(..., $A = {}, ...):
+                ...

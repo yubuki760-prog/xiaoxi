@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_integrity_contract.py": {
+      "class_count": 1,
+      "file_name": "tests/test_project_integrity_contract.py",
+      "last_modified": 1796726016.3594368,
+      "line_count": 399,
+      "md5": "1ba7d75d297fce9b0c02ccc79cc39ce2",
+      "method_count": 24,
+      "size": 18804,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_integrity_contract",
+  "schema_version": 2
+}

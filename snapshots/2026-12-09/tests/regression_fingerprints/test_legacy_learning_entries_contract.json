@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_learning_entries_contract.py": {
+      "class_count": 2,
+      "file_name": "tests/test_legacy_learning_entries_contract.py",
+      "last_modified": 1796736819.7021515,
+      "line_count": 85,
+      "md5": "07d17089290fd2f93eb3c877360f6d58",
+      "method_count": 7,
+      "size": 3224,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_learning_entries_contract",
+  "schema_version": 2
+}

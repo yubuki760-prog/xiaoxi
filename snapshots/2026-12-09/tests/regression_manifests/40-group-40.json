@@ -1,0 +1,28 @@
+{
+  "schema_version": 2,
+  "group": "40-group-40",
+  "name": "债务治理与幻影防线回归",
+  "purpose": "守护 P0~P1c 债务治理成果 + A8 真缺陷簇：None 守卫/eval-exec 沙箱/幻影导入/幻影字符串引用/幻影 provider/幻影 EngineSpec/幻影健康映射/幻影文件名清单/E0601 崩溃守卫/current_project_id 初始化/audit 参数契约——防止清理成果回流。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_a8_e0601_guards.py",
+    "tests/test_a8_e0202_e0203_guards.py",
+    "tests/test_a8_e0203_init_defaults.py",
+    "tests/test_arch_dep_graph.py",
+    "tests/test_architecture_contract.py",
+    "tests/test_architecture_characterization.py",
+    "tests/test_state_contract_artifact.py",
+    "tests/test_core_public_api.py",
+    "tests/test_p01b_none_guard.py",
+    "tests/test_p03_exec_guard.py",
+    "tests/test_p1_ghost_imports.py",
+    "tests/test_p1b_ab_string_refs.py",
+    "tests/test_p1c_capability_bus_phantom_providers.py",
+    "tests/test_p1c_engine_specs_no_phantom.py",
+    "tests/test_p1c_health_monitor_phantom_map.py",
+    "tests/test_p1c_tail_phantom_filenames.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task9_split_quality.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task9_split_quality.py",
+      "last_modified": 1796658708.6207757,
+      "line_count": 381,
+      "md5": "bd84446081c0275ee8d76d3da2fb1221",
+      "method_count": 22,
+      "size": 15285,
+      "version_tags": []
+    }
+  },
+  "group": "test_task9_split_quality",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_patch_gate_wiring.py": {
+      "class_count": 1,
+      "file_name": "tests/test_self_patch_gate_wiring.py",
+      "last_modified": 1791753037.5173485,
+      "line_count": 74,
+      "md5": "69ee0eda34c5793d1a0c4efc7f6a0669",
+      "method_count": 7,
+      "size": 3004,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_patch_gate_wiring",
+  "schema_version": 2
+}

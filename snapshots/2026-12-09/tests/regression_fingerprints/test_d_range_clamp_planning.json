@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_d_range_clamp_planning.py": {
+      "class_count": 4,
+      "file_name": "tests/test_d_range_clamp_planning.py",
+      "last_modified": 1796819622.097238,
+      "line_count": 103,
+      "md5": "a11cfbf44052e1877a52ee413ff79a52",
+      "method_count": 12,
+      "size": 4173,
+      "version_tags": []
+    }
+  },
+  "group": "test_d_range_clamp_planning",
+  "schema_version": 2
+}

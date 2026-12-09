@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_scene_structure.py": {
+      "class_count": 7,
+      "file_name": "tests/test_scene_structure.py",
+      "last_modified": 1796310259.471533,
+      "line_count": 171,
+      "md5": "ed2cdb8f9e0a06ef6c62a0d99378f0b4",
+      "method_count": 15,
+      "size": 7227,
+      "version_tags": []
+    }
+  },
+  "group": "test_scene_structure",
+  "schema_version": 2
+}

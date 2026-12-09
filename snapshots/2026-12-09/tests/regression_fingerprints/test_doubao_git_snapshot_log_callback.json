@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_doubao_git_snapshot_log_callback.py": {
+      "class_count": 0,
+      "file_name": "tests/test_doubao_git_snapshot_log_callback.py",
+      "last_modified": 1791751473.729026,
+      "line_count": 44,
+      "md5": "97cfb87832c95ab45c3a151d51e472ea",
+      "method_count": 1,
+      "size": 1918,
+      "version_tags": []
+    }
+  },
+  "group": "test_doubao_git_snapshot_log_callback",
+  "schema_version": 2
+}

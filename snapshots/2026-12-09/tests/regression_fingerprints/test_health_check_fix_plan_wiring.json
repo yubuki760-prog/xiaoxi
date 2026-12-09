@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_health_check_fix_plan_wiring.py": {
+      "class_count": 2,
+      "file_name": "tests/test_health_check_fix_plan_wiring.py",
+      "last_modified": 1791751473.7986524,
+      "line_count": 106,
+      "md5": "2870fac4bc6ddf5ed780802782246a1f",
+      "method_count": 8,
+      "size": 4437,
+      "version_tags": []
+    }
+  },
+  "group": "test_health_check_fix_plan_wiring",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_fallback_marking.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_fallback_marking.py",
+      "last_modified": 1796814427.8174005,
+      "line_count": 75,
+      "md5": "67e1a2ea4209505e0b3096558fba364d",
+      "method_count": 5,
+      "size": 3210,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_fallback_marking",
+  "schema_version": 2
+}

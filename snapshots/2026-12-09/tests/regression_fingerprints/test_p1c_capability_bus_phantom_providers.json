@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_p1c_capability_bus_phantom_providers.py": {
+      "class_count": 0,
+      "file_name": "tests/test_p1c_capability_bus_phantom_providers.py",
+      "last_modified": 1792230863.674299,
+      "line_count": 76,
+      "md5": "597d74ab358282df27baf2251134492c",
+      "method_count": 4,
+      "size": 2950,
+      "version_tags": []
+    }
+  },
+  "group": "test_p1c_capability_bus_phantom_providers",
+  "schema_version": 2
+}

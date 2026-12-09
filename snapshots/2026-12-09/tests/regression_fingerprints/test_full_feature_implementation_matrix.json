@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_full_feature_implementation_matrix.py": {
+      "class_count": 0,
+      "file_name": "tests/test_full_feature_implementation_matrix.py",
+      "last_modified": 1796831066.1906252,
+      "line_count": 619,
+      "md5": "cb7e251f989b45cf58ec984644bd487d",
+      "method_count": 16,
+      "size": 26838,
+      "version_tags": []
+    }
+  },
+  "group": "test_full_feature_implementation_matrix",
+  "schema_version": 2
+}

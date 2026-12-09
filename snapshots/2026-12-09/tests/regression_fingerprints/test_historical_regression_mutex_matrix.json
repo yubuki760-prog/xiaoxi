@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_historical_regression_mutex_matrix.py": {
+      "class_count": 6,
+      "file_name": "tests/test_historical_regression_mutex_matrix.py",
+      "last_modified": 1792330810.23419,
+      "line_count": 859,
+      "md5": "7928a5fd7b1b3663bbb1025cebe29cf5",
+      "method_count": 27,
+      "size": 42814,
+      "version_tags": [
+        "V1.39"
+      ]
+    }
+  },
+  "group": "test_historical_regression_mutex_matrix",
+  "schema_version": 2
+}

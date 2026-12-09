@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/conftest.py": {
+      "class_count": 1,
+      "file_name": "tests/conftest.py",
+      "last_modified": 1792075987.6224737,
+      "line_count": 231,
+      "md5": "288622ec3b1480f93f77c2d678617207",
+      "method_count": 8,
+      "size": 11664,
+      "version_tags": []
+    }
+  },
+  "group": "conftest.py",
+  "schema_version": 2
+}

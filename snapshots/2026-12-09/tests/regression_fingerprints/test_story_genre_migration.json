@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_story_genre_migration.py": {
+      "class_count": 0,
+      "file_name": "tests/test_story_genre_migration.py",
+      "last_modified": 1796661287.6992621,
+      "line_count": 90,
+      "md5": "f3e937d81f64c71e382dde088b8ac9cd",
+      "method_count": 4,
+      "size": 3279,
+      "version_tags": []
+    }
+  },
+  "group": "test_story_genre_migration",
+  "schema_version": 2
+}

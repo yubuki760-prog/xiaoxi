@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_authorization.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_authorization.py",
+      "last_modified": 1796817914.5679412,
+      "line_count": 115,
+      "md5": "d3c59e67969cd1008b018eda103ca564",
+      "method_count": 7,
+      "size": 4248,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_authorization",
+  "schema_version": 2
+}

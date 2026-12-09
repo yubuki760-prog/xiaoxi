@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_project_service.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_project_service.py",
+      "last_modified": 1796626366.681934,
+      "line_count": 229,
+      "md5": "8cad667f9bdc99f26e0d5079d84a6da1",
+      "method_count": 10,
+      "size": 10331,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_project_service",
+  "schema_version": 2
+}

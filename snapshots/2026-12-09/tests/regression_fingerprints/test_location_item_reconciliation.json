@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_location_item_reconciliation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_location_item_reconciliation.py",
+      "last_modified": 1796737079.2766407,
+      "line_count": 62,
+      "md5": "b5488a7204b4a17162f64036ccd244a9",
+      "method_count": 6,
+      "size": 2346,
+      "version_tags": []
+    }
+  },
+  "group": "test_location_item_reconciliation",
+  "schema_version": 2
+}

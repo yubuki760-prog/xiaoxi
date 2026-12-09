@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task13_provider_health.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task13_provider_health.py",
+      "last_modified": 1796741516.1169753,
+      "line_count": 360,
+      "md5": "be2c900d6d1788cbacd00aee99b31cd0",
+      "method_count": 27,
+      "size": 13722,
+      "version_tags": []
+    }
+  },
+  "group": "test_task13_provider_health",
+  "schema_version": 2
+}

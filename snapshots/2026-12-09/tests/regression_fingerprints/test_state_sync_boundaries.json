@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_state_sync_boundaries.py": {
+      "class_count": 6,
+      "file_name": "tests/test_state_sync_boundaries.py",
+      "last_modified": 1796390848.502917,
+      "line_count": 314,
+      "md5": "71bf68b89ddb885387a351074d879ed5",
+      "method_count": 23,
+      "size": 11104,
+      "version_tags": []
+    }
+  },
+  "group": "test_state_sync_boundaries",
+  "schema_version": 2
+}

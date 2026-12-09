@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task6_arc_quality.py": {
+      "class_count": 2,
+      "file_name": "tests/test_task6_arc_quality.py",
+      "last_modified": 1796796792.3796928,
+      "line_count": 140,
+      "md5": "126513110187483086837a2be6bb3b67",
+      "method_count": 8,
+      "size": 5731,
+      "version_tags": []
+    }
+  },
+  "group": "test_task6_arc_quality",
+  "schema_version": 2
+}

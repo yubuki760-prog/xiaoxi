@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_event_bus_unification.py": {
+      "class_count": 0,
+      "file_name": "tests/test_event_bus_unification.py",
+      "last_modified": 1796803103.3518512,
+      "line_count": 209,
+      "md5": "2b82a8000da19d523892b9c9ba90a825",
+      "method_count": 6,
+      "size": 8536,
+      "version_tags": []
+    }
+  },
+  "group": "test_event_bus_unification",
+  "schema_version": 2
+}

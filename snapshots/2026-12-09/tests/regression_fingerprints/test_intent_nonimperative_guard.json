@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_intent_nonimperative_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_intent_nonimperative_guard.py",
+      "last_modified": 1796803571.6489718,
+      "line_count": 99,
+      "md5": "ba14864907583015ed6944d8dbcf17fd",
+      "method_count": 8,
+      "size": 4606,
+      "version_tags": []
+    }
+  },
+  "group": "test_intent_nonimperative_guard",
+  "schema_version": 2
+}

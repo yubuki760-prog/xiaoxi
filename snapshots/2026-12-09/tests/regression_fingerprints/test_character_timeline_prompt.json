@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_timeline_prompt.py": {
+      "class_count": 5,
+      "file_name": "tests/test_character_timeline_prompt.py",
+      "last_modified": 1796285631.9416757,
+      "line_count": 164,
+      "md5": "a09c90e063d91e9c4ac3ffecbf6c89de",
+      "method_count": 16,
+      "size": 6660,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_timeline_prompt",
+  "schema_version": 2
+}

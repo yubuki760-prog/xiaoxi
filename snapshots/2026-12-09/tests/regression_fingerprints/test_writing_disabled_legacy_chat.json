@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_disabled_legacy_chat.py": {
+      "class_count": 2,
+      "file_name": "tests/test_writing_disabled_legacy_chat.py",
+      "last_modified": 1796570744.8628578,
+      "line_count": 116,
+      "md5": "2d3763073cf433421f26a6c7f6c79c36",
+      "method_count": 8,
+      "size": 4100,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_disabled_legacy_chat",
+  "schema_version": 2
+}

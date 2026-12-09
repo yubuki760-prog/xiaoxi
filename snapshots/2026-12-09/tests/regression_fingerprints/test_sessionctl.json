@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_sessionctl.py": {
+      "class_count": 0,
+      "file_name": "tests/test_sessionctl.py",
+      "last_modified": 1796729716.1017776,
+      "line_count": 451,
+      "md5": "dae594ee375232636429e7a476f2ed88",
+      "method_count": 33,
+      "size": 18735,
+      "version_tags": []
+    }
+  },
+  "group": "test_sessionctl",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_control_heartbeat.py": {
+      "class_count": 2,
+      "file_name": "tests/test_book_run_control_heartbeat.py",
+      "last_modified": 1796475735.7994463,
+      "line_count": 174,
+      "md5": "30b01d2c00216753fb13f6167178c70b",
+      "method_count": 13,
+      "size": 6594,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_control_heartbeat",
+  "schema_version": 2
+}

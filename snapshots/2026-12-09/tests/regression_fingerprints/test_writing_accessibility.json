@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_accessibility.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_accessibility.py",
+      "last_modified": 1796741627.0840032,
+      "line_count": 197,
+      "md5": "70306d70f99ca678e6703639852b23fb",
+      "method_count": 11,
+      "size": 7245,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_accessibility",
+  "schema_version": 2
+}

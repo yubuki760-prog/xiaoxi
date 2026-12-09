@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_contract_envelope.py": {
+      "class_count": 0,
+      "file_name": "tests/test_demand_contract_envelope.py",
+      "last_modified": 1796382970.6434417,
+      "line_count": 33,
+      "md5": "5b44ac82bd6df7f9bbac757b5b44104f",
+      "method_count": 2,
+      "size": 1340,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_contract_envelope",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_semantic_gate.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_semantic_gate.py",
+      "last_modified": 1791751473.9958978,
+      "line_count": 41,
+      "md5": "6e715f082e240f450f5cf738e57b7e89",
+      "method_count": 3,
+      "size": 2132,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_semantic_gate",
+  "schema_version": 2
+}

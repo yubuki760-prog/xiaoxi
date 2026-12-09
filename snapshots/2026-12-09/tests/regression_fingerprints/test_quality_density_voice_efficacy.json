@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_density_voice_efficacy.py": {
+      "class_count": 5,
+      "file_name": "tests/test_quality_density_voice_efficacy.py",
+      "last_modified": 1796732888.9019804,
+      "line_count": 106,
+      "md5": "5f4042da795807336e6aac46780bd634",
+      "method_count": 12,
+      "size": 4207,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_density_voice_efficacy",
+  "schema_version": 2
+}

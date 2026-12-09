@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_timeline_model.py": {
+      "class_count": 9,
+      "file_name": "tests/test_character_timeline_model.py",
+      "last_modified": 1796285566.9183593,
+      "line_count": 257,
+      "md5": "464945c4698da97eff3bcb7b8108631b",
+      "method_count": 29,
+      "size": 12153,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_timeline_model",
+  "schema_version": 2
+}

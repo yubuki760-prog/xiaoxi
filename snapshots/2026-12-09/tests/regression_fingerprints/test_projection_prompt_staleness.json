@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_projection_prompt_staleness.py": {
+      "class_count": 1,
+      "file_name": "tests/test_projection_prompt_staleness.py",
+      "last_modified": 1796654594.6888013,
+      "line_count": 127,
+      "md5": "8fe9bf49d49fd0c518dd3642d947b962",
+      "method_count": 7,
+      "size": 5479,
+      "version_tags": []
+    }
+  },
+  "group": "test_projection_prompt_staleness",
+  "schema_version": 2
+}

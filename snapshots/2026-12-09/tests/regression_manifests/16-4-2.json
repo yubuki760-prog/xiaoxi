@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "16-4-2",
+  "name": "叙事意图保真（§4-2）",
+  "purpose": "防止叙事意图死字段提取即丢/死链复发：constraints/chapter_specific/narrative_pov 全 8 字段进章节评估参考标准、用户写指令 pov 回写 task_plan 保真生效+分歧告警、无任务显式未生效不伪装、_robust_extract_and_validate_spec 死链+6 孤儿 helper 清理守护、活链 _spec_anchor_word_count 保留、docstring 消费链如实。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_narrative_intent_fidelity.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

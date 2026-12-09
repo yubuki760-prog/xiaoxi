@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_settings_activity_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_settings_activity_safety.py",
+      "last_modified": 1796820836.6319435,
+      "line_count": 104,
+      "md5": "bd2a1f6fc8200b47421054ef01b98b7b",
+      "method_count": 6,
+      "size": 4104,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_settings_activity_safety",
+  "schema_version": 2
+}

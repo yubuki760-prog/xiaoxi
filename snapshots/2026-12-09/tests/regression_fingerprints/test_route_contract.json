@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_route_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_route_contract.py",
+      "last_modified": 1796474147.3052995,
+      "line_count": 354,
+      "md5": "95062f1c4d645c483bc0a054e62ea962",
+      "method_count": 18,
+      "size": 13679,
+      "version_tags": []
+    }
+  },
+  "group": "test_route_contract",
+  "schema_version": 2
+}

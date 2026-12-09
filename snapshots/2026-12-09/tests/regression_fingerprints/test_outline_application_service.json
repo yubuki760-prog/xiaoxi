@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_application_service.py": {
+      "class_count": 3,
+      "file_name": "tests/test_outline_application_service.py",
+      "last_modified": 1796812293.5244741,
+      "line_count": 570,
+      "md5": "0deb122cad115f55daa131e9c9651c20",
+      "method_count": 59,
+      "size": 22821,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_application_service",
+  "schema_version": 2
+}

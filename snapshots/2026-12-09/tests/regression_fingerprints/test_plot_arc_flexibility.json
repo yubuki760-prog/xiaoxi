@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_plot_arc_flexibility.py": {
+      "class_count": 11,
+      "file_name": "tests/test_plot_arc_flexibility.py",
+      "last_modified": 1796819698.5475302,
+      "line_count": 402,
+      "md5": "7c519cc002efc70c3e5d5485cf1242d4",
+      "method_count": 33,
+      "size": 21328,
+      "version_tags": [
+        "V20.6"
+      ]
+    }
+  },
+  "group": "test_plot_arc_flexibility",
+  "schema_version": 2
+}

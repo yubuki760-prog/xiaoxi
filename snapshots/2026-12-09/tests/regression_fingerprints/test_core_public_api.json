@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_core_public_api.py": {
+      "class_count": 0,
+      "file_name": "tests/test_core_public_api.py",
+      "last_modified": 1792219130.1362956,
+      "line_count": 69,
+      "md5": "87c0b871989611d2935280d2bb805e49",
+      "method_count": 5,
+      "size": 2777,
+      "version_tags": []
+    }
+  },
+  "group": "test_core_public_api",
+  "schema_version": 2
+}

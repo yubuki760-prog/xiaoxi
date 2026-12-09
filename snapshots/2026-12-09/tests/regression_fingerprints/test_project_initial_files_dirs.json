@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_initial_files_dirs.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_initial_files_dirs.py",
+      "last_modified": 1796815187.2094884,
+      "line_count": 60,
+      "md5": "70acca7867a9c64ca44d26761c9161fa",
+      "method_count": 6,
+      "size": 2341,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_initial_files_dirs",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_results_presenter.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_results_presenter.py",
+      "last_modified": 1796630532.1345606,
+      "line_count": 60,
+      "md5": "84864fbb897f5698ecd35ecdcdcd170d",
+      "method_count": 3,
+      "size": 2519,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_results_presenter",
+  "schema_version": 2
+}

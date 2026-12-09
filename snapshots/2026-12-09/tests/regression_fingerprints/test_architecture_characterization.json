@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_architecture_characterization.py": {
+      "class_count": 9,
+      "file_name": "tests/test_architecture_characterization.py",
+      "last_modified": 1796466949.612035,
+      "line_count": 421,
+      "md5": "5dca3348200327be5cb907b9c9288b15",
+      "method_count": 44,
+      "size": 14892,
+      "version_tags": []
+    }
+  },
+  "group": "test_architecture_characterization",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_text_signals.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_text_signals.py",
+      "last_modified": 1796665118.4825435,
+      "line_count": 154,
+      "md5": "21c857f33fa24a06e50574a784a06a66",
+      "method_count": 12,
+      "size": 7273,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_text_signals",
+  "schema_version": 2
+}

@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_demand_route_fidelity.py": {
+      "class_count": 4,
+      "file_name": "tests/test_demand_route_fidelity.py",
+      "last_modified": 1796626319.1912947,
+      "line_count": 275,
+      "md5": "34ea06519970d0a39626f15baa293639",
+      "method_count": 26,
+      "size": 11197,
+      "version_tags": [
+        "V7.15"
+      ]
+    }
+  },
+  "group": "test_demand_route_fidelity",
+  "schema_version": 2
+}

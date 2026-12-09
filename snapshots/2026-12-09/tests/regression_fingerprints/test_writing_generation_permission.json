@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_generation_permission.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_generation_permission.py",
+      "last_modified": 1796812667.1433463,
+      "line_count": 54,
+      "md5": "fbff73d9f9785cf3cd9fbcd808e06f84",
+      "method_count": 5,
+      "size": 2468,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_generation_permission",
+  "schema_version": 2
+}

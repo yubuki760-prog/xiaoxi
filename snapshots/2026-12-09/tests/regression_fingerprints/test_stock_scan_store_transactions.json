@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_scan_store_transactions.py": {
+      "class_count": 0,
+      "file_name": "tests/test_stock_scan_store_transactions.py",
+      "last_modified": 1796656941.7357275,
+      "line_count": 61,
+      "md5": "ac357225dcabf2a1d87b69d9f635ab9b",
+      "method_count": 5,
+      "size": 2299,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_scan_store_transactions",
+  "schema_version": 2
+}

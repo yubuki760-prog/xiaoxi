@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_lifecycle.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_lifecycle.py",
+      "last_modified": 1796797920.8369048,
+      "line_count": 191,
+      "md5": "eaa8c24bb4bc8dea2d2b5613221d4565",
+      "method_count": 12,
+      "size": 7320,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_lifecycle",
+  "schema_version": 2
+}

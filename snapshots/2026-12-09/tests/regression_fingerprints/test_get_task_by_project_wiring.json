@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_get_task_by_project_wiring.py": {
+      "class_count": 3,
+      "file_name": "tests/test_get_task_by_project_wiring.py",
+      "last_modified": 1796805647.0625474,
+      "line_count": 234,
+      "md5": "f6d45391bd749c8d9d9db402d0593f12",
+      "method_count": 16,
+      "size": 11878,
+      "version_tags": []
+    }
+  },
+  "group": "test_get_task_by_project_wiring",
+  "schema_version": 2
+}

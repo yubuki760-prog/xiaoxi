@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_risk_and_executor_integration_wiring.py": {
+      "class_count": 6,
+      "file_name": "tests/test_risk_and_executor_integration_wiring.py",
+      "last_modified": 1791751474.188625,
+      "line_count": 495,
+      "md5": "2a81cbc3f2950bc9f0eba445353d291c",
+      "method_count": 24,
+      "size": 21500,
+      "version_tags": []
+    }
+  },
+  "group": "test_risk_and_executor_integration_wiring",
+  "schema_version": 2
+}

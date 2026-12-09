@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_coherence_audit_fingerprint_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_coherence_audit_fingerprint_wiring.py",
+      "last_modified": 1796826668.7942588,
+      "line_count": 196,
+      "md5": "869c46e2619784cbac338ea27d55b933",
+      "method_count": 9,
+      "size": 7995,
+      "version_tags": []
+    }
+  },
+  "group": "test_coherence_audit_fingerprint_wiring",
+  "schema_version": 2
+}

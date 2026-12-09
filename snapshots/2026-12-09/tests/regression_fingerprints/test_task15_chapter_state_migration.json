@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task15_chapter_state_migration.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task15_chapter_state_migration.py",
+      "last_modified": 1796402885.354604,
+      "line_count": 65,
+      "md5": "50e6a2f303d638d0bd47218ce27509ac",
+      "method_count": 3,
+      "size": 2456,
+      "version_tags": []
+    }
+  },
+  "group": "test_task15_chapter_state_migration",
+  "schema_version": 2
+}

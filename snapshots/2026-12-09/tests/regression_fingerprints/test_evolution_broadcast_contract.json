@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_evolution_broadcast_contract.py": {
+      "class_count": 1,
+      "file_name": "tests/test_evolution_broadcast_contract.py",
+      "last_modified": 1796623220.552478,
+      "line_count": 99,
+      "md5": "b3d82960d426f454cda11cd20ff4d776",
+      "method_count": 9,
+      "size": 3567,
+      "version_tags": []
+    }
+  },
+  "group": "test_evolution_broadcast_contract",
+  "schema_version": 2
+}

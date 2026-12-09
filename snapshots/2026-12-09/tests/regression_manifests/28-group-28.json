@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "28-group-28",
+  "name": "跨步骤兼容矩阵",
+  "purpose": "验证设定资产能被大纲、章节上下文、质检、补丁、时间线同时消费。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_cross_step_compatibility_matrix.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

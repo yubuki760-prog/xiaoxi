@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_semantic_llm_envelope_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_semantic_llm_envelope_contract.py",
+      "last_modified": 1791751474.3503072,
+      "line_count": 157,
+      "md5": "6ac64f708c385790af572eab649ab028",
+      "method_count": 9,
+      "size": 6465,
+      "version_tags": []
+    }
+  },
+  "group": "test_semantic_llm_envelope_contract",
+  "schema_version": 2
+}

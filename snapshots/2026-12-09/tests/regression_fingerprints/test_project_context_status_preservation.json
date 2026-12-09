@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_context_status_preservation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_context_status_preservation.py",
+      "last_modified": 1796821262.7365663,
+      "line_count": 110,
+      "md5": "bd1d70e4191c8641d8cf443558714877",
+      "method_count": 6,
+      "size": 3868,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_context_status_preservation",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ai_controller_helper_extraction.py": {
+      "class_count": 1,
+      "file_name": "tests/test_ai_controller_helper_extraction.py",
+      "last_modified": 1796470046.4805696,
+      "line_count": 129,
+      "md5": "cd31fe6a5dc3ba82856355235c743ac8",
+      "method_count": 11,
+      "size": 5517,
+      "version_tags": []
+    }
+  },
+  "group": "test_ai_controller_helper_extraction",
+  "schema_version": 2
+}

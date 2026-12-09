@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_upgrade_workflow_merge.py": {
+      "class_count": 0,
+      "file_name": "tests/test_self_upgrade_workflow_merge.py",
+      "last_modified": 1796791322.4767148,
+      "line_count": 84,
+      "md5": "c2f444da0fcef92cc2fde6d5c1cf0e50",
+      "method_count": 5,
+      "size": 3170,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_upgrade_workflow_merge",
+  "schema_version": 2
+}

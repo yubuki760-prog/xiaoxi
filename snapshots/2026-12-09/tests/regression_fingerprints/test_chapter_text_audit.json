@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_text_audit.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_text_audit.py",
+      "last_modified": 1796822411.6361988,
+      "line_count": 78,
+      "md5": "2c4cfdd7e91fe552985648346a129968",
+      "method_count": 7,
+      "size": 3483,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_text_audit",
+  "schema_version": 2
+}

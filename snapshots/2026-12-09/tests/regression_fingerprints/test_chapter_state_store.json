@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_state_store.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_state_store.py",
+      "last_modified": 1796569038.3256803,
+      "line_count": 519,
+      "md5": "40b0f2d14053d1e7e642171a7a632ca2",
+      "method_count": 19,
+      "size": 22410,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_state_store",
+  "schema_version": 2
+}

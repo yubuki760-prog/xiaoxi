@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_projection_rebuilders.py": {
+      "class_count": 1,
+      "file_name": "tests/test_projection_rebuilders.py",
+      "last_modified": 1796656871.3959568,
+      "line_count": 158,
+      "md5": "ccb2a643cc0e86a3bfaae45d1c5c96b2",
+      "method_count": 6,
+      "size": 7740,
+      "version_tags": []
+    }
+  },
+  "group": "test_projection_rebuilders",
+  "schema_version": 2
+}

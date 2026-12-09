@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_batch_writing_authorization_entry.py": {
+      "class_count": 1,
+      "file_name": "tests/test_batch_writing_authorization_entry.py",
+      "last_modified": 1796820775.5874188,
+      "line_count": 39,
+      "md5": "ffdb0a3c522e1a33d9b1febe26435e66",
+      "method_count": 2,
+      "size": 1426,
+      "version_tags": []
+    }
+  },
+  "group": "test_batch_writing_authorization_entry",
+  "schema_version": 2
+}

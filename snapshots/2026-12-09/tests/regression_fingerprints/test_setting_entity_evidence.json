@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_entity_evidence.py": {
+      "class_count": 4,
+      "file_name": "tests/test_setting_entity_evidence.py",
+      "last_modified": 1796288704.0089693,
+      "line_count": 114,
+      "md5": "0dd51034ee99dbc9e1ab9f7ae95ad3f5",
+      "method_count": 15,
+      "size": 4866,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_entity_evidence",
+  "schema_version": 2
+}

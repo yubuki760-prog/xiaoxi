@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_reading_context.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_reading_context.py",
+      "last_modified": 1796652524.1555586,
+      "line_count": 146,
+      "md5": "310360689a30caa564c19daad2f8c698",
+      "method_count": 8,
+      "size": 5934,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_reading_context",
+  "schema_version": 2
+}

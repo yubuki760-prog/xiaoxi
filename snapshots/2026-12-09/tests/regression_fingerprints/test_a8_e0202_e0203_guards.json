@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_a8_e0202_e0203_guards.py": {
+      "class_count": 0,
+      "file_name": "tests/test_a8_e0202_e0203_guards.py",
+      "last_modified": 1792299890.615976,
+      "line_count": 105,
+      "md5": "d2defd40081a0092ac4b7392ffe0c34e",
+      "method_count": 9,
+      "size": 4359,
+      "version_tags": []
+    }
+  },
+  "group": "test_a8_e0202_e0203_guards",
+  "schema_version": 2
+}

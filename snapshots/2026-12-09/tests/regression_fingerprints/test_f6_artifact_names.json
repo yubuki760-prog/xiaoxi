@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_f6_artifact_names.py": {
+      "class_count": 4,
+      "file_name": "tests/test_f6_artifact_names.py",
+      "last_modified": 1796242348.9772685,
+      "line_count": 85,
+      "md5": "2e61a748bdb2963639f1942313af9f41",
+      "method_count": 7,
+      "size": 3973,
+      "version_tags": []
+    }
+  },
+  "group": "test_f6_artifact_names",
+  "schema_version": 2
+}

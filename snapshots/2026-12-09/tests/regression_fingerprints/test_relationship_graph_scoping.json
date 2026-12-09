@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_relationship_graph_scoping.py": {
+      "class_count": 2,
+      "file_name": "tests/test_relationship_graph_scoping.py",
+      "last_modified": 1796289263.3537364,
+      "line_count": 93,
+      "md5": "c1a15a7c97bf850e7b581febda6f8bd5",
+      "method_count": 12,
+      "size": 3721,
+      "version_tags": []
+    }
+  },
+  "group": "test_relationship_graph_scoping",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_entry_task1_baseline.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_entry_task1_baseline.py",
+      "last_modified": 1796473633.612966,
+      "line_count": 80,
+      "md5": "42291cac7e006e7469942f9634914eca",
+      "method_count": 5,
+      "size": 3623,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_entry_task1_baseline",
+  "schema_version": 2
+}

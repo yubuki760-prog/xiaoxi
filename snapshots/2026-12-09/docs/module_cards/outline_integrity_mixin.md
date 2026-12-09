@@ -1,0 +1,19 @@
+# 模块卡 · core/outline_integrity_mixin
+
+> 源: `core/outline_integrity_mixin.py` · 390 行 · 卡生成于 mtime 1796472969
+> 职责: （无 docstring，待补）
+
+## 入口符号（行号定位用，禁止整读源码）
+- class `OutlineIntegrityMixin` L6
+
+## 调用方（谁 import 它）
+- outline_manager
+
+## 它依赖的 core 模块
+- outline_enhancement_engine
+
+## 读取的配置键
+- （无）
+
+## 相关测试
+- core/tests/test_p2_middle_stage.py

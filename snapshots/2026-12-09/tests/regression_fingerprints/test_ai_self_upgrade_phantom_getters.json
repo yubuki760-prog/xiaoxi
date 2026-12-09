@@ -1,0 +1,19 @@
+{
+  "fingerprints": {
+    "tests/test_ai_self_upgrade_phantom_getters.py": {
+      "class_count": 3,
+      "file_name": "tests/test_ai_self_upgrade_phantom_getters.py",
+      "last_modified": 1791751474.4033072,
+      "line_count": 160,
+      "md5": "3c5083b26969510019130a6a87b70be1",
+      "method_count": 8,
+      "size": 7337,
+      "version_tags": [
+        "V7.10",
+        "V7.14"
+      ]
+    }
+  },
+  "group": "test_ai_self_upgrade_phantom_getters",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task15_e2e_state_export.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task15_e2e_state_export.py",
+      "last_modified": 1796624525.451944,
+      "line_count": 55,
+      "md5": "add91df5b6d203b65a64a6185cdd79e5",
+      "method_count": 2,
+      "size": 2250,
+      "version_tags": []
+    }
+  },
+  "group": "test_task15_e2e_state_export",
+  "schema_version": 2
+}

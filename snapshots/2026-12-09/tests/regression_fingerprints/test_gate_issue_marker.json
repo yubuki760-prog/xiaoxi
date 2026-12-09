@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_gate_issue_marker.py": {
+      "class_count": 0,
+      "file_name": "tests/test_gate_issue_marker.py",
+      "last_modified": 1796711079.4929855,
+      "line_count": 190,
+      "md5": "22a219183c23a4f764478fa0548a8953",
+      "method_count": 13,
+      "size": 7386,
+      "version_tags": []
+    }
+  },
+  "group": "test_gate_issue_marker",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_report_trust.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_report_trust.py",
+      "last_modified": 1796793303.3466787,
+      "line_count": 160,
+      "md5": "1d760dac742628ca8094ddb1906450ab",
+      "method_count": 11,
+      "size": 7230,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_report_trust",
+  "schema_version": 2
+}

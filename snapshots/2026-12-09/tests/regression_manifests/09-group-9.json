@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "09-group-9",
+  "name": "插件自动修复架构",
+  "purpose": "防止插件自动修复退化为占位插件；验证旧函数模块能被适配为可加载、可声明能力、可分发执行的插件。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_plugin_autofix_architecture.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

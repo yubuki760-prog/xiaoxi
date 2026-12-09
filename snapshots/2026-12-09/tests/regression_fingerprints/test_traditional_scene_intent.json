@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_traditional_scene_intent.py": {
+      "class_count": 1,
+      "file_name": "tests/test_traditional_scene_intent.py",
+      "last_modified": 1796715955.8306847,
+      "line_count": 75,
+      "md5": "b584ee32a2ff4f28caf1d6b2e20b1466",
+      "method_count": 7,
+      "size": 2742,
+      "version_tags": []
+    }
+  },
+  "group": "test_traditional_scene_intent",
+  "schema_version": 2
+}

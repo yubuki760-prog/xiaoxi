@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_fact_evidence_anchor.py": {
+      "class_count": 2,
+      "file_name": "tests/test_fact_evidence_anchor.py",
+      "last_modified": 1796289695.5185897,
+      "line_count": 67,
+      "md5": "f4d49a3e1a2fe5d09f4c17039cfd9384",
+      "method_count": 10,
+      "size": 3077,
+      "version_tags": []
+    }
+  },
+  "group": "test_fact_evidence_anchor",
+  "schema_version": 2
+}

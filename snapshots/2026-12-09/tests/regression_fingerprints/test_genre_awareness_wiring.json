@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_genre_awareness_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_genre_awareness_wiring.py",
+      "last_modified": 1791751474.3574202,
+      "line_count": 50,
+      "md5": "9d44e945eb8a1977911732e8a1ba3a61",
+      "method_count": 4,
+      "size": 2168,
+      "version_tags": []
+    }
+  },
+  "group": "test_genre_awareness_wiring",
+  "schema_version": 2
+}

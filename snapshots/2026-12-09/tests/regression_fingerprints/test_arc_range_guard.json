@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_range_guard.py": {
+      "class_count": 2,
+      "file_name": "tests/test_arc_range_guard.py",
+      "last_modified": 1796238233.2532895,
+      "line_count": 78,
+      "md5": "4cd074de2101c08e731d4e8955918ae9",
+      "method_count": 7,
+      "size": 3614,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_range_guard",
+  "schema_version": 2
+}

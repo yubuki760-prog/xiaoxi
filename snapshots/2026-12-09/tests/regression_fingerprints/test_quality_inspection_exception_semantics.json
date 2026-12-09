@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_inspection_exception_semantics.py": {
+      "class_count": 1,
+      "file_name": "tests/test_quality_inspection_exception_semantics.py",
+      "last_modified": 1796809164.9948058,
+      "line_count": 88,
+      "md5": "3e81b543be7bd016ad5576ddebc59a78",
+      "method_count": 5,
+      "size": 3805,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_inspection_exception_semantics",
+  "schema_version": 2
+}

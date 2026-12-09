@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plugin_autofix_architecture.py": {
+      "class_count": 7,
+      "file_name": "tests/test_plugin_autofix_architecture.py",
+      "last_modified": 1791469686.3831348,
+      "line_count": 492,
+      "md5": "5ecaf1fc5f71cf411a549429f4e012a4",
+      "method_count": 43,
+      "size": 21666,
+      "version_tags": []
+    }
+  },
+  "group": "test_plugin_autofix_architecture",
+  "schema_version": 2
+}

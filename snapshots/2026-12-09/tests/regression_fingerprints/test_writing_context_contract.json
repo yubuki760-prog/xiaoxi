@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_context_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_context_contract.py",
+      "last_modified": 1796826778.9452481,
+      "line_count": 278,
+      "md5": "6d2c9a6fe4709e2c62eabcb227543101",
+      "method_count": 15,
+      "size": 11626,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_context_contract",
+  "schema_version": 2
+}

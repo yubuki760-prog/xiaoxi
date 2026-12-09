@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_singleton_mixin.py": {
+      "class_count": 6,
+      "file_name": "tests/test_singleton_mixin.py",
+      "last_modified": 1792337210.0436828,
+      "line_count": 133,
+      "md5": "e76402c4593de672ab4563565853e241",
+      "method_count": 16,
+      "size": 3523,
+      "version_tags": []
+    }
+  },
+  "group": "test_singleton_mixin",
+  "schema_version": 2
+}

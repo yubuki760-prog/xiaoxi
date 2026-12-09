@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task11_integration.py": {
+      "class_count": 3,
+      "file_name": "tests/test_task11_integration.py",
+      "last_modified": 1796404804.6987934,
+      "line_count": 302,
+      "md5": "0212f8ce411b8e4ad485aacc70702b2b",
+      "method_count": 21,
+      "size": 12550,
+      "version_tags": []
+    }
+  },
+  "group": "test_task11_integration",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_f10_authority_ranking.py": {
+      "class_count": 2,
+      "file_name": "tests/test_f10_authority_ranking.py",
+      "last_modified": 1796242757.1233706,
+      "line_count": 42,
+      "md5": "fd1cb601c3680deadfa52f08fd2f662e",
+      "method_count": 6,
+      "size": 1643,
+      "version_tags": []
+    }
+  },
+  "group": "test_f10_authority_ranking",
+  "schema_version": 2
+}

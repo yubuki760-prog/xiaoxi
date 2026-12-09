@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_prompt_weight_reduction.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_prompt_weight_reduction.py",
+      "last_modified": 1796620680.1209016,
+      "line_count": 170,
+      "md5": "5dffe48e89c77682ac2b6c5997407b22",
+      "method_count": 10,
+      "size": 7574,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_prompt_weight_reduction",
+  "schema_version": 2
+}

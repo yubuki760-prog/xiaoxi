@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_context_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_context_contract.py",
+      "last_modified": 1796659561.4174519,
+      "line_count": 123,
+      "md5": "a0063c1d4cc9fa91ddb5ce3ddf16d3ba",
+      "method_count": 9,
+      "size": 5524,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_context_contract",
+  "schema_version": 2
+}

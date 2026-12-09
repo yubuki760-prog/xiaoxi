@@ -1,0 +1,181 @@
+[project]
+name = "xiaoxi-ai-writing-assistant"
+version = "3.0.0"
+description = "筱溪智能文学创作助手工程化开发配置"
+requires-python = ">=3.11"
+# readme = "README_使用指南.txt"
+# 运行期依赖（与 requirements.txt 对齐）。声明在此供 deptry 做依赖卫生检查
+# （deptry 检测到 [project] 段即优先读此字段，忽略 --requirements-files）。
+dependencies = [
+  "requests>=2.28.0",
+  "beautifulsoup4>=4.11.0",
+  "defusedxml>=0.7.1",
+  "pynput>=1.7.6",
+  "psutil>=5.9.0",
+  "json_repair>=0.5.0",
+  "jsonschema>=4.17.0",
+  "lxml>=4.9.0",
+  "aiohttp>=3.8.0",
+  "customtkinter>=5.2.0",
+  "pyautogui>=0.9.53",
+  "keyboard>=0.13.5",
+  "opencv-python-headless>=4.13.0",
+  "Pillow>=10.0.0",
+  "python-dotenv>=1.0.0",
+  "tqdm>=4.64.0",
+  "openpyxl>=3.1.0",
+  "pywin32>=306; sys_platform == 'win32'",
+  "pytest>=8.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest-cov>=7.1.0"]
+# 可选功能依赖（core/dependency_manager 注册表按需安装/优雅降级；deptry 视非 dev 组为正式声明）。
+# 版本下限 = .runtime 实测已装版本；未装的软特性包不编造版本号，裸名声明。
+features = [
+  "llama-cpp-python>=0.3.36",  # local_gguf 进程内推理（运行时硬规则依赖链，禁 Ollama）
+  "PyYAML>=6.0.3",
+  "tomli>=2.4.1",
+  "urllib3>=2.7.0",
+  "duckdb>=2.0.1",
+  "pystray",      # 托盘常驻（xiaoxi_background_agent，缺失时降级）
+  "akshare",      # 股票数据源（缺失时多源行情降级）
+  "tushare",      # 股票数据源（同上）
+  "baostock",     # 股票数据源（同上）
+  "playwright",   # 视频观看会话采集（缺失时该功能禁用）
+]
+tools = [
+  "radon>=6.0.1",
+  "eradicate>=3.0.1",
+  "Cython",       # build_cython_core.py 构建期使用
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+exclude = [
+  ".venv",
+  "__pycache__",
+  ".pytest_cache",
+  "novel_projects",
+  "knowledge_base",
+  "learning_resources",
+  "logs",
+  "reasoning_logs",
+  "task_tracking"
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+# N999 精确豁免：这 6 个文件是包显示名/中文包名的 __init__.py，ruff 把包名当模块名报
+# "Invalid module name"，属报告器假阳性（见 test_output/refactor_docking/豁免台账_R系列.md）。仅豁免这 6 个文件，禁止扩面。
+[tool.ruff.lint.per-file-ignores]
+"core/__init__.py" = ["N999"]
+"core/xiaoxi_engine/__init__.py" = ["N999"]
+"core/xiaoxi_engine/pipeline/__init__.py" = ["N999"]
+"core/xiaoxi_engine/providers/__init__.py" = ["N999"]
+"launcher/__init__.py" = ["N999"]
+"plugins/__init__.py" = ["N999"]
+
+[tool.black]
+target-version = ["py311"]
+line-length = 120
+exclude = '''
+/(
+  \.venv
+  | __pycache__
+  | novel_projects
+  | knowledge_base
+  | learning_resources
+  | logs
+  | reasoning_logs
+  | task_tracking
+)/
+'''
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+warn_unused_ignores = false
+# 根目录有 __init__.py（E4 门面），不做 explicit_package_bases 会让同一文件
+# 同时映射成 "筱溪AI.core.X" 与 "core.X" 双模块名（2026-12-04 体检实测）。
+explicit_package_bases = true
+mypy_path = ["."]
+exclude = [
+  ".venv",
+  "novel_projects",
+  "knowledge_base",
+  "learning_resources",
+  "logs",
+  "reasoning_logs",
+  "task_tracking"
+]
+
+[tool.deptry]
+# 依赖卫生检查：未声明但导入(DEP001)/声明但未用(DEP002)/传递依赖(DEP003)/开发依赖(DEP004)。
+# extend_exclude 为正则（deptry 用 re.match 匹配路径），在默认排除（venv/.venv/tests/.git 等）之上追加。
+extend_exclude = [
+  ".*旧版本.*",
+  ".*legacy_th71_work.*",
+  ".*superseded_backups.*",
+  ".*\\.runtime.*",
+  ".*backup_files.*",
+  ".*novel_projects.*",
+  ".*knowledge_base.*",
+  ".*learning_resources.*",
+  ".*reasoning_logs.*",
+  ".*task_tracking.*",
+  ".*code_fix_report.*",
+  ".*test_output.*",
+  ".*test_50w.*",
+  ".*build_clean_installer.*",
+  ".*/dist/.*",
+  ".*/build/.*",
+  ".*/sandbox/.*",
+  ".*/web_cache/.*",
+]
+# [project.optional-dependencies] 中哪些组按开发依赖处理（不计入运行期未使用检查）
+optional_dependencies_dev_groups = ["dev"]
+# 本地模块（视为 first-party，避免包内相对导入被误报为缺失依赖）
+known_first_party = ["core", "plugins", "tools", "launcher", "shared_utils", "xiaoxi_background_agent", "_dep_graph", "_cli_common", "safe_exceptions", "event_bus_bridge", "project_layout", "project_persistence_manager", "quality_report_rendering", "baseline_shard_store", "quality_tool_failures", "quality_type_tool_runners", "quality_baseline_shards", "session_process_identity", "file_size_guard", "file_size_baseline_ops", "code_region_index", "regression_manifest_store", "session_reconcile", "session_recovery", "session_pre_edit", "session_decision_documents", "session_control_store", "session_cli_commands", "session_decisions", "session_render", "session_audit"]  # 裸名项为脚本目录内部模块，非第三方依赖
+
+# 包名 → 导入模块名映射（消除 Pillow→PIL、python-dotenv→dotenv 这类模块名不一致的误报）
+[tool.deptry.package_module_name_map]
+"Pillow" = "PIL"
+"python-dotenv" = "dotenv"
+"opencv-python-headless" = "cv2"
+"beautifulsoup4" = "bs4"
+"json_repair" = "json_repair"
+"Cython" = "Cython"
+# deptry 0.25 TOML 形态下多模块必须用数组：字符串值被当成单个模块名（管道串仅 CLI 参数形态支持），映射会整体失效
+"pywin32" = ["win32api", "win32con", "win32gui", "win32event", "win32file", "win32process", "win32service", "win32serviceutil", "win32timezone", "pythoncom", "win32com"]
+"pyautogui" = ["pyautogui", "pyscreeze", "pymsgbox", "pytweening", "mouseinfo"]
+
+# DEP002 软依赖豁免：可选/优雅降级依赖、动态后端，以及 urllib3 的显式安全版本下限
+#   lxml = bs4 解析后端（BeautifulSoup(text, "lxml")，core/self_evolution_engine.py / self_learning_engine.py）
+[tool.deptry.per_rule_ignores]
+"DEP002" = ["lxml", "aiohttp", "customtkinter", "opencv-python-headless", "python-dotenv", "tqdm", "urllib3"]
+
+# ----------------------------------------------------------------------------
+# 架构契约（import-linter 读取；由 tools/code_quality_scan.py 的 architecture 组调用）
+# 说明：契约表达「分层依赖方向」这一架构不变量，静态分析导入图（grimp），不执行代码、不联网。
+#   - forbidden：来源模块不得导入被禁模块（守护「引擎核心不反向依赖插件」）
+#   - layers：上层可依赖下层，下层不得反向依赖上层
+# 契约基于实测边界设定（core→plugins=0、core→launcher=0），当前应零违规；一旦新增越界导入即被拦。
+# root_packages：扁平布局下项目根的多个顶层包（均含 __init__.py），契约中的模块名以此为准。
+# ----------------------------------------------------------------------------
+[tool.importlinter]
+root_packages = ["core", "plugins", "launcher"]
+
+[[tool.importlinter.contracts]]
+name = "core 不依赖 plugins（引擎核心不得反向依赖插件）"
+type = "forbidden"
+source_modules = ["core"]
+forbidden_modules = ["plugins"]
+
+[[tool.importlinter.contracts]]
+name = "分层：launcher 可依赖 core，core 不得反向依赖 launcher"
+type = "layers"
+layers = ["launcher", "core"]

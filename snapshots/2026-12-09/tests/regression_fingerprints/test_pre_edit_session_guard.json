@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_pre_edit_session_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_pre_edit_session_guard.py",
+      "last_modified": 1796726017.7264762,
+      "line_count": 135,
+      "md5": "df4d34111642156a681e30ba7240adc5",
+      "method_count": 12,
+      "size": 4620,
+      "version_tags": []
+    }
+  },
+  "group": "test_pre_edit_session_guard",
+  "schema_version": 2
+}

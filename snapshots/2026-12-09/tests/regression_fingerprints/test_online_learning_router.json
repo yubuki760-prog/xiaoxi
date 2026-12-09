@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_online_learning_router.py": {
+      "class_count": 13,
+      "file_name": "tests/test_online_learning_router.py",
+      "last_modified": 1791469686.4130185,
+      "line_count": 498,
+      "md5": "29c71d71f7083857647c80ade08cb87f",
+      "method_count": 30,
+      "size": 22814,
+      "version_tags": []
+    }
+  },
+  "group": "test_online_learning_router",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac4_r3_review_regressions.py": {
+      "class_count": 0,
+      "file_name": "tests/test_ac4_r3_review_regressions.py",
+      "last_modified": 1796719073.9891284,
+      "line_count": 165,
+      "md5": "276421eb5c60e9b31d2d88364526a397",
+      "method_count": 9,
+      "size": 6849,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac4_r3_review_regressions",
+  "schema_version": 2
+}

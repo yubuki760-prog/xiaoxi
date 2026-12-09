@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_pending_outline_zombie_plan.py": {
+      "class_count": 2,
+      "file_name": "tests/test_pending_outline_zombie_plan.py",
+      "last_modified": 1796280345.349584,
+      "line_count": 112,
+      "md5": "e6751ab8dd5dc065c167f8636a774541",
+      "method_count": 11,
+      "size": 5589,
+      "version_tags": []
+    }
+  },
+  "group": "test_pending_outline_zombie_plan",
+  "schema_version": 2
+}

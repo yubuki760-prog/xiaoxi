@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_migration_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_migration_safety.py",
+      "last_modified": 1796728404.6761324,
+      "line_count": 89,
+      "md5": "ebc34d578fe322ecbe885c6f34c0d679",
+      "method_count": 4,
+      "size": 3162,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_migration_safety",
+  "schema_version": 2
+}

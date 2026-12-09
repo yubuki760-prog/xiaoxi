@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_application_service.py": {
+      "class_count": 6,
+      "file_name": "tests/test_chapter_application_service.py",
+      "last_modified": 1796796339.8014436,
+      "line_count": 380,
+      "md5": "8af13403947dfc003e8e6ff09aa398ab",
+      "method_count": 30,
+      "size": 12834,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_application_service",
+  "schema_version": 2
+}

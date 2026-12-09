@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_version_registry.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_version_registry.py",
+      "last_modified": 1796808559.7668803,
+      "line_count": 162,
+      "md5": "ca2123fa4554685386e391907ea1d1be",
+      "method_count": 8,
+      "size": 7389,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_version_registry",
+  "schema_version": 2
+}

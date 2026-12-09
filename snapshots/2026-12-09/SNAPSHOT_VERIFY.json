@@ -1,0 +1,29 @@
+﻿{
+    "snapshot":  "2026-12-09",
+    "core_binary":  "core.cp311-win_amd64.pyd",
+    "source_frozen_at":  "2026-12-10T00:23:04+08:00",
+    "core_binary_bytes":  82411008,
+    "c_translation_units_linked":  672,
+    "focused_pytest":  {
+                           "passed":  31,
+                           "files":  [
+                                         "test_legacy_project_path_safety.py",
+                                         "test_chapter_application_service.py",
+                                         "test_quality_check_envelope.py"
+                                     ]
+                       },
+    "smoke":  {
+                  "modules_imported":  29,
+                  "total":  33,
+                  "passed":  33
+              },
+    "privacy":  {
+                    "model_blob_paths":  0,
+                    "local_user_paths":  0,
+                    "tokens":  0,
+                    "machine_names":  0,
+                    "emails":  0
+                },
+    "core_python_modules_compiled":  668,
+    "note":  "Import/smoke and focused tests only; not a full project regression gate or real-LLM/GUI acceptance."
+}

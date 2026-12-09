@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_project_binding_migration.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_project_binding_migration.py",
+      "last_modified": 1796474690.4640925,
+      "line_count": 152,
+      "md5": "cbd16cdf6c888dd837e998cb73b924a3",
+      "method_count": 8,
+      "size": 6940,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_project_binding_migration",
+  "schema_version": 2
+}

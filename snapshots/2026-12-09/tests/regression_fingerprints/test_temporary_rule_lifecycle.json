@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_temporary_rule_lifecycle.py": {
+      "class_count": 0,
+      "file_name": "tests/test_temporary_rule_lifecycle.py",
+      "last_modified": 1796500390.6843941,
+      "line_count": 150,
+      "md5": "dc44263b3cc60cc337bc0f680123c648",
+      "method_count": 11,
+      "size": 6518,
+      "version_tags": []
+    }
+  },
+  "group": "test_temporary_rule_lifecycle",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_fidelity_gen_prompt.py": {
+      "class_count": 1,
+      "file_name": "tests/test_demand_fidelity_gen_prompt.py",
+      "last_modified": 1796805166.3040943,
+      "line_count": 119,
+      "md5": "8ed987a12e9043c3d5a1c2ef80ce1a87",
+      "method_count": 11,
+      "size": 4582,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_fidelity_gen_prompt",
+  "schema_version": 2
+}

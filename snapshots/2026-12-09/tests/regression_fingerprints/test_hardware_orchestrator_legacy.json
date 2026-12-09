@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_hardware_orchestrator_legacy.py": {
+      "class_count": 2,
+      "file_name": "tests/test_hardware_orchestrator_legacy.py",
+      "last_modified": 1796822557.0521767,
+      "line_count": 106,
+      "md5": "d3f0989f93d8dd96a95d210639bfaeeb",
+      "method_count": 13,
+      "size": 3441,
+      "version_tags": []
+    }
+  },
+  "group": "test_hardware_orchestrator_legacy",
+  "schema_version": 2
+}

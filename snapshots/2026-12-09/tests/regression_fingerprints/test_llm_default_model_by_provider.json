@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_llm_default_model_by_provider.py": {
+      "class_count": 2,
+      "file_name": "tests/test_llm_default_model_by_provider.py",
+      "last_modified": 1796212376.6498556,
+      "line_count": 96,
+      "md5": "3e1c18c5cf3e8a19163b3276f15cc01c",
+      "method_count": 10,
+      "size": 3604,
+      "version_tags": []
+    }
+  },
+  "group": "test_llm_default_model_by_provider",
+  "schema_version": 2
+}

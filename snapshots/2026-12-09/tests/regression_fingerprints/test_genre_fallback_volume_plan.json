@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_genre_fallback_volume_plan.py": {
+      "class_count": 0,
+      "file_name": "tests/test_genre_fallback_volume_plan.py",
+      "last_modified": 1796215066.6571724,
+      "line_count": 57,
+      "md5": "1e2d4e5961f3f1da0534e3caf334e4bc",
+      "method_count": 6,
+      "size": 2277,
+      "version_tags": []
+    }
+  },
+  "group": "test_genre_fallback_volume_plan",
+  "schema_version": 2
+}

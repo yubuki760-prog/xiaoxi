@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_no_ollama_inference_redline.py": {
+      "class_count": 0,
+      "file_name": "tests/test_no_ollama_inference_redline.py",
+      "last_modified": 1796738414.0921614,
+      "line_count": 67,
+      "md5": "462747ec13ea12b0113a8d5c44544c52",
+      "method_count": 6,
+      "size": 2457,
+      "version_tags": []
+    }
+  },
+  "group": "test_no_ollama_inference_redline",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_report_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_report_contract.py",
+      "last_modified": 1796723251.6073253,
+      "line_count": 107,
+      "md5": "65da7eafa70b4f57e2ac23e8f1d61ceb",
+      "method_count": 6,
+      "size": 4208,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_report_contract",
+  "schema_version": 2
+}

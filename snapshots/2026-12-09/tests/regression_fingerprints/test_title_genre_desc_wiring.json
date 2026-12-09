@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_title_genre_desc_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_title_genre_desc_wiring.py",
+      "last_modified": 1791751474.843827,
+      "line_count": 70,
+      "md5": "8c711a879fe821286ee1762a47fc34e1",
+      "method_count": 3,
+      "size": 2838,
+      "version_tags": []
+    }
+  },
+  "group": "test_title_genre_desc_wiring",
+  "schema_version": 2
+}

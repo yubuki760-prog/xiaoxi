@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_reconciliation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_reconciliation.py",
+      "last_modified": 1796390491.357783,
+      "line_count": 72,
+      "md5": "bc58da7f9e1ec7c87541334fff665e04",
+      "method_count": 5,
+      "size": 2868,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_reconciliation",
+  "schema_version": 2
+}

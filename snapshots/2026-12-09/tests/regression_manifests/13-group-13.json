@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "13-group-13",
+  "name": "需求漂移字数对账",
+  "purpose": "防止全书字数偏差失控无人管：完结时对账实际总字数 vs 目标（只报告不动刀），≤15% 静默/15-30% 提示/>30% 三选一裁决（接受现状/调整后续章节预期/重组结构），三段句式+数字=参考带非达标线，兜底 unavailable 显式标注，对账模块无改写能力。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_demand_fidelity_reconciliation.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

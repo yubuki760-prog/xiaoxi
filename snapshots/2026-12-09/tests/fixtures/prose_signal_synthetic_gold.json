@@ -1,0 +1,85 @@
+{
+  "schema_version": "n3-synthetic-exhaustive-gold/1.0",
+  "scope": "仅 contrast_cluster/simile_cluster/quote_delimiter_mismatch；合成边界用例已穷尽标注这三类，不代表真实语料、作者判断或对话/节奏信号的召回率。",
+  "span_match": "sample_id + signal_type + evidence 完全相等；exempted 信号不进入 active P/R，单独核对豁免。",
+  "cases": [
+    {
+      "id": "contrast_positive",
+      "genre": "都市",
+      "text": "那不是恐惧，而是排斥。不是死亡，而是删除。不是熄灭，而是失联。",
+      "expected_active": [
+        {"signal_type": "contrast_cluster", "evidence": "那不是恐惧，而是排斥。不是死亡，而是删除。不是熄灭，而是失联。"}
+      ],
+      "expected_exempt": []
+    },
+    {
+      "id": "simile_positive",
+      "genre": "都市",
+      "text": "他冲出去。风像刀，雨像针，雷声仿佛鼓点。",
+      "expected_active": [
+        {"signal_type": "simile_cluster", "evidence": "他冲出去。风像刀，雨像针，雷声仿佛鼓点。"}
+      ],
+      "expected_exempt": []
+    },
+    {
+      "id": "quote_positive",
+      "genre": "都市",
+      "text": "“滴、滴、滴……\"\n\n他没有回答。",
+      "expected_active": [
+        {"signal_type": "quote_delimiter_mismatch", "evidence": "“滴、滴、滴……\""}
+      ],
+      "expected_exempt": []
+    },
+    {
+      "id": "system_panel_exempt",
+      "genre": "系统流",
+      "text": "【系统提示】不是攻击，是清理。不是删除，是回收。不是终点，是开始。",
+      "expected_active": [],
+      "expected_exempt": [
+        {"signal_type": "contrast_cluster", "evidence": "【系统提示】不是攻击，是清理。不是删除，是回收。不是终点，是开始。", "reason": "system_panel"}
+      ]
+    },
+    {
+      "id": "core_setting_exempt",
+      "genre": "都市",
+      "text": "它们不是被摧毁了，而是从现实的记录中被删除了。不是物理破坏，而是信息抹除。",
+      "paragraph_tags": {"0": ["core_setting"]},
+      "expected_active": [],
+      "expected_exempt": [
+        {"signal_type": "contrast_cluster", "evidence": "它们不是被摧毁了，而是从现实的记录中被删除了。不是物理破坏，而是信息抹除。", "reason": "core_setting_distinction"}
+      ]
+    },
+    {
+      "id": "single_effective_simile_negative",
+      "genre": "都市",
+      "text": "就像你在文档里选中了一段文字按下删除键，剩下的空白处只会留下光标闪烁的提示音。",
+      "expected_active": [],
+      "expected_exempt": []
+    },
+    {
+      "id": "balanced_dialogue_negative",
+      "genre": "悬疑",
+      "text": "他推开门，说：“走吧。”\n\n她点头：“好。”",
+      "expected_active": [],
+      "expected_exempt": []
+    },
+    {
+      "id": "mixed_two_targets",
+      "genre": "都市",
+      "text": "不是恐惧，而是排斥。不是死亡，而是删除。不是熄灭，而是失联。\n\n“别过来……\"\n\n他停在门口。",
+      "expected_active": [
+        {"signal_type": "contrast_cluster", "evidence": "不是恐惧，而是排斥。不是死亡，而是删除。不是熄灭，而是失联。"},
+        {"signal_type": "quote_delimiter_mismatch", "evidence": "“别过来……\""}
+      ],
+      "expected_exempt": []
+    },
+    {
+      "id": "empty_negative",
+      "genre": "都市",
+      "text": "  \n",
+      "expected_active": [],
+      "expected_exempt": [],
+      "expected_status": "unavailable"
+    }
+  ]
+}

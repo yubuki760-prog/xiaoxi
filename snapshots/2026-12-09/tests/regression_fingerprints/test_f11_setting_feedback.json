@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_f11_setting_feedback.py": {
+      "class_count": 3,
+      "file_name": "tests/test_f11_setting_feedback.py",
+      "last_modified": 1796279316.2716725,
+      "line_count": 83,
+      "md5": "e954d42acd66c2f3a23165e8bfb9bfb0",
+      "method_count": 9,
+      "size": 3397,
+      "version_tags": []
+    }
+  },
+  "group": "test_f11_setting_feedback",
+  "schema_version": 2
+}

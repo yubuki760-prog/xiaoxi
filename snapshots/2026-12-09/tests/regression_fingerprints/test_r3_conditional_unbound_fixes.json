@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_r3_conditional_unbound_fixes.py": {
+      "class_count": 2,
+      "file_name": "tests/test_r3_conditional_unbound_fixes.py",
+      "last_modified": 1796103447.0960624,
+      "line_count": 131,
+      "md5": "65a5055992b7bc6ac2d8e2bd730dc00a",
+      "method_count": 10,
+      "size": 4441,
+      "version_tags": []
+    }
+  },
+  "group": "test_r3_conditional_unbound_fixes",
+  "schema_version": 2
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "14-4-1",
+  "name": "需求动作路由保真（§4-1）",
+  "purpose": "防止需求动作路由死链复发（大小写错配 GENRE_SHIFT vs genre_shift 永不命中）：demand_type/confidence 归一小写、HIGH/MEDIUM 放行 LOW 显式回退、genre_shift/word_count_target 消费可达、handler 调用签名对齐、word_count 结果包 dict 不透传 None、无执行器类型显式回退不伪装。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_demand_route_fidelity.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

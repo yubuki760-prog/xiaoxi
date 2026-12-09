@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "25-group-25",
+  "name": "小说平台发布插件",
+  "purpose": "验证番茄小说半自动发布包、后台打开、安全边界和发布状态账本，不支持绕过登录/验证码的直接上传。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_novel_platform_publish_plugin.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

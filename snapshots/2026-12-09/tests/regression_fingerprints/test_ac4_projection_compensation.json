@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac4_projection_compensation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_ac4_projection_compensation.py",
+      "last_modified": 1796626537.339587,
+      "line_count": 199,
+      "md5": "c367a4f76277a133f3ac2463b93d1308",
+      "method_count": 15,
+      "size": 7267,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac4_projection_compensation",
+  "schema_version": 2
+}

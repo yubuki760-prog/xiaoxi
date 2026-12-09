@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_direction_radar_decision_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_direction_radar_decision_wiring.py",
+      "last_modified": 1796809354.6363113,
+      "line_count": 109,
+      "md5": "4a3611dde940921f4520a90e81d16ad7",
+      "method_count": 5,
+      "size": 4038,
+      "version_tags": []
+    }
+  },
+  "group": "test_direction_radar_decision_wiring",
+  "schema_version": 2
+}

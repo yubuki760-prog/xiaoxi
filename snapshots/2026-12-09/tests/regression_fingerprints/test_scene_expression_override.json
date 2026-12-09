@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_scene_expression_override.py": {
+      "class_count": 1,
+      "file_name": "tests/test_scene_expression_override.py",
+      "last_modified": 1796651345.5650642,
+      "line_count": 126,
+      "md5": "d61d81228e572762dce4c6f2f22d624e",
+      "method_count": 12,
+      "size": 4679,
+      "version_tags": []
+    }
+  },
+  "group": "test_scene_expression_override",
+  "schema_version": 2
+}

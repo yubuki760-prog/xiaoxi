@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_cli.py": {
+      "class_count": 3,
+      "file_name": "tests/test_writing_cli.py",
+      "last_modified": 1796534155.2348588,
+      "line_count": 113,
+      "md5": "bdbe5376e3b601e0d5eb4bf347c3a5d3",
+      "method_count": 12,
+      "size": 3883,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_cli",
+  "schema_version": 2
+}

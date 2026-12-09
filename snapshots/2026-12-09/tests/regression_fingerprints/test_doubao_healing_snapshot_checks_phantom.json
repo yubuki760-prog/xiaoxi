@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_doubao_healing_snapshot_checks_phantom.py": {
+      "class_count": 0,
+      "file_name": "tests/test_doubao_healing_snapshot_checks_phantom.py",
+      "last_modified": 1791451639.3325813,
+      "line_count": 34,
+      "md5": "efc000b038b8794cac344c1ae48c56e0",
+      "method_count": 2,
+      "size": 1606,
+      "version_tags": []
+    }
+  },
+  "group": "test_doubao_healing_snapshot_checks_phantom",
+  "schema_version": 2
+}

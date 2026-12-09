@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_import_cycles.py": {
+      "class_count": 0,
+      "file_name": "tests/test_import_cycles.py",
+      "last_modified": 1796751425.4713213,
+      "line_count": 140,
+      "md5": "6629eefccbc2f557156bddd7f999144d",
+      "method_count": 10,
+      "size": 6077,
+      "version_tags": []
+    }
+  },
+  "group": "test_import_cycles",
+  "schema_version": 2
+}

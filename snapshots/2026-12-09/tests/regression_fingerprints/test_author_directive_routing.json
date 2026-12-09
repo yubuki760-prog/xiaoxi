@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_author_directive_routing.py": {
+      "class_count": 2,
+      "file_name": "tests/test_author_directive_routing.py",
+      "last_modified": 1796557749.4797125,
+      "line_count": 232,
+      "md5": "c3eb09a3d8271a15772a67a927b6adf3",
+      "method_count": 19,
+      "size": 10022,
+      "version_tags": []
+    }
+  },
+  "group": "test_author_directive_routing",
+  "schema_version": 2
+}

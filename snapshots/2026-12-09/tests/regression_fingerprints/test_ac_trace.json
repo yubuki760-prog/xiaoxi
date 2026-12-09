@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac_trace.py": {
+      "class_count": 0,
+      "file_name": "tests/test_ac_trace.py",
+      "last_modified": 1796565614.8970964,
+      "line_count": 371,
+      "md5": "5333702bef433838f182751c287c9d3e",
+      "method_count": 16,
+      "size": 13051,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac_trace",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_catalog_query_live.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_catalog_query_live.py",
+      "last_modified": 1796623235.472181,
+      "line_count": 109,
+      "md5": "094bff9e4c87ddc0759316bf88d05cf4",
+      "method_count": 9,
+      "size": 4033,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_catalog_query_live",
+  "schema_version": 2
+}

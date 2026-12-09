@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_dimension_aliases.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_dimension_aliases.py",
+      "last_modified": 1796828838.6239424,
+      "line_count": 81,
+      "md5": "e13b02d3e8ad93cb895919fc99eb38d6",
+      "method_count": 5,
+      "size": 3257,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_dimension_aliases",
+  "schema_version": 2
+}

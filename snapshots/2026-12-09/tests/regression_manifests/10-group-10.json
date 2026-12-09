@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "10-group-10",
+  "name": "大纲确认对账账本",
+  "purpose": "防止大纲确认退回只打印日志的占位实现；验证确认事件能形成可审计账本和最新快照。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_reconciliation_outline_confirmation.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

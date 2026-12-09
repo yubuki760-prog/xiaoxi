@@ -1,0 +1,34 @@
+{
+  "schema_version": 2,
+  "group": "53-concurrency-governance",
+  "name": "会话协调与基线分片治理",
+  "purpose": "全局优先级、进程身份/恢复、AST区域锁、真实多进程、测试与体积/质量基线分片契约",
+  "timeout_seconds": 300,
+  "tests": [
+    "tests/test_concurrency_review_regressions.py",
+    "tests/test_baseline_review_regressions.py",
+    "tests/test_session_priority_recovery.py",
+    "tests/test_code_region_claims.py",
+    "tests/test_session_multiprocess.py",
+    "tests/test_baseline_sharding.py",
+    "tests/test_regression_manifest_sharding.py",
+    "tests/test_sessionctl.py",
+    "tests/test_pre_edit_session_guard.py",
+    "tests/test_core_fortress_snapshot.py",
+    "tests/test_file_size_guard.py"
+  ],
+  "owned_tests": [
+    "tests/test_concurrency_review_regressions.py",
+    "tests/test_baseline_review_regressions.py",
+    "tests/test_session_priority_recovery.py",
+    "tests/test_code_region_claims.py",
+    "tests/test_session_multiprocess.py",
+    "tests/test_baseline_sharding.py",
+    "tests/test_regression_manifest_sharding.py",
+    "tests/test_sessionctl.py",
+    "tests/test_pre_edit_session_guard.py",
+    "tests/test_core_fortress_snapshot.py",
+    "tests/test_file_size_guard.py"
+  ],
+  "pytest_args": ["--tb=short"]
+}

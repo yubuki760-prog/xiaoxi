@@ -1,0 +1,2842 @@
+{
+  "modules": {
+    "event_bus": {
+      "module_id": "event_bus",
+      "module_name": "事件总线",
+      "version": "1.31.00",
+      "layer": "v31",
+      "update_date": "2026-06-21",
+      "update_reason": "建立松耦合组件通信机制",
+      "update_summary": "实现事件驱动架构，支持组件间异步通信",
+      "update_details": [
+        "实现EventBus核心类，支持事件发布/订阅",
+        "支持事件优先级和异步处理",
+        "提供全局事件总线单例"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "事件发布",
+        "事件订阅",
+        "优先级处理",
+        "异步通信"
+      ],
+      "capabilities": [
+        "松耦合组件通信",
+        "可扩展事件类型"
+      ],
+      "user_notice": "事件总线已就绪，各模块可通过事件进行通信",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "capability_registry": {
+      "module_id": "capability_registry",
+      "module_name": "能力注册中心",
+      "version": "1.31.00",
+      "layer": "v31",
+      "update_date": "2026-06-21",
+      "update_reason": "统一管理各模块的能力注册",
+      "update_summary": "实现能力注册和发现机制",
+      "update_details": [
+        "实现CapabilityRegistry",
+        "支持能力注册/发现/状态管理"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "能力注册",
+        "能力发现",
+        "状态管理"
+      ],
+      "capabilities": [
+        "模块能力统一管理"
+      ],
+      "user_notice": "能力注册中心已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "health_monitor": {
+      "module_id": "health_monitor",
+      "module_name": "健康监控",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "自动修复：源文件版本 1.39.04 覆盖旧注册 1.39.01",
+      "update_summary": "实现健康检查和状态监控",
+      "update_details": [
+        "实现HealthMonitor",
+        "支持多种健康检查类型"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "健康检查",
+        "状态监控",
+        "告警机制"
+      ],
+      "capabilities": [
+        "系统健康可观测"
+      ],
+      "user_notice": "健康监控已启动",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "date": "2026-08-17"
+    },
+    "self_healing": {
+      "module_id": "self_healing",
+      "module_name": "自愈引擎",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01 时效性自动检查与修复——新增TimelinessChecker",
+      "update_summary": "实现故障自动检测和恢复；V1.39.01新增时效性检查器、弃用API检测、后台定期扫描",
+      "update_details": [
+        "实现SelfHealingEngine，支持多种恢复策略",
+        "V1.39.01: 新增TimelinessChecker——自动扫描过时版本号、弃用API、过时日期",
+        "V1.39.01: 新增TimelinessIssue数据类——结构化记录时效性问题",
+        "V1.39.01: 新增TimelinessFixHandler——将时效性问题纳入自愈流程",
+        "V1.39.01: SelfHealingEngine集成TimelinessChecker——start/stop自动管理"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "health_monitor"
+      ],
+      "features": [
+        "故障检测",
+        "自动恢复",
+        "策略管理",
+        "时效性检查",
+        "弃用API检测",
+        "过时版本扫描"
+      ],
+      "capabilities": [
+        "系统自愈能力",
+        "代码时效性自动审计"
+      ],
+      "user_notice": "自愈引擎已启动，时效性检查器将自动扫描过时代码",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "resource_governor": {
+      "module_id": "resource_governor",
+      "module_name": "资源治理器",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "完全从.pyc反编译结果重建源代码，消除.pyc递归加载问题",
+      "update_summary": "实现资源配额和限制管理",
+      "update_details": [
+        "实现ResourceGovernor",
+        "支持多种资源类型管理"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "资源配额",
+        "资源限制",
+        "并发控制"
+      ],
+      "capabilities": [
+        "资源使用可控"
+      ],
+      "user_notice": "资源治理已启用",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "date": "2026-08-17"
+    },
+    "writing_intelligence_hub": {
+      "module_id": "writing_intelligence_hub",
+      "module_name": "写作智能中枢（已更新）",
+      "version": "1.31.00",
+      "layer": "v31",
+      "update_date": "2026-08-17",
+      "update_reason": "自动修复：源文件版本 1.31.00 覆盖旧注册 1.39.04",
+      "update_summary": "写作智能中枢，协调事件监听、健康检查、自愈和资源治理",
+      "update_details": [
+        "EventBus初始化修复（使用get_event_bus()）",
+        "线程安全单例模式",
+        "自动注入全局单例（EventBus、HealthMonitor、SelfHealingEngine、ResourceGovernor）"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "event_bus",
+        "health_monitor",
+        "self_healing",
+        "resource_governor"
+      ],
+      "features": [
+        "事件监听",
+        "健康检查",
+        "自愈",
+        "资源治理",
+        "线程安全单例"
+      ],
+      "capabilities": [
+        "写作智能协调",
+        "子系统注入"
+      ],
+      "user_notice": "写作智能中枢已就绪，所有子系统已连接",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "cross_novel_learning_system": {
+      "module_id": "cross_novel_learning_system",
+      "module_name": "跨作品学习系统",
+      "version": "1.31.00",
+      "layer": "v31",
+      "update_date": "2026-06-21",
+      "update_reason": "实现跨作品风格学习",
+      "update_summary": "支持风格指纹提取和跨作品经验积累",
+      "update_details": [
+        "实现CrossNovelLearningSystem",
+        "支持风格维度分析"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "风格指纹",
+        "跨作品学习",
+        "用户偏好"
+      ],
+      "capabilities": [
+        "风格迁移和积累"
+      ],
+      "user_notice": "跨作品学习已启用",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "enhanced_narrative_engine": {
+      "module_id": "enhanced_narrative_engine",
+      "module_name": "增强叙事引擎",
+      "version": "1.31.00",
+      "layer": "v31",
+      "update_date": "2026-06-21",
+      "update_reason": "增强叙事设计能力",
+      "update_summary": "实现冲突弧和情感弧设计",
+      "update_details": [
+        "实现EnhancedNarrativeEngine",
+        "支持叙事阶段管理"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "冲突设计",
+        "情感弧",
+        "伏笔管理",
+        "读者参与点"
+      ],
+      "capabilities": [
+        "叙事结构优化"
+      ],
+      "user_notice": "增强叙事引擎已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "multi_pass_generation_engine": {
+      "module_id": "multi_pass_generation_engine",
+      "module_name": "多遍生成引擎",
+      "version": "1.33.00",
+      "layer": "v32",
+      "update_date": "2026-12-03",
+      "update_reason": "自动修复：源文件版本 1.33.00 覆盖旧注册 1.32.00",
+      "update_summary": "实现6-pass生成管线（骨架→血肉→灵魂→润色→连贯→风格）",
+      "update_details": [
+        "实现MultiPassGenerationEngine",
+        "支持6遍迭代生成",
+        "每遍有独立的评估和反馈机制"
+      ],
+      "compatible_with": [
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "writing_intelligence_hub"
+      ],
+      "features": [
+        "多遍生成",
+        "迭代优化",
+        "自适应控制"
+      ],
+      "capabilities": [
+        "生成质量迭代提升"
+      ],
+      "user_notice": "多遍生成引擎已启用，章节将经过6遍迭代优化",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "style_transfer_engine": {
+      "module_id": "style_transfer_engine",
+      "module_name": "风格迁移引擎",
+      "version": "1.32.00",
+      "layer": "v32",
+      "update_date": "2026-06-21",
+      "update_reason": "实现风格指纹提取和迁移",
+      "update_summary": "支持12维度风格指纹和余弦相似度匹配",
+      "update_details": [
+        "实现StyleTransferEngine",
+        "支持12维风格分析"
+      ],
+      "compatible_with": [
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "cross_novel_learning_system"
+      ],
+      "features": [
+        "风格指纹",
+        "风格分析",
+        "风格注入"
+      ],
+      "capabilities": [
+        "风格一致性保障"
+      ],
+      "user_notice": "风格迁移引擎已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "deep_context_awareness": {
+      "module_id": "deep_context_awareness",
+      "module_name": "深度上下文感知",
+      "version": "1.32.00",
+      "layer": "v32",
+      "update_date": "2026-06-21",
+      "update_reason": "增强上下文理解和记忆",
+      "update_summary": "实现智能压缩、跨章节记忆和反幻觉保护",
+      "update_details": [
+        "实现DeepContextAwareness",
+        "支持上下文片段管理"
+      ],
+      "compatible_with": [
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "智能压缩",
+        "跨章节记忆",
+        "反幻觉保护"
+      ],
+      "capabilities": [
+        "上下文理解深度提升"
+      ],
+      "user_notice": "深度上下文感知已启用",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "writing_collaboration_layer": {
+      "module_id": "writing_collaboration_layer",
+      "module_name": "写作协同增强层",
+      "version": "1.32.00",
+      "layer": "v32",
+      "update_date": "2026-06-21",
+      "update_reason": "实现多模块协同写作",
+      "update_summary": "支持6种协同模式和自适应策略",
+      "update_details": [
+        "实现WritingCollaborationLayer",
+        "支持6种协同模式"
+      ],
+      "compatible_with": [
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "writing_intelligence_hub",
+        "multi_pass_generation_engine"
+      ],
+      "features": [
+        "协同模式",
+        "反馈循环",
+        "自适应策略"
+      ],
+      "capabilities": [
+        "多模块协同写作"
+      ],
+      "user_notice": "写作协同增强层已启用",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "generation_core_enhancer": {
+      "module_id": "generation_core_enhancer",
+      "module_name": "生成核心增强器",
+      "version": "1.33.00",
+      "layer": "v33",
+      "update_date": "2026-06-21",
+      "update_reason": "优化生成核心参数和监控",
+      "update_summary": "实现动态温度调度和反模式数据库",
+      "update_details": [
+        "实现DynamicTemperatureScheduler",
+        "实现AntiPatternDatabase（12种反模式）",
+        "实现SemanticChunker和GenerationMonitor"
+      ],
+      "compatible_with": [
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "multi_pass_generation_engine"
+      ],
+      "features": [
+        "动态温度",
+        "反模式检测",
+        "语义分块",
+        "生成监控"
+      ],
+      "capabilities": [
+        "生成核心优化"
+      ],
+      "user_notice": "生成核心增强器已启用，温度将根据章节位置动态调整",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "predictive_quality_system": {
+      "module_id": "predictive_quality_system",
+      "module_name": "预测性质检系统",
+      "version": "1.33.00",
+      "layer": "v33",
+      "update_date": "2026-06-21",
+      "update_reason": "在生成前预测质量问题",
+      "update_summary": "实现11维度雷达评分和自进化权重",
+      "update_details": [
+        "实现PredictiveQualitySystem",
+        "支持11维质量评估"
+      ],
+      "compatible_with": [
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "预测性质检",
+        "11维雷达",
+        "自进化权重"
+      ],
+      "capabilities": [
+        "质量预评估"
+      ],
+      "user_notice": "预测性质检已启用",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "intelligent_orchestrator": {
+      "module_id": "intelligent_orchestrator",
+      "module_name": "智能编排系统",
+      "version": "1.33.00",
+      "layer": "v33",
+      "update_date": "2026-06-21",
+      "update_reason": "智能选择最优生成策略",
+      "update_summary": "实现A/B测试和元学习引擎",
+      "update_details": [
+        "实现IntelligentOrchestrator",
+        "支持AB测试和元学习"
+      ],
+      "compatible_with": [
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "predictive_quality_system"
+      ],
+      "features": [
+        "A/B测试",
+        "元学习",
+        "全局优化"
+      ],
+      "capabilities": [
+        "策略智能选择"
+      ],
+      "user_notice": "智能编排系统已启用",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "ultimate_writing_enhancer": {
+      "module_id": "ultimate_writing_enhancer",
+      "module_name": "1.33.00统一增强入口",
+      "version": "1.33.00",
+      "layer": "v33",
+      "update_date": "2026-06-21",
+      "update_reason": "整合V3.1-V3.3所有模块",
+      "update_summary": "提供统一的增强入口，支持4种模式",
+      "update_details": [
+        "实现UltimateWritingEnhancer",
+        "支持4种运行模式"
+      ],
+      "compatible_with": [
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "generation_core_enhancer",
+        "predictive_quality_system",
+        "intelligent_orchestrator"
+      ],
+      "features": [
+        "统一入口",
+        "多模式支持",
+        "模块集成"
+      ],
+      "capabilities": [
+        "V3.1-V3.3全整合"
+      ],
+      "user_notice": "1.33.00统一增强入口已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "writing_technique_injector": {
+      "module_id": "writing_technique_injector",
+      "module_name": "写作技巧注入系统",
+      "version": "1.34.00",
+      "layer": "v34",
+      "update_date": "2026-06-21",
+      "update_reason": "直接提升生成内容的文学质量",
+      "update_summary": "实现10种专业写作技巧的注入",
+      "update_details": [
+        "实现WritingTechniqueLibrary",
+        "预置10种专业写作技巧",
+        "支持按章节位置和题材选择技巧"
+      ],
+      "compatible_with": [
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "技巧库",
+        "技巧选择",
+        "注入模板"
+      ],
+      "capabilities": [
+        "写作技巧自动注入"
+      ],
+      "user_notice": "写作技巧注入系统已启用，将根据章节特点自动选择合适的写作技巧",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "character_voice_system": {
+      "module_id": "character_voice_system",
+      "module_name": "角色声音系统",
+      "version": "1.34.00",
+      "layer": "v34",
+      "update_date": "2026-06-21",
+      "update_reason": "解决角色声音同质化问题",
+      "update_summary": "实现角色声音指纹和一致性检查",
+      "update_details": [
+        "实现CharacterVoiceSystem",
+        "支持声音指纹提取和对话一致性检查"
+      ],
+      "compatible_with": [
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "声音指纹",
+        "一致性检查",
+        "关系动态"
+      ],
+      "capabilities": [
+        "角色声音差异化"
+      ],
+      "user_notice": "角色声音系统已启用，每个角色将有独特的说话风格",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "scene_architecture_engine": {
+      "module_id": "scene_architecture_engine",
+      "module_name": "场景架构引擎",
+      "version": "1.34.00",
+      "layer": "v34",
+      "update_date": "2026-06-21",
+      "update_reason": "解决场景设计扁平化问题",
+      "update_summary": "实现8种场景类型的节拍设计",
+      "update_details": [
+        "实现SceneArchitectureEngine",
+        "支持8种场景类型模板"
+      ],
+      "compatible_with": [
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "场景模板",
+        "节拍设计",
+        "感官优先级"
+      ],
+      "capabilities": [
+        "场景结构优化"
+      ],
+      "user_notice": "场景架构引擎已启用，场景将有更丰富的层次",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "emotional_resonance_engine": {
+      "module_id": "emotional_resonance_engine",
+      "module_name": "情感共鸣引擎",
+      "version": "1.34.00",
+      "layer": "v34",
+      "update_date": "2026-06-21",
+      "update_reason": "解决情感表达虚假问题",
+      "update_summary": "实现13种情感的锚点设计和共鸣引导",
+      "update_details": [
+        "实现EmotionalResonanceEngine",
+        "支持13种情感锚点"
+      ],
+      "compatible_with": [
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "情感锚点",
+        "共鸣引导",
+        "情感曲线"
+      ],
+      "capabilities": [
+        "情感表达真实化"
+      ],
+      "user_notice": "情感共鸣引擎已启用，情感将通过具体细节传达",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "prompt_depth_engineering": {
+      "module_id": "prompt_depth_engineering",
+      "module_name": "Prompt深度工程",
+      "version": "1.34.00",
+      "layer": "v34",
+      "update_date": "2026-06-21",
+      "update_reason": "直接增强发送给LLM的Prompt质量",
+      "update_summary": "实现角色扮演、指令强化和负面示例注入",
+      "update_details": [
+        "实现PromptDepthEngine",
+        "支持4层Prompt增强"
+      ],
+      "compatible_with": [
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "角色扮演",
+        "指令强化",
+        "负面示例",
+        "上下文优化"
+      ],
+      "capabilities": [
+        "Prompt质量深度提升"
+      ],
+      "user_notice": "Prompt深度工程已启用，LLM将收到更精准的写作指导",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "content_quality_unifier": {
+      "module_id": "content_quality_unifier",
+      "module_name": "内容质量统一入口",
+      "version": "1.34.00",
+      "layer": "v34",
+      "update_date": "2026-06-21",
+      "update_reason": "统一整合5个1.34.00模块",
+      "update_summary": "提供9步内容质量增强管线",
+      "update_details": [
+        "实现ContentQualityUnifier",
+        "整合5个独立模块"
+      ],
+      "compatible_with": [
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "writing_technique_injector",
+        "character_voice_system",
+        "scene_architecture_engine",
+        "emotional_resonance_engine",
+        "prompt_depth_engineering"
+      ],
+      "features": [
+        "统一入口",
+        "9步管线",
+        "模块协调"
+      ],
+      "capabilities": [
+        "内容质量全链路增强"
+      ],
+      "user_notice": "内容质量统一入口已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "prompt_architecture_engine": {
+      "module_id": "prompt_architecture_engine",
+      "module_name": "Prompt架构重构引擎",
+      "version": "1.35.00",
+      "layer": "v35",
+      "update_date": "2026-06-21",
+      "update_reason": "解决Prompt线性拼接导致指令被忽略的问题",
+      "update_summary": "实现分层架构、Token预算管理和智能压缩",
+      "update_details": [
+        "实现PromptArchitecture",
+        "支持PromptBlock优先级管理",
+        "实现三级智能压缩",
+        "支持多模型家族适配"
+      ],
+      "compatible_with": [
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "content_quality_unifier"
+      ],
+      "features": [
+        "分层架构",
+        "Token预算",
+        "智能压缩",
+        "模型适配"
+      ],
+      "capabilities": [
+        "Prompt结构优化"
+      ],
+      "user_notice": "Prompt架构重构已启用，关键指令将优先保留",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "generation_hook_engine": {
+      "module_id": "generation_hook_engine",
+      "module_name": "生成Hook引擎",
+      "version": "1.35.00",
+      "layer": "v35",
+      "update_date": "2026-06-21",
+      "update_reason": "在不修改核心代码的情况下增强生成环节",
+      "update_summary": "实现8个挂载点和5个内置Hook",
+      "update_details": [
+        "实现GenerationHookEngine",
+        "支持8个挂载点",
+        "预置5个内置Hook"
+      ],
+      "compatible_with": [
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "Hook机制",
+        "System Prompt增强",
+        "Show Don't Tell增强",
+        "Inpainting指导"
+      ],
+      "capabilities": [
+        "零侵入增强"
+      ],
+      "user_notice": "生成Hook引擎已启用，将在8个关键节点注入增强",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "literary_depth_engine": {
+      "module_id": "literary_depth_engine",
+      "module_name": "文学深度引擎",
+      "version": "1.35.00",
+      "layer": "v35",
+      "update_date": "2026-06-21",
+      "update_reason": "解决AI生成缺乏文学性的问题",
+      "update_summary": "实现12种修辞装置、50个意象和四层叙事",
+      "update_details": [
+        "实现LiteraryDepthEngine",
+        "预置12种文学修辞",
+        "预置50个意象（5题材x10个）",
+        "支持四层叙事架构"
+      ],
+      "compatible_with": [
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "修辞装置",
+        "意象库",
+        "叙事层次",
+        "文本肌理"
+      ],
+      "capabilities": [
+        "文学性深度提升"
+      ],
+      "user_notice": "文学深度引擎已启用，生成内容将包含更多文学修辞",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "v35_ultimate_enhancer": {
+      "module_id": "v35_ultimate_enhancer",
+      "module_name": "1.35.00统一增强入口",
+      "version": "1.35.01",
+      "layer": "v35",
+      "update_date": "2026-06-28",
+      "update_reason": "修复版本号与实际代码不一致，从 1.35.00 升级到 1.35.01",
+      "update_summary": "提供10-Phase完整管线统一入口",
+      "update_details": [
+        "实现V35UltimateEnhancer",
+        "整合V3.1-V3.5全部模块"
+      ],
+      "compatible_with": [
+        "1.35.00",
+        "1.35.01",
+        "1.36.00",
+        "1.36.01",
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "prompt_architecture_engine",
+        "generation_hook_engine",
+        "literary_depth_engine",
+        "ultimate_writing_enhancer"
+      ],
+      "features": [
+        "统一入口",
+        "10-Phase管线",
+        "全模块集成"
+      ],
+      "capabilities": [
+        "V3.1-V3.5全整合"
+      ],
+      "user_notice": "1.35.00统一增强入口已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "intelligent_context_analyzer": {
+      "module_id": "intelligent_context_analyzer",
+      "module_name": "智能上下文分析引擎",
+      "version": "1.36.00",
+      "layer": "v36",
+      "update_date": "2026-06-21",
+      "update_reason": "替代所有死板的关键词匹配机制",
+      "update_summary": "实现6维度语义分析，返回连续值而非离散枚举",
+      "update_details": [
+        "实现IntelligentContextAnalyzer",
+        "支持语义特征提取（22个特征维度）",
+        "支持否定词感知和程度副词修饰",
+        "支持上下文修正和用户指令覆盖"
+      ],
+      "compatible_with": [
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "语义分析",
+        "特征提取",
+        "上下文感知",
+        "用户覆盖"
+      ],
+      "capabilities": [
+        "智能上下文理解"
+      ],
+      "user_notice": "智能上下文分析已启用，技巧触发将基于语义分析而非关键词匹配",
+      "breaking_changes": [
+        "V3.4/V3.5的关键词匹配机制被V3.6语义分析替代"
+      ],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "adaptive_trigger_system": {
+      "module_id": "adaptive_trigger_system",
+      "module_name": "自适应触发决策系统",
+      "version": "1.36.00",
+      "layer": "v36",
+      "update_date": "2026-06-21",
+      "update_reason": "替代所有固定映射表",
+      "update_summary": "实现多维加权评分+历史记忆+冲突检测，支持20种技巧",
+      "update_details": [
+        "实现AdaptiveTriggerSystem",
+        "支持6维加权评分",
+        "实现技巧冲突检测和互补搭配",
+        "预置20种写作技巧（比V3.4翻倍）"
+      ],
+      "compatible_with": [
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "intelligent_context_analyzer",
+        "writing_technique_injector"
+      ],
+      "features": [
+        "自适应决策",
+        "冲突检测",
+        "历史记忆",
+        "20种技巧"
+      ],
+      "capabilities": [
+        "智能技巧选择"
+      ],
+      "user_notice": "自适应触发决策已启用，技巧选择将基于多维分析而非固定映射",
+      "breaking_changes": [
+        "V3.4/V3.5的固定技巧映射被V3.6自适应决策替代"
+      ],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "writing_learning_interface": {
+      "module_id": "writing_learning_interface",
+      "module_name": "写作学习接口",
+      "version": "1.36.00",
+      "layer": "v36",
+      "update_date": "2026-06-21",
+      "update_reason": "支持用户驱动的技巧进化",
+      "update_summary": "实现4种请求类型自动识别和10种弱点解决方案",
+      "update_details": [
+        "实现WritingLearningInterface",
+        "支持自然语言请求解析",
+        "预置10种弱点解决方案",
+        "支持作品片段6维分析"
+      ],
+      "compatible_with": [
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "adaptive_trigger_system"
+      ],
+      "features": [
+        "用户学习",
+        "弱点诊断",
+        "作品分析",
+        "技巧注册"
+      ],
+      "capabilities": [
+        "用户驱动技巧进化"
+      ],
+      "user_notice": "写作学习接口已启用，可以说'我不会写XX'来让系统学习新技巧",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "v36_ultimate_enhancer": {
+      "module_id": "v36_ultimate_enhancer",
+      "module_name": "1.36.00统一增强入口",
+      "version": "1.36.01",
+      "layer": "v36",
+      "update_date": "2026-06-28",
+      "update_reason": "修复版本号与实际代码不一致，从 1.36.00 升级到 1.36.01",
+      "update_summary": "提供12-Phase完整管线，支持自适应模式",
+      "update_details": [
+        "实现V36UltimateEnhancer",
+        "整合V3.1-V3.6全部模块"
+      ],
+      "compatible_with": [
+        "1.36.00",
+        "1.36.01",
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "intelligent_context_analyzer",
+        "adaptive_trigger_system",
+        "writing_learning_interface",
+        "v35_ultimate_enhancer"
+      ],
+      "features": [
+        "统一入口",
+        "12-Phase管线",
+        "自适应模式"
+      ],
+      "capabilities": [
+        "V3.1-V3.6全整合"
+      ],
+      "user_notice": "1.36.00统一增强入口已就绪，支持自适应模式",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "narrative_coherence_engine": {
+      "module_id": "narrative_coherence_engine",
+      "module_name": "叙事连贯性引擎",
+      "version": "1.37.00",
+      "layer": "v37",
+      "update_date": "2026-06-21",
+      "update_reason": "解决跨章节一致性问题",
+      "update_summary": "实现8维度连贯性检查、伏笔追踪和情节漏洞检测",
+      "update_details": [
+        "实现NarrativeCoherenceEngine",
+        "支持章节指纹提取",
+        "实现8维度连贯性检查",
+        "支持伏笔追踪和情节漏洞检测"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "v36_ultimate_enhancer"
+      ],
+      "features": [
+        "连贯性检查",
+        "伏笔追踪",
+        "漏洞检测",
+        "指纹提取"
+      ],
+      "capabilities": [
+        "跨章节一致性保障"
+      ],
+      "user_notice": "叙事连贯性引擎已启用，将自动检查章节间的一致性",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "reader_experience_optimizer": {
+      "module_id": "reader_experience_optimizer",
+      "module_name": "读者体验优化器",
+      "version": "1.37.00",
+      "layer": "v37",
+      "update_date": "2026-06-21",
+      "update_reason": "提升小说可读性和读者参与度",
+      "update_summary": "实现可读性分析、节奏曲线和钩子强度检查",
+      "update_details": [
+        "实现ReaderExperienceOptimizer",
+        "支持7维可读性分析",
+        "实现节奏曲线分析",
+        "支持5种钩子强度检查"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "v36_ultimate_enhancer"
+      ],
+      "features": [
+        "可读性分析",
+        "节奏曲线",
+        "钩子检查",
+        "自动优化"
+      ],
+      "capabilities": [
+        "读者体验提升"
+      ],
+      "user_notice": "读者体验优化已启用，将分析并优化文本的可读性",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "dynamic_style_evolution": {
+      "module_id": "dynamic_style_evolution",
+      "module_name": "动态风格进化引擎",
+      "version": "1.37.00",
+      "layer": "v37",
+      "update_date": "2026-06-21",
+      "update_reason": "解决风格一成不变的问题",
+      "update_summary": "实现14维风格状态提取和5种故事类型的风格弧线",
+      "update_details": [
+        "实现DynamicStyleEvolution",
+        "支持14维风格状态提取",
+        "实现5种故事类型的风格弧线",
+        "支持风格疲劳检测"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "v36_ultimate_enhancer"
+      ],
+      "features": [
+        "风格提取",
+        "风格弧线",
+        "疲劳检测",
+        "渐进进化"
+      ],
+      "capabilities": [
+        "风格自然演变"
+      ],
+      "user_notice": "动态风格进化已启用，风格将随叙事自然演变",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "v37_ultimate_enhancer": {
+      "module_id": "v37_ultimate_enhancer",
+      "module_name": "1.37.00统一增强入口",
+      "version": "1.37.01",
+      "layer": "v37",
+      "update_date": "2026-06-28",
+      "update_reason": "修复版本号与实际代码不一致，从 1.37.00 升级到 1.37.01",
+      "update_summary": "提供15-Phase完整管线，新增桥接注入点",
+      "update_details": [
+        "实现V37UltimateEnhancer",
+        "修复6个断裂点（4个高严重度）",
+        "新增3个V3.7模块",
+        "实现增强内容桥接注入"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "narrative_coherence_engine",
+        "reader_experience_optimizer",
+        "dynamic_style_evolution",
+        "v36_ultimate_enhancer"
+      ],
+      "features": [
+        "统一入口",
+        "15-Phase管线",
+        "桥接修复",
+        "全模块集成"
+      ],
+      "capabilities": [
+        "V3.1-V3.7全整合+深度集成"
+      ],
+      "user_notice": "1.37.00统一增强入口已就绪，增强内容将真正注入到生成流程中",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "version_registry": {
+      "module_id": "version_registry",
+      "module_name": "版本注册中心",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "自动修复：源文件版本 1.39.01 覆盖旧注册 1.38.01",
+      "update_summary": "实现集中式版本注册和变更日志管理",
+      "update_details": [
+        "实现VersionRegistry统一版本管理",
+        "为所有模块建立标准化版本信息",
+        "实现版本兼容性检查",
+        "提供版本报告生成",
+        "建立版本变更日志系统"
+      ],
+      "compatible_with": [
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "版本注册",
+        "兼容性检查",
+        "版本报告",
+        "变更日志"
+      ],
+      "capabilities": [
+        "版本信息统一管理"
+      ],
+      "user_notice": "版本注册中心已启用，所有模块版本信息已统一",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "version_sync": {
+      "module_id": "version_sync",
+      "module_name": "版本同步验证器",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01: 从 1.38.01 升级至 1.39.01，层级从 v38 升级至 v39",
+      "update_summary": "实现自动扫描、验证和同步模块版本信息",
+      "update_details": [
+        "实现VersionSynchronizer",
+        "支持非侵入式版本标记扫描",
+        "支持文件与注册中心双向对比",
+        "支持自动同步和版本横幅生成",
+        "V1.39.01: 版本号和层级同步至 1.39.01/v39",
+        "V1.39.01 修复: verify_consistency() 在 include_special=False 时不再误报 __init__ 和 version_sync 为缺少标记"
+      ],
+      "compatible_with": [
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "version_registry"
+      ],
+      "features": [
+        "版本扫描",
+        "一致性验证",
+        "自动同步",
+        "版本横幅"
+      ],
+      "capabilities": [
+        "版本信息自动同步"
+      ],
+      "user_notice": "版本同步验证器已启用，启动时将自动检查版本一致性",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "chapter_generator": {
+      "module_id": "chapter_generator",
+      "module_name": "章节生成器（核心引擎）",
+      "version": "1.37.00",
+      "layer": "v37",
+      "update_date": "2026-06-21",
+      "update_reason": "核心生成引擎，1.37.00新增增强注入桥接点",
+      "update_summary": "3700+行核心生成引擎，支持多遍生成和增强注入",
+      "update_details": [
+        "实现ChapterGenerator核心类",
+        "1.37.00新增3个增强注入桥接点",
+        "支持_v35_enhanced_prompt/_v35_enhanced_system_prompt/_v36_semantic_summary注入"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "章节生成",
+        "多遍迭代",
+        "增强桥接",
+        "Prompt构建"
+      ],
+      "capabilities": [
+        "核心文本生成"
+      ],
+      "user_notice": "章节生成器已集成1.37.00增强桥接，增强内容将注入到生成流程中",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "log_bridge": {
+      "module_id": "log_bridge",
+      "module_name": "统一日志桥接",
+      "version": "1.38.01",
+      "layer": "v38",
+      "update_date": "2026-06-22",
+      "update_reason": "建立统一日志桥接，回调与标准 logging 无缝共存、多输出路由与拦截器",
+      "update_summary": "实现多输出路由日志桥接，支持拦截器和上下文注入",
+      "update_details": [
+        "实现LogBridge核心类，支持多输出路由",
+        "支持拦截器机制（日志过滤/修改）",
+        "自动附加调用位置和模块名等上下文",
+        "运行时动态调整日志级别",
+        "向后兼容V1 API（get_logger/make_log_callback）"
+      ],
+      "compatible_with": [
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "多输出路由",
+        "拦截器",
+        "上下文注入",
+        "级别管理",
+        "V1兼容"
+      ],
+      "capabilities": [
+        "日志系统统一管理"
+      ],
+      "user_notice": "统一日志桥接已启用，所有模块可使用统一的日志接口",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "统一日志桥接 V2——回调与标准 logging 无缝共存、多输出路由与拦截器"
+    },
+    "base_ultimate_enhancer": {
+      "module_id": "base_ultimate_enhancer",
+      "module_name": "增强器公共基类",
+      "version": "1.38.01",
+      "layer": "v38",
+      "update_date": "2026-06-22",
+      "update_reason": "为V35/V36/V37 UltimateEnhancer 提取公共基础设施，消除40-50%重复代码",
+      "update_summary": "实现增强器基类，提供Phase执行、结果序列化、兜底生成等公共逻辑",
+      "update_details": [
+        "实现BaseUltimateEnhancer公共基类",
+        "提取_run_phase()安全执行Phase（计时、状态、异常处理）",
+        "提取_sanitize_result()结果序列化",
+        "提取_ultimate_fallback()最终兜底生成",
+        "提取_build_generation_context()构建生成上下文",
+        "实现create_enhancer()通用工厂函数"
+      ],
+      "compatible_with": [
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "Phase执行",
+        "结果序列化",
+        "兜底生成",
+        "工厂函数",
+        "管线日志"
+      ],
+      "capabilities": [
+        "增强器公共基础设施"
+      ],
+      "user_notice": "增强器公共基类已启用，V35/V36/V37增强器共享基础设施",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "为V35/V36/V37 UltimateEnhancer 提供公共基础设施，消除重复代码"
+    },
+    "semantic_version": {
+      "module_id": "semantic_version",
+      "module_name": "语义化版本引擎",
+      "version": "1.38.01",
+      "layer": "v38",
+      "update_date": "2026-06-22",
+      "update_reason": "建立多级语义化版本号体系，支持模块独立演进和子系统扩展",
+      "update_summary": "实现SemanticVersion核心类，支持1.38.01格式及扩展",
+      "update_details": [
+        "实现SemanticVersion核心类，支持多级版本号解析和生成",
+        "支持版本比较、排序、兼容性判断",
+        "旧版格式（V3.8.1）自动识别和转换",
+        "模块独立版本号支持（1.38.01.04）",
+        "子系统扩展版本号支持（1.38.01.04.stock.02）",
+        "版本号生成器和格式化器"
+      ],
+      "compatible_with": [
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "版本解析",
+        "版本比较",
+        "格式转换",
+        "版本生成",
+        "兼容性判断"
+      ],
+      "capabilities": [
+        "语义化版本号管理"
+      ],
+      "user_notice": "语义化版本引擎已启用，所有版本号已迁移至新格式",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "筱溪语义化版本引擎——解析和生成多级语义化版本号"
+    },
+    "plot_progression_engine": {
+      "module_id": "plot_progression_engine",
+      "module_name": "剧情进展引擎",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01: 版本号从旧格式17.0.0迁移至语义化格式1.39.01，统一版本管理系统",
+      "update_summary": "实现转折点管理、悬念线追踪、主题深化、节奏编排等剧情进展能力",
+      "update_details": [
+        "实现PlotProgressionEngine核心类",
+        "转折点全生命周期管理（规划-埋下-执行-验证）",
+        "悬念线追踪与维护（设置-维持-揭晓-回收）",
+        "主题深化路线图（主题种子-萌芽-展开-高潮-回响）",
+        "低谷/舒缓阶段智能调度",
+        "与enhanced_narrative_engine完全兼容",
+        "V1.39.01: 版本号统一迁移至语义化格式"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "转折点管理",
+        "悬念线追踪",
+        "主题深化",
+        "节奏编排",
+        "剧情编排"
+      ],
+      "capabilities": [
+        "作者思维剧情进展设计"
+      ],
+      "user_notice": "剧情进展引擎已就绪，为写作注入作者思维逻辑",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "剧情进展引擎——以作者思维方式规划和管理剧情进展"
+    },
+    "genre_awareness": {
+      "module_id": "genre_awareness",
+      "module_name": "题材感知引擎",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01: 版本号从旧格式17.0.0迁移至语义化格式1.39.01，统一版本管理系统",
+      "update_summary": "实现题材归一化、属性查询、动态扩展和用户学习持久化",
+      "update_details": [
+        "实现GenreAwarenessEngine核心类",
+        "题材归一化：别名归一化到标准名",
+        "题材属性查询：get_property()字典驱动",
+        "动态扩展：register_genre()/extend_property()",
+        "用户学习持久化：genre_learning_cache.json",
+        "向后兼容：get_genre_keywords()/get_genre_branch()",
+        "V1.39.01: 版本号统一迁移至语义化格式"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "题材归一化",
+        "属性查询",
+        "动态扩展",
+        "用户学习",
+        "向后兼容"
+      ],
+      "capabilities": [
+        "单一权威题材感知"
+      ],
+      "user_notice": "题材感知引擎已启用，所有模块从此文件导入题材数据",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "题材感知引擎——统一管理所有题材数据和查询"
+    },
+    "director_enhancement_engine": {
+      "module_id": "director_enhancement_engine",
+      "module_name": "导演推演增强引擎",
+      "version": "1.0.0",
+      "layer": "core",
+      "update_date": "2026-06-23",
+      "update_reason": "解决导演推演深度不足、覆盖不全、闭环断裂的问题",
+      "update_summary": "实现8维导演推演、生命周期管理、教鞭自适应和反馈闭环",
+      "update_details": [
+        "实现DirectorEnhancementEngine核心类",
+        "多维度导演推演（从2维扩展到8维）",
+        "导演推演生命周期管理（大纲/章节/场景/质检/反馈）",
+        "教鞭自适应强度系统",
+        "反馈闭环与模板自动优化"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "8维推演",
+        "生命周期管理",
+        "教鞭自适应",
+        "反馈闭环"
+      ],
+      "capabilities": [
+        "导演推演深度增强"
+      ],
+      "user_notice": "导演推演增强引擎已就绪，支持8维度推演与自适应教鞭",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "production",
+      "description": "导演推演增强引擎——8维度推演与自适应教鞭系统"
+    },
+    "writing_constants": {
+      "module_id": "writing_constants",
+      "module_name": "写作共享常量管理",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01: 版本号从旧格式17.0.0迁移至语义化格式1.39.01，统一版本管理系统",
+      "update_summary": "集中管理所有写作相关共享关键词列表，支持动态扩展和热加载",
+      "update_details": [
+        "实现WritingConstantsManager核心类",
+        "集中管理所有写作相关的共享关键词列表",
+        "支持运行时动态扩展（add/merge/remove）",
+        "支持从JSON配置文件热加载",
+        "消除7+个文件中的重复定义",
+        "V1.39.01: 版本号统一迁移至语义化格式"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "常量集中管理",
+        "动态扩展",
+        "热加载",
+        "线程安全"
+      ],
+      "capabilities": [
+        "消除硬编码重复定义"
+      ],
+      "user_notice": "所有模块应从此文件导入共享常量，禁止各自硬编码",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "写作共享常量集中管理——消除硬编码关键词的重复定义"
+    },
+    "setting_ledger_manager": {
+      "module_id": "setting_ledger_manager",
+      "module_name": "设定账本统一管理器",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "完全从.pyc反编译结果重建源代码，消除.pyc递归加载问题",
+      "update_summary": "单例模式管理setting_ledger内存权威副本，统一读写接口和变更监听",
+      "update_details": [
+        "实现SettingLedgerManager单例管理器",
+        "版本号追踪，防止多模块消费不同版本",
+        "统一读写接口，禁止模块独立读取磁盘",
+        "变更监听机制，支持动态更新",
+        "与ai_controller/outline_manager/chapter_generator等模块集成",
+        "V1.39.01: 版本号统一迁移至语义化格式"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "单例管理",
+        "版本追踪",
+        "统一接口",
+        "变更监听"
+      ],
+      "capabilities": [
+        "设定账本统一版本管理"
+      ],
+      "user_notice": "所有模块应通过此管理器访问setting_ledger，禁止直接读取磁盘",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "设定账本统一管理器——修复多源碎片化，建立统一版本管理"
+    },
+    "dynamic_genre_adapter": {
+      "module_id": "dynamic_genre_adapter",
+      "module_name": "动态题材适配器",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01: 版本号从旧格式17.0.0迁移至语义化格式1.39.01，统一版本管理系统",
+      "update_summary": "当题材不在预定义列表时，使用LLM推断题材特征并动态生成适配配置",
+      "update_details": [
+        "实现DynamicGenreAdapter核心类",
+        "LLM语义推断题材核心特征",
+        "动态生成题材适配配置（权重、禁词、技巧等）",
+        "缓存推断结果，避免重复调用LLM",
+        "与configurable_parameters.py和quality_scoring_rules.py集成",
+        "V1.39.01: 版本号统一迁移至语义化格式"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "动态推断",
+        "LLM驱动",
+        "缓存机制",
+        "配置生成"
+      ],
+      "capabilities": [
+        "未知题材动态适配"
+      ],
+      "user_notice": "新增题材无需修改代码，系统自动推断适配",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "动态题材适配器——LLM驱动的未知题材动态推断与适配"
+    },
+    "reader_expectation_engine": {
+      "module_id": "reader_expectation_engine",
+      "module_name": "读者预期管理引擎",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01: 版本号从旧格式17.0.0迁移至语义化格式1.39.01，统一版本管理系统",
+      "update_summary": "实现读者预期建模、预期颠覆控制、预期管理效果量化验证",
+      "update_details": [
+        "实现ReaderExpectationEngine核心类",
+        "读者预期建模（情节/角色/情感/主题四维预测）",
+        "预期-颠覆-超越五阶段循环",
+        "颠覆时机与强度智能控制",
+        "预期管理效果量化验证",
+        "与剧情进展引擎的闭环反馈",
+        "V1.39.01: 版本号统一迁移至语义化格式"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "预期建模",
+        "颠覆控制",
+        "效果验证",
+        "闭环反馈"
+      ],
+      "capabilities": [
+        "读者预期管理"
+      ],
+      "user_notice": "读者预期引擎已就绪，为写作注入预期管理能力",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "读者预期管理引擎——以作者思维管理读者预期的三段式闭环"
+    },
+    "setting_relationship_engine": {
+      "module_id": "setting_relationship_engine",
+      "module_name": "设定关系引擎",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "自动修复：源文件版本 1.39.01 覆盖旧注册 1.37.01",
+      "update_summary": "实现设定关系图谱、影响力分析、一致性检查和关系建议生成",
+      "update_details": [
+        "实现SettingRelationshipEngine核心类",
+        "设定关系图谱构建与管理",
+        "影响力分析与中心度计算",
+        "设定一致性检查",
+        "关系建议生成与冲突检测"
+      ],
+      "compatible_with": [
+        "1.37.00",
+        "1.37.01",
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "关系图谱",
+        "影响力分析",
+        "一致性检查",
+        "关系建议"
+      ],
+      "capabilities": [
+        "世界观数据关系管理"
+      ],
+      "user_notice": "设定关系引擎已就绪，统一管理世界观数据关系",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable",
+      "description": "设定关系引擎——管理世界观数据的关系图谱和一致性"
+    },
+    "__init__": {
+      "module_id": "__init__",
+      "module_name": "核心包入口",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "V1.39.01: 从 1.38.01 升级至 1.39.01，层级从 core 升级至 v39",
+      "update_summary": "筱溪核心模块包入口，管理即时导入、懒加载映射和启动版本校验",
+      "update_details": [
+        "即时导入系统治理层和版本管理层模块",
+        "懒加载映射写作/增强层符号（PEP 562）",
+        "启动时自动版本校验与自修复",
+        "版本展示功能（横幅/报告/一致性检查）"
+      ],
+      "compatible_with": [
+        "1.38.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "统一导入导出",
+        "懒加载",
+        "版本校验",
+        "自修复"
+      ],
+      "capabilities": [
+        "模块入口管理",
+        "启动版本校验"
+      ],
+      "user_notice": "核心包入口模块，启动时自动执行版本校验",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "setting_catalog_manager": {
+      "module_id": "setting_catalog_manager",
+      "module_name": "setting_catalog_manager",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "替换死板设定系统为灵活设定集，支持动态生长和分类查询",
+      "update_summary": "灵活设定集管理器——10大分类、4级稳定性、动态生长、自动分类",
+      "update_details": [
+        "新增：设定集概念——预估全篇设定总数，初始仅生成稳定设定，预留写作中动态生长空间",
+        "新增：10 大设定分类（背景板/小物品/地图环境/角色/能力/势力/历史/规则/伏笔/其他）",
+        "新增：4 级设定稳定性（fixed/flexible/temporary/to_be_determined），不写死设定避免矛盾",
+        "新增：自动分类决策——关键词规则引擎，武器/物品后缀优先匹配",
+        "新增：章节写作查询接口 query_for_chapter()，按分类/关键词/章节号检索",
+        "新增：写作中动态更新 add_setting/update_setting/remove_setting",
+        "新增：单例模式 + 原子文件写入(tmp→fsync→replace) + 事务回滚机制"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "灵活设定集动态生长",
+        "10大设定分类体系",
+        "4级设定稳定性等级",
+        "自动分类决策引擎",
+        "章节写作设定查询",
+        "写作中动态增删改设定",
+        "设定来源追踪",
+        "原子文件写入",
+        "事务回滚机制"
+      ],
+      "capabilities": [
+        "setting_catalog_management",
+        "setting_classification",
+        "setting_query_for_chapter",
+        "dynamic_setting_growth",
+        "setting_stability_levels"
+      ],
+      "user_notice": "设定集已启用灵活模式，支持写作中动态生长，初始仅生成稳定设定",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stub"
+    },
+    "setting_catalog_query": {
+      "module_id": "setting_catalog_query",
+      "module_name": "setting_catalog_query",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "提供章节写作时的设定集查询接口，轻量级设计",
+      "update_summary": "设定集查询接口——prompt注入、分类检索、写作后自动固化",
+      "update_details": [
+        "新增：format_for_prompt() 将设定集分类摘要格式化为写作 prompt 文本",
+        "新增：query_relevant_settings() 按分类/关键词查询章节相关设定",
+        "新增：update_settings_after_generation() 章节生成后提取新设定并自动分类固化",
+        "新增：add_setting_on_the_fly() 写作过程中随时添加新设定",
+        "设计：轻量级，不依赖 LLM 即可工作，LLM 仅用于自动分类辅助"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.38.01",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "设定集prompt注入",
+        "分类设定检索",
+        "章节生成后设定自动固化",
+        "写作中随时添加设定"
+      ],
+      "capabilities": [
+        "setting_catalog_query",
+        "setting_prompt_injection",
+        "setting_auto_extract_after_generation"
+      ],
+      "user_notice": "设定集查询接口已启用，章节写作时自动注入设定总览",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "enhanced_event_bus": {
+      "module_id": "enhanced_event_bus",
+      "module_name": "增强事件总线",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "工厂函数参数兼容性修复+subscribe/publish/过滤增强",
+      "update_summary": "增强事件总线，支持项目根参数、取消订阅函数、data=关键字兼容",
+      "update_details": [
+        "get_enhanced_event_bus()新增project_root可选参数",
+        "subscribe()返回取消订阅函数（闭包）",
+        "publish()支持data=关键字传载兼容",
+        "过滤谓词异常降级投递而非静默丢失"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "event_bus"
+      ],
+      "features": [
+        "事件聚合",
+        "事件持久化(WAL)",
+        "死信队列(DLQ)",
+        "取消订阅函数",
+        "data=关键字兼容"
+      ],
+      "capabilities": [
+        "松耦合组件通信",
+        "事件聚合",
+        "可靠事件投递"
+      ],
+      "user_notice": "增强事件总线已就绪，支持取消订阅和data=关键字兼容",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "dynamic_core_protection": {
+      "module_id": "dynamic_core_protection",
+      "module_name": "动态核心文件保护",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "修复缺少import os+单例竞态+数据库恢复+延迟写入",
+      "update_summary": "动态核心文件保护系统，支持四级保护梯度和自学习",
+      "update_details": [
+        "添加import os修复WAL写入静默失败",
+        "线程安全单例模式（双重检查锁定）",
+        "数据库损坏恢复机制（备份+恢复+空启动）",
+        "延迟写入策略（_mark_dirty+后台flush）"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "四级保护梯度",
+        "文件关键性评分",
+        "保护策略自学习",
+        "依赖图自动构建",
+        "数据库损坏恢复",
+        "延迟写入"
+      ],
+      "capabilities": [
+        "核心文件保护",
+        "保护决策可解释",
+        "安全降级通道"
+      ],
+      "user_notice": "动态核心保护已就绪，支持数据库损坏恢复和延迟写入",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "context_builder": {
+      "module_id": "context_builder",
+      "module_name": "上下文构建器",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "修复task_plan NameError+缓存失效追踪设定集",
+      "update_summary": "上下文构建器，管理写作上下文的组装和token预算",
+      "update_details": [
+        "修复self.task_plan属性安全访问",
+        "缓存依赖追踪新增setting_catalog.json和setting_ledger.json",
+        "token预算覆写Bug修复（使用模型感知计算值）"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "setting_ledger_manager",
+        "setting_catalog_query"
+      ],
+      "features": [
+        "上下文组装",
+        "token预算",
+        "缓存失效",
+        "设定集集成"
+      ],
+      "capabilities": [
+        "写作上下文管理",
+        "token预算控制"
+      ],
+      "user_notice": "上下文构建器已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "quality_inspector": {
+      "module_id": "quality_inspector",
+      "module_name": "质量检查器",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "修复10处硬编码score>=60绕过配置阈值+题材一致性检查参数缺失",
+      "update_summary": "质量检查器，多维度质量评估和质检",
+      "update_details": [
+        "10处硬编码60分替换为self.quality_pass_threshold",
+        "题材一致性检查添加缺失参数",
+        "叙事节奏检查修复过早return跳过11/13项检查"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "setting_ledger_manager"
+      ],
+      "features": [
+        "多维度质检",
+        "配置化阈值",
+        "题材一致性",
+        "叙事节奏"
+      ],
+      "capabilities": [
+        "写作质量保障",
+        "质检报告"
+      ],
+      "user_notice": "质量检查器已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "setting_conflict_engine": {
+      "module_id": "setting_conflict_engine",
+      "module_name": "设定冲突引擎",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "修复缺少Callable导入+中文数字解析+线程安全",
+      "update_summary": "设定冲突检测引擎，支持规则+LLM双校验",
+      "update_details": [
+        "添加Callable类型导入",
+        "修复中文数字解析算法",
+        "线程安全锁保护共享状态"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [
+        "规则检测",
+        "LLM增强检测",
+        "中文数字解析",
+        "线程安全"
+      ],
+      "capabilities": [
+        "设定冲突检测",
+        "冲突修复计划"
+      ],
+      "user_notice": "设定冲突引擎已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "chapter_writing_planner": {
+      "module_id": "chapter_writing_planner",
+      "module_name": "章节写作规划器",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "修复novelty_id拼写错误+LLM策略增强",
+      "update_summary": "章节写作规划器，管理章节生成的LLM调用策略",
+      "update_details": [
+        "修复novelty_id拼写错误",
+        "LLM策略增强（作者视角审查、深度思考、风格漂移反馈）"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "chapter_generator"
+      ],
+      "features": [
+        "LLM调用策略",
+        "作者视角审查",
+        "深度思考",
+        "风格漂移反馈"
+      ],
+      "capabilities": [
+        "章节写作规划",
+        "LLM策略管理"
+      ],
+      "user_notice": "章节写作规划器已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "setting_change_propagator": {
+      "module_id": "setting_change_propagator",
+      "module_name": "设定变更传播器",
+      "version": "1.39.04",
+      "layer": "v39",
+      "update_date": "2026-08-17",
+      "update_reason": "修复self._log未定义",
+      "update_summary": "设定变更传播器，管理设定变更的级联传播",
+      "update_details": [
+        "修复self._log未定义错误",
+        "三阶段回调适配机制"
+      ],
+      "compatible_with": [
+        "1.31.00",
+        "1.32.00",
+        "1.33.00",
+        "1.34.00",
+        "1.35.00",
+        "1.36.00",
+        "1.37.00",
+        "1.38.00",
+        "1.39.01",
+        "1.39.04"
+      ],
+      "dependencies": [
+        "setting_ledger_manager",
+        "event_bus"
+      ],
+      "features": [
+        "级联传播",
+        "三阶段回调"
+      ],
+      "capabilities": [
+        "设定变更传播"
+      ],
+      "user_notice": "设定变更传播器已就绪",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "capability_association_hub": {
+      "module_id": "capability_association_hub",
+      "module_name": "capability_association_hub",
+      "version": "1.31.00",
+      "layer": "v31",
+      "update_date": "2026-09-10",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.31.00"
+      ],
+      "compatible_with": [
+        "1.31.00"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "volume_key_node_engine": {
+      "module_id": "volume_key_node_engine",
+      "module_name": "volume_key_node_engine",
+      "version": "1.39.01",
+      "layer": "v39",
+      "update_date": "2026-09-10",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.39.01"
+      ],
+      "compatible_with": [
+        "1.39.01"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "cross_module_coordinator": {
+      "module_id": "cross_module_coordinator",
+      "module_name": "cross_module_coordinator",
+      "version": "1.39.05",
+      "layer": "v31",
+      "update_date": "2026-09-10",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.39.05"
+      ],
+      "compatible_with": [
+        "1.39.05"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "outline_enhancement_engine": {
+      "module_id": "outline_enhancement_engine",
+      "module_name": "outline_enhancement_engine",
+      "version": "1.0.00",
+      "layer": "core",
+      "update_date": "2026-09-10",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.0.00"
+      ],
+      "compatible_with": [
+        "1.0.00"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "production"
+    },
+    "log_compat": {
+      "module_id": "log_compat",
+      "module_name": "log_compat",
+      "version": "1.39.04",
+      "layer": "core",
+      "update_date": "2026-10-03",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.39.04"
+      ],
+      "compatible_with": [
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "degradation_contract": {
+      "module_id": "degradation_contract",
+      "module_name": "degradation_contract",
+      "version": "1.39.04",
+      "layer": "core",
+      "update_date": "2026-10-03",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.39.04"
+      ],
+      "compatible_with": [
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "schema_guard": {
+      "module_id": "schema_guard",
+      "module_name": "schema_guard",
+      "version": "1.39.04",
+      "layer": "core",
+      "update_date": "2026-10-03",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.39.04"
+      ],
+      "compatible_with": [
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "regression_asset_contract_engine": {
+      "module_id": "regression_asset_contract_engine",
+      "module_name": "regression_asset_contract_engine",
+      "version": "1.39.12",
+      "layer": "v31",
+      "update_date": "2026-10-06",
+      "update_reason": "自动修复：源文件版本 1.39.12 覆盖旧注册 1.39.04",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.39.04"
+      ],
+      "compatible_with": [
+        "1.39.04"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "opening_semantic_llm": {
+      "module_id": "opening_semantic_llm",
+      "module_name": "opening_semantic_llm",
+      "version": "1.1.02",
+      "layer": "core",
+      "update_date": "2026-12-09",
+      "update_reason": "自动修复：源文件版本 1.1.02 覆盖旧注册 1.1.01",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.0.00"
+      ],
+      "compatible_with": [
+        "1.0.00"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "event_bus_bridge": {
+      "module_id": "event_bus_bridge",
+      "module_name": "event_bus_bridge",
+      "version": "1.39.11",
+      "layer": "v39",
+      "update_date": "2026-10-09",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.39.11"
+      ],
+      "compatible_with": [
+        "1.39.11"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "density_auditor": {
+      "module_id": "density_auditor",
+      "module_name": "density_auditor",
+      "version": "1.40.00",
+      "layer": "core",
+      "update_date": "2026-10-10",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.40.00"
+      ],
+      "compatible_with": [
+        "1.40.00"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    },
+    "plot_flow_session": {
+      "module_id": "plot_flow_session",
+      "module_name": "plot_flow_session",
+      "version": "1.40.00",
+      "layer": "core",
+      "update_date": "2026-10-10",
+      "update_reason": "自动注册：启动校验发现新模块",
+      "update_summary": "版本校验自动注册",
+      "update_details": [
+        "源文件版本: 1.40.00"
+      ],
+      "compatible_with": [
+        "1.40.00"
+      ],
+      "dependencies": [],
+      "features": [],
+      "capabilities": [],
+      "user_notice": "",
+      "breaking_changes": [],
+      "migration_guide": null,
+      "author": "筱溪开发团队",
+      "status": "stable"
+    }
+  },
+  "changelog": [
+    {
+      "version": "1.31.00",
+      "date": "2026-06-21",
+      "layer": "系统治理层+写作智能层",
+      "title": "系统基础架构建立",
+      "changes": [
+        "建立事件总线、能力注册、健康监控、自愈、资源治理",
+        "建立写作智能中枢、增强Prompt引擎、跨作品学习、增强叙事引擎"
+      ],
+      "improvements": [],
+      "fixes": [],
+      "notes": [
+        "这是筱溪增强系统的第一个版本，建立了分层架构基础"
+      ]
+    },
+    {
+      "version": "1.32.00",
+      "date": "2026-06-21",
+      "layer": "写作增强层",
+      "title": "多遍生成与风格迁移",
+      "changes": [
+        "新增多遍生成引擎（6-pass迭代）",
+        "新增风格迁移引擎（12维风格指纹）",
+        "新增深度上下文感知（智能压缩+跨章节记忆）",
+        "新增写作协同增强层（6种协同模式）"
+      ],
+      "improvements": [
+        "生成质量通过迭代显著提升"
+      ],
+      "fixes": [],
+      "notes": [
+        "1.32.00专注于生成过程的优化"
+      ]
+    },
+    {
+      "version": "1.33.00",
+      "date": "2026-06-21",
+      "layer": "极限增强层",
+      "title": "生成核心极限增强",
+      "changes": [
+        "新增生成核心增强器（动态温度+反模式数据库）",
+        "新增预测性质检系统（11维雷达评分）",
+        "新增智能编排系统（A/B测试+元学习）",
+        "新增1.33.00统一增强入口"
+      ],
+      "improvements": [
+        "生成参数和质量预测能力大幅提升"
+      ],
+      "fixes": [],
+      "notes": [
+        "1.33.00是极限增强的关键版本"
+      ]
+    },
+    {
+      "version": "1.34.00",
+      "date": "2026-06-21",
+      "layer": "内容质量层",
+      "title": "内容质量直接提升",
+      "changes": [
+        "新增写作技巧注入系统（10种专业技巧）",
+        "新增角色声音系统（声音指纹）",
+        "新增场景架构引擎（8种场景类型）",
+        "新增情感共鸣引擎（13种情感锚点）",
+        "新增Prompt深度工程（4层增强）",
+        "新增内容质量统一入口"
+      ],
+      "improvements": [
+        "Prompt内容质量显著提升"
+      ],
+      "fixes": [],
+      "notes": [
+        "1.34.00开始直接干预生成内容质量，但触发机制较死板"
+      ]
+    },
+    {
+      "version": "1.35.00",
+      "date": "2026-06-21",
+      "layer": "深度增强层",
+      "title": "Prompt架构与Hook机制",
+      "changes": [
+        "新增Prompt架构重构引擎（分层架构+Token预算）",
+        "新增生成Hook引擎（8挂载点+5内置Hook）",
+        "新增文学深度引擎（12修辞+50意象）",
+        "新增1.35.00统一增强入口"
+      ],
+      "improvements": [
+        "Prompt结构和文学性显著提升"
+      ],
+      "fixes": [],
+      "notes": [
+        "1.35.00解决了Prompt线性拼接和缺乏文学性的问题"
+      ]
+    },
+    {
+      "version": "1.36.00",
+      "date": "2026-06-21",
+      "layer": "智能自适应层",
+      "title": "从死板触发到智能自适应",
+      "changes": [
+        "新增智能上下文分析引擎（替代关键词匹配）",
+        "新增自适应触发决策系统（替代固定映射）",
+        "新增写作学习接口（用户驱动技巧进化）",
+        "新增1.36.00统一增强入口"
+      ],
+      "improvements": [
+        "技巧触发从关键词匹配升级为语义分析",
+        "技巧选择从固定映射升级为自适应决策",
+        "新增用户学习接口支持技巧进化"
+      ],
+      "fixes": [
+        "解决了V3.4/V3.5触发机制死板的问题"
+      ],
+      "notes": [
+        "1.36.00是触发机制的根本性升级"
+      ]
+    },
+    {
+      "version": "1.37.00",
+      "date": "2026-06-21",
+      "layer": "深度集成层",
+      "title": "修复断裂+新增模块",
+      "changes": [
+        "修复6个断裂点（4个高严重度）——增强内容真正注入生成流程",
+        "新增叙事连贯性引擎（8维度连贯性检查）",
+        "新增读者体验优化器（可读性+节奏+钩子）",
+        "新增动态风格进化引擎（风格自然演变）",
+        "新增1.37.00统一增强入口（15-Phase管线）"
+      ],
+      "improvements": [
+        "增强内容不再被丢弃，真正注入到LLM prompt中",
+        "跨章节一致性得到保障",
+        "读者体验显著提升",
+        "风格随叙事自然演变"
+      ],
+      "fixes": [
+        "修复：_v35_enhanced_prompt写入但chapter_generator从不读取",
+        "修复：_build_chapter_prompt完全独立于增强模块",
+        "修复：semantic_profile和trigger_plan未注入最终prompt",
+        "修复：content_quality_unifier的产出被丢弃"
+      ],
+      "notes": [
+        "1.37.00是最关键的修复版本，解决了增强模块与核心流程的断裂"
+      ]
+    },
+    {
+      "version": "1.38.00",
+      "date": "2026-06-21",
+      "layer": "版本管理层",
+      "title": "统一版本信息管理",
+      "changes": [
+        "新增版本注册中心（统一管理所有模块版本）",
+        "为所有模块建立标准化版本信息",
+        "实现版本兼容性检查",
+        "建立版本变更日志系统"
+      ],
+      "improvements": [
+        "版本信息从分散变为集中管理",
+        "版本格式从不一致变为统一",
+        "新增更新提示记录"
+      ],
+      "fixes": [
+        "修复：narrative_coherence_engine版本格式不一致（3.7.0 vs 1.37.00）",
+        "修复：prompt_architecture_engine缺少独立版本变量",
+        "修复：dynamic_style_evolution缺少模块级VERSION常量"
+      ],
+      "notes": [
+        "1.38.00专注于版本管理的标准化和统一化"
+      ]
+    },
+    {
+      "version": "1.38.01",
+      "date": "2026-06-21",
+      "layer": "版本管理层",
+      "title": "版本信息全面统一修复+自维护架构",
+      "changes": [
+        "为19个1.34.00-1.38.00模块注入完整的标准化版本信息块",
+        "在version_registry注册chapter_generator和version_sync",
+        "在__init__.py新增版本展示功能（5个便捷函数）",
+        "__init__.py导出version_sync模块",
+        "version_sync.py全面增强：不再跳过自身和__init__.py、新增__author__扫描",
+        "新增维护提示系统（MAINTENANCE_HINTS）——每个问题都有详细修复步骤",
+        "新增版本更新检查清单生成器（generate_update_checklist）",
+        "新增新增模块向导（generate_new_module_guide）",
+        "新增启动时版本校验钩子（_version_check_on_startup）",
+        "新增show_maintenance_guide()便捷函数"
+      ],
+      "improvements": [
+        "版本横幅新增一致性状态实时检查",
+        "version_sync.py和version_registry.py自身也纳入版本管理",
+        "所有验证方法默认包含特殊文件扫描",
+        "验证报告包含综合维护指南（maintenance_guide）"
+      ],
+      "fixes": [
+        "修复：17个V3.1-V3.3文件__layer__值错误（版本号→层级标识符）",
+        "修复：narrative_coherence_engine版本格式（3.7.0→1.37.00）",
+        "修复：narrative_coherence_engine_fixed.py版本格式和作者信息",
+        "修复：v35/v36/v37_ultimate_enhancer缺失__layer__/__status__等变量",
+        "修复：__init__.py版本号格式不统一（3.8.0-enhanced→1.38.01）",
+        "修复：version_sync.py和version_registry.py自身版本号滞后"
+      ],
+      "notes": [
+        "1.38.01建立了完整的版本自维护架构，后续维护者可通过检查清单和向导轻松更新版本"
+      ]
+    }
+  ]
+}

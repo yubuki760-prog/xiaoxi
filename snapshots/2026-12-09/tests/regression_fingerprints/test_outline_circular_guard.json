@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_circular_guard.py": {
+      "class_count": 7,
+      "file_name": "tests/test_outline_circular_guard.py",
+      "last_modified": 1796803778.0152335,
+      "line_count": 203,
+      "md5": "1796270966a92d6fcc965b411a33840d",
+      "method_count": 14,
+      "size": 9177,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_circular_guard",
+  "schema_version": 2
+}

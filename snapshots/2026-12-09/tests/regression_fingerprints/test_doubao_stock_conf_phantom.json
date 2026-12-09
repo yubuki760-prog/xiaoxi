@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_doubao_stock_conf_phantom.py": {
+      "class_count": 0,
+      "file_name": "tests/test_doubao_stock_conf_phantom.py",
+      "last_modified": 1791751474.52939,
+      "line_count": 48,
+      "md5": "b34e89bef97c36dda194ffe1b5958f2b",
+      "method_count": 3,
+      "size": 2167,
+      "version_tags": []
+    }
+  },
+  "group": "test_doubao_stock_conf_phantom",
+  "schema_version": 2
+}

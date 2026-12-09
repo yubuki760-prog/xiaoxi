@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_thinking_log_signature.py": {
+      "class_count": 0,
+      "file_name": "tests/test_thinking_log_signature.py",
+      "last_modified": 1796239487.5072942,
+      "line_count": 65,
+      "md5": "1700a6bc7f198462aed73a97a0f1016d",
+      "method_count": 4,
+      "size": 2641,
+      "version_tags": []
+    }
+  },
+  "group": "test_thinking_log_signature",
+  "schema_version": 2
+}

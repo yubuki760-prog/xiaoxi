@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_personality_lock_reentrancy.py": {
+      "class_count": 0,
+      "file_name": "tests/test_personality_lock_reentrancy.py",
+      "last_modified": 1796214169.8765302,
+      "line_count": 64,
+      "md5": "8c53777a1068781c4ed7524243ec1b42",
+      "method_count": 5,
+      "size": 2405,
+      "version_tags": []
+    }
+  },
+  "group": "test_personality_lock_reentrancy",
+  "schema_version": 2
+}

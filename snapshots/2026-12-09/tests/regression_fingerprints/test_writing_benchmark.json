@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_benchmark.py": {
+      "class_count": 1,
+      "file_name": "tests/test_writing_benchmark.py",
+      "last_modified": 1796570958.0995,
+      "line_count": 392,
+      "md5": "702e69d1fdca8b1e38960b8d0df23e44",
+      "method_count": 23,
+      "size": 16444,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_benchmark",
+  "schema_version": 2
+}

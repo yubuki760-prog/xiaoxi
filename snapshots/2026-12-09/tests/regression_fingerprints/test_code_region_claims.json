@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_code_region_claims.py": {
+      "class_count": 0,
+      "file_name": "tests/test_code_region_claims.py",
+      "last_modified": 1796659190.0496335,
+      "line_count": 120,
+      "md5": "50db9204cdbe9a94cbb1856117e38018",
+      "method_count": 10,
+      "size": 4683,
+      "version_tags": []
+    }
+  },
+  "group": "test_code_region_claims",
+  "schema_version": 2
+}

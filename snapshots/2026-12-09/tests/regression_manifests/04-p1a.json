@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "04-p1a",
+  "name": "开篇去题材硬分支（题材软化P1a）",
+  "purpose": "题材软化改革 P1a：开篇引擎题材渲染块改读项目指导包/通用规则，源码级禁词锁死题材应对手段回流(N4)",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_genre_soften_p1.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

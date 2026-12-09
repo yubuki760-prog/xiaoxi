@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_incremental_revision.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_incremental_revision.py",
+      "last_modified": 1792395723.5681217,
+      "line_count": 108,
+      "md5": "26bd3214d0f0348a456ff0d7e1d378bb",
+      "method_count": 6,
+      "size": 4985,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_incremental_revision",
+  "schema_version": 2
+}

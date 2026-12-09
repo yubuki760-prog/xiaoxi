@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_protagonist_name_cascade.py": {
+      "class_count": 0,
+      "file_name": "tests/test_protagonist_name_cascade.py",
+      "last_modified": 1796795874.5716505,
+      "line_count": 148,
+      "md5": "9c53b2754187de0e4bbc0990b006839b",
+      "method_count": 11,
+      "size": 6329,
+      "version_tags": []
+    }
+  },
+  "group": "test_protagonist_name_cascade",
+  "schema_version": 2
+}

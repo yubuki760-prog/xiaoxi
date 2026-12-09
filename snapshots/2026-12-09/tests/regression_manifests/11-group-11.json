@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "11-group-11",
+  "name": "需求漂移字数章数保真",
+  "purpose": "防止用户显式字数/章数被静默放大（双提取 max()）、兜底硬编码 10w 冒充、显式章数被重算覆盖；锚点优先合并+分歧告警、兜底正则回收/待确认、显式保真+冲突裁决、中途字数目标补消费。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_demand_fidelity_spec_words.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

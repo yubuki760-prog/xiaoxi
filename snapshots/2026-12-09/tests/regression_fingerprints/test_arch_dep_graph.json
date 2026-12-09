@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arch_dep_graph.py": {
+      "class_count": 0,
+      "file_name": "tests/test_arch_dep_graph.py",
+      "last_modified": 1796373524.496586,
+      "line_count": 120,
+      "md5": "03af61e62a850580736bf7e9b0ff3be7",
+      "method_count": 9,
+      "size": 4595,
+      "version_tags": []
+    }
+  },
+  "group": "test_arch_dep_graph",
+  "schema_version": 2
+}

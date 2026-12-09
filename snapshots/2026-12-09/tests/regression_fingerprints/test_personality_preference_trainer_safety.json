@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_personality_preference_trainer_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_personality_preference_trainer_safety.py",
+      "last_modified": 1796735471.4237635,
+      "line_count": 58,
+      "md5": "3b0633196a52bd942542ca644752ddd2",
+      "method_count": 5,
+      "size": 2153,
+      "version_tags": []
+    }
+  },
+  "group": "test_personality_preference_trainer_safety",
+  "schema_version": 2
+}

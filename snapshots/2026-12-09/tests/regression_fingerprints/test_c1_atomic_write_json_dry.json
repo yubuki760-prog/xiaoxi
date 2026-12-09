@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_c1_atomic_write_json_dry.py": {
+      "class_count": 5,
+      "file_name": "tests/test_c1_atomic_write_json_dry.py",
+      "last_modified": 1796751899.3897834,
+      "line_count": 377,
+      "md5": "5dd2edb04a76baa8677756b968655f5a",
+      "method_count": 41,
+      "size": 13866,
+      "version_tags": [
+        "V19.5"
+      ]
+    }
+  },
+  "group": "test_c1_atomic_write_json_dry",
+  "schema_version": 2
+}

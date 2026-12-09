@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_doubao_audit_log_phantom.py": {
+      "class_count": 0,
+      "file_name": "tests/test_doubao_audit_log_phantom.py",
+      "last_modified": 1791449477.514139,
+      "line_count": 42,
+      "md5": "7f5916747de7abf227c2b7ed6b86838d",
+      "method_count": 1,
+      "size": 1684,
+      "version_tags": []
+    }
+  },
+  "group": "test_doubao_audit_log_phantom",
+  "schema_version": 2
+}

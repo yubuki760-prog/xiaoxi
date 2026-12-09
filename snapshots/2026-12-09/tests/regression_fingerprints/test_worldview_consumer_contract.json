@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_worldview_consumer_contract.py": {
+      "class_count": 1,
+      "file_name": "tests/test_worldview_consumer_contract.py",
+      "last_modified": 1796811911.1744246,
+      "line_count": 91,
+      "md5": "5d8675132e50f59b1a631606b1756241",
+      "method_count": 9,
+      "size": 3887,
+      "version_tags": []
+    }
+  },
+  "group": "test_worldview_consumer_contract",
+  "schema_version": 2
+}

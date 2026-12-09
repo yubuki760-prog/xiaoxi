@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_video_watching_cli_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_video_watching_cli_contract.py",
+      "last_modified": 1796810065.1994858,
+      "line_count": 25,
+      "md5": "8cdf6f8804dee289c5888f0f6087b110",
+      "method_count": 2,
+      "size": 701,
+      "version_tags": []
+    }
+  },
+  "group": "test_video_watching_cli_contract",
+  "schema_version": 2
+}

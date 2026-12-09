@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prompt_required_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prompt_required_evidence.py",
+      "last_modified": 1796567909.2939587,
+      "line_count": 58,
+      "md5": "bd9e2661e4a40fc5552f29914c57b0af",
+      "method_count": 3,
+      "size": 2784,
+      "version_tags": []
+    }
+  },
+  "group": "test_prompt_required_evidence",
+  "schema_version": 2
+}

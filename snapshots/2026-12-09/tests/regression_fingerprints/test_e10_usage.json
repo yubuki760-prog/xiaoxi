@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_e10_usage.py": {
+      "class_count": 1,
+      "file_name": "tests/test_e10_usage.py",
+      "last_modified": 1796741865.250383,
+      "line_count": 94,
+      "md5": "3112c55a6aa4a60c07219004abe12f9c",
+      "method_count": 6,
+      "size": 4207,
+      "version_tags": []
+    }
+  },
+  "group": "test_e10_usage",
+  "schema_version": 2
+}

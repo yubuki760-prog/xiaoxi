@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "01-group-1",
+  "name": "测试运行时护栏自测",
+  "purpose": "实证 tests/conftest.py 三大护栏真实生效：测试进兜底=失败、外网拦截、存储隔离（护栏失守=全体绿灯失去信号价值）",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_runtime_guard_selftest.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

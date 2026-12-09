@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "07-p4",
+  "name": "知识库下线资料库（题材软化P4）",
+  "purpose": "题材软化改革 P4：题材知识库（叙事范式/动态适配/范式内置）下线为资料库不再进生成链，源码锁防题材应对手段回流(N4)，书名/策略/建议通用化(N1)",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_genre_soften_p4.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

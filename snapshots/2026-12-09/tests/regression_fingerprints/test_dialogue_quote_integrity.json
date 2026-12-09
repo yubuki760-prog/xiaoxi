@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_dialogue_quote_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_dialogue_quote_integrity.py",
+      "last_modified": 1796743572.1946936,
+      "line_count": 33,
+      "md5": "77d067fdda9c9670f6faf3058e98272a",
+      "method_count": 3,
+      "size": 1205,
+      "version_tags": []
+    }
+  },
+  "group": "test_dialogue_quote_integrity",
+  "schema_version": 2
+}

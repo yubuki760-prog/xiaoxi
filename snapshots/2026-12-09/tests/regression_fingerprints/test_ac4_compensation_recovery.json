@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac4_compensation_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_ac4_compensation_recovery.py",
+      "last_modified": 1796711891.794255,
+      "line_count": 142,
+      "md5": "d40f9c78ec5d087ee7e9092514c736f1",
+      "method_count": 4,
+      "size": 6273,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac4_compensation_recovery",
+  "schema_version": 2
+}

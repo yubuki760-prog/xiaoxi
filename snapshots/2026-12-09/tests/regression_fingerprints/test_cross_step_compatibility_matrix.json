@@ -1,0 +1,19 @@
+{
+  "fingerprints": {
+    "tests/test_cross_step_compatibility_matrix.py": {
+      "class_count": 0,
+      "file_name": "tests/test_cross_step_compatibility_matrix.py",
+      "last_modified": 1791751473.861221,
+      "line_count": 269,
+      "md5": "2f10a6041def374d1bc9d9ee5157e279",
+      "method_count": 11,
+      "size": 11487,
+      "version_tags": [
+        "V17.0",
+        "V8.0"
+      ]
+    }
+  },
+  "group": "test_cross_step_compatibility_matrix",
+  "schema_version": 2
+}

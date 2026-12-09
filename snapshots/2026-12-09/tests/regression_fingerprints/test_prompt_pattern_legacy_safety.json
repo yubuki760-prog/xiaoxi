@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prompt_pattern_legacy_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prompt_pattern_legacy_safety.py",
+      "last_modified": 1796816461.3679402,
+      "line_count": 63,
+      "md5": "81954b43c51ed86179e88069825403e1",
+      "method_count": 4,
+      "size": 2373,
+      "version_tags": []
+    }
+  },
+  "group": "test_prompt_pattern_legacy_safety",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_compliance_gate.py": {
+      "class_count": 5,
+      "file_name": "tests/test_compliance_gate.py",
+      "last_modified": 1796365338.7202766,
+      "line_count": 188,
+      "md5": "b2daebcfee0f920789deec608b31a47c",
+      "method_count": 20,
+      "size": 8364,
+      "version_tags": []
+    }
+  },
+  "group": "test_compliance_gate",
+  "schema_version": 2
+}

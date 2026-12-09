@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_a8_e0203_init_defaults.py": {
+      "class_count": 0,
+      "file_name": "tests/test_a8_e0203_init_defaults.py",
+      "last_modified": 1792344269.0754943,
+      "line_count": 116,
+      "md5": "986fdd5169383a08a3d9c97b59a33c37",
+      "method_count": 5,
+      "size": 4971,
+      "version_tags": []
+    }
+  },
+  "group": "test_a8_e0203_init_defaults",
+  "schema_version": 2
+}

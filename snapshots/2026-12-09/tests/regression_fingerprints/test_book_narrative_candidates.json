@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_narrative_candidates.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_narrative_candidates.py",
+      "last_modified": 1796791393.2934017,
+      "line_count": 133,
+      "md5": "0e9fb7e75c64c1e69b5b4eb12d940759",
+      "method_count": 13,
+      "size": 6424,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_narrative_candidates",
+  "schema_version": 2
+}

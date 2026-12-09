@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_strategy_registration.py": {
+      "class_count": 1,
+      "file_name": "tests/test_opening_strategy_registration.py",
+      "last_modified": 1791751474.5582876,
+      "line_count": 70,
+      "md5": "b5b488be369056f7709a066e66f5e9f5",
+      "method_count": 7,
+      "size": 3129,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_strategy_registration",
+  "schema_version": 2
+}

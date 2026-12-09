@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_thematic_consistency_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_thematic_consistency_wiring.py",
+      "last_modified": 1796815041.7036622,
+      "line_count": 59,
+      "md5": "b4ceb92f77ad187109e41319323f0ac0",
+      "method_count": 3,
+      "size": 2644,
+      "version_tags": []
+    }
+  },
+  "group": "test_thematic_consistency_wiring",
+  "schema_version": 2
+}

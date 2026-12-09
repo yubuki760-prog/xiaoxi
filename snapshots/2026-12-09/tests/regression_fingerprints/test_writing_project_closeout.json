@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_project_closeout.py": {
+      "class_count": 8,
+      "file_name": "tests/test_writing_project_closeout.py",
+      "last_modified": 1796561686.948653,
+      "line_count": 229,
+      "md5": "ffb1601d364d5aa23f22d7c88cd91c4b",
+      "method_count": 26,
+      "size": 7899,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_project_closeout",
+  "schema_version": 2
+}

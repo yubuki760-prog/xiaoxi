@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_fidelity_spec_words.py": {
+      "class_count": 5,
+      "file_name": "tests/test_demand_fidelity_spec_words.py",
+      "last_modified": 1796304684.694459,
+      "line_count": 152,
+      "md5": "cd165a1592a70fb83f473a227288c677",
+      "method_count": 18,
+      "size": 5532,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_fidelity_spec_words",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_gui_shutdown_log_compat.py": {
+      "class_count": 3,
+      "file_name": "tests/test_gui_shutdown_log_compat.py",
+      "last_modified": 1796620862.9120347,
+      "line_count": 105,
+      "md5": "1d81ddacf34ad73ad8b32689d569f37c",
+      "method_count": 11,
+      "size": 2886,
+      "version_tags": []
+    }
+  },
+  "group": "test_gui_shutdown_log_compat",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_publish_chapter_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_publish_chapter_integrity.py",
+      "last_modified": 1796812989.6472828,
+      "line_count": 147,
+      "md5": "ca74c6504e7a05aa969e44e98e6fc2bf",
+      "method_count": 8,
+      "size": 5290,
+      "version_tags": []
+    }
+  },
+  "group": "test_publish_chapter_integrity",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_entry_ipc.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_entry_ipc.py",
+      "last_modified": 1796703969.7143512,
+      "line_count": 88,
+      "md5": "e3f966987d4c118f6c9c9d4ee80c7f4b",
+      "method_count": 6,
+      "size": 3673,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_entry_ipc",
+  "schema_version": 2
+}

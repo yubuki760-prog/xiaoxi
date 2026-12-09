@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_acceptance_payload.py": {
+      "class_count": 3,
+      "file_name": "tests/test_quality_acceptance_payload.py",
+      "last_modified": 1796732887.0581646,
+      "line_count": 157,
+      "md5": "2d80358f5cac883216dba489c24debba",
+      "method_count": 14,
+      "size": 6181,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_acceptance_payload",
+  "schema_version": 2
+}

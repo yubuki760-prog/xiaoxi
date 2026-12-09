@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task6_subscriber_protection.py": {
+      "class_count": 2,
+      "file_name": "tests/test_task6_subscriber_protection.py",
+      "last_modified": 1796717692.0300777,
+      "line_count": 121,
+      "md5": "593181e60527bfbf9afb92f3edf2a0d5",
+      "method_count": 16,
+      "size": 4504,
+      "version_tags": []
+    }
+  },
+  "group": "test_task6_subscriber_protection",
+  "schema_version": 2
+}

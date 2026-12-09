@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_ai_controller_arc_routing.py": {
+      "class_count": 1,
+      "file_name": "tests/test_ai_controller_arc_routing.py",
+      "last_modified": 1796818850.6968489,
+      "line_count": 342,
+      "md5": "a9216f95218cc63295a543fc432b3441",
+      "method_count": 14,
+      "size": 15524,
+      "version_tags": [
+        "V21.0"
+      ]
+    }
+  },
+  "group": "test_ai_controller_arc_routing",
+  "schema_version": 2
+}

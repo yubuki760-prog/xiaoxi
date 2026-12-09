@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_run11_continuity_soft.py": {
+      "class_count": 2,
+      "file_name": "tests/test_run11_continuity_soft.py",
+      "last_modified": 1796280921.6766434,
+      "line_count": 65,
+      "md5": "4c75f5ddbe8303dc981853089d4a3f49",
+      "method_count": 6,
+      "size": 2922,
+      "version_tags": []
+    }
+  },
+  "group": "test_run11_continuity_soft",
+  "schema_version": 2
+}

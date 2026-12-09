@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_unified_fact_pipeline.py": {
+      "class_count": 5,
+      "file_name": "tests/test_unified_fact_pipeline.py",
+      "last_modified": 1796291529.972249,
+      "line_count": 134,
+      "md5": "c2454443a9de27c3a1ab79b13b7f5786",
+      "method_count": 13,
+      "size": 5889,
+      "version_tags": []
+    }
+  },
+  "group": "test_unified_fact_pipeline",
+  "schema_version": 2
+}

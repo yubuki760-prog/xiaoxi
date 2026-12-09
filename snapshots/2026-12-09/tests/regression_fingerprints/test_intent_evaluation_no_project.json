@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_intent_evaluation_no_project.py": {
+      "class_count": 2,
+      "file_name": "tests/test_intent_evaluation_no_project.py",
+      "last_modified": 1796806766.1931322,
+      "line_count": 198,
+      "md5": "ce9ac2a2891fcb89fa4f0f10f7887604",
+      "method_count": 22,
+      "size": 8561,
+      "version_tags": []
+    }
+  },
+  "group": "test_intent_evaluation_no_project",
+  "schema_version": 2
+}

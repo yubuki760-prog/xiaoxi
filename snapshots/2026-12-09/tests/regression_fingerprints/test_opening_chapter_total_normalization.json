@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_chapter_total_normalization.py": {
+      "class_count": 1,
+      "file_name": "tests/test_opening_chapter_total_normalization.py",
+      "last_modified": 1796825105.6010368,
+      "line_count": 40,
+      "md5": "6e7a4734586916db5f006550714745bf",
+      "method_count": 3,
+      "size": 1968,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_chapter_total_normalization",
+  "schema_version": 2
+}

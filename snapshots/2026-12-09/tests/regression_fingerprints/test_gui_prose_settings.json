@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_gui_prose_settings.py": {
+      "class_count": 0,
+      "file_name": "tests/test_gui_prose_settings.py",
+      "last_modified": 1796656982.1544497,
+      "line_count": 47,
+      "md5": "c6686a65592fbcd5898c97e837cb8b79",
+      "method_count": 2,
+      "size": 1918,
+      "version_tags": []
+    }
+  },
+  "group": "test_gui_prose_settings",
+  "schema_version": 2
+}

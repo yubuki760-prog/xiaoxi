@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_chat_command_route.py": {
+      "class_count": 3,
+      "file_name": "tests/test_writing_chat_command_route.py",
+      "last_modified": 1796631832.5095541,
+      "line_count": 85,
+      "md5": "dea07e3536eb0f9504d0e3faa4bd0543",
+      "method_count": 11,
+      "size": 3137,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_chat_command_route",
+  "schema_version": 2
+}

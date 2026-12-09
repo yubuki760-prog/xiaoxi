@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_preference_learning.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_preference_learning.py",
+      "last_modified": 1796647650.7785578,
+      "line_count": 218,
+      "md5": "0a1467620ef6ea62cf626ba77f9afd83",
+      "method_count": 11,
+      "size": 8883,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_preference_learning",
+  "schema_version": 2
+}

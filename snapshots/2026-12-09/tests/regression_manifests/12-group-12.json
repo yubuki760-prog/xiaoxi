@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "12-group-12",
+  "name": "需求漂移生成保真",
+  "purpose": "防止 narrative_pov 不进生成 prompt、writing_style 与 style 键断裂、words_per_chapter 三套默认值漂移（2000/2500/3000）；锚点 pov 非空才注入+软约束三段句式、style 三级归一（style or writing_style or 默认）、每章字数缺省单源（DEFAULT_WORDS_PER_CHAPTER=2500）+显式值保真反推。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_demand_fidelity_gen_prompt.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

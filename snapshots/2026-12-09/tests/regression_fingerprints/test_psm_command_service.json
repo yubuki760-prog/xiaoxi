@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_psm_command_service.py": {
+      "class_count": 2,
+      "file_name": "tests/test_psm_command_service.py",
+      "last_modified": 1796812511.7887151,
+      "line_count": 481,
+      "md5": "d14f63b58307d8af8f718e3789ee4bb2",
+      "method_count": 40,
+      "size": 17734,
+      "version_tags": []
+    }
+  },
+  "group": "test_psm_command_service",
+  "schema_version": 2
+}

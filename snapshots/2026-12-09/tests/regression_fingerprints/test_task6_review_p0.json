@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task6_review_p0.py": {
+      "class_count": 2,
+      "file_name": "tests/test_task6_review_p0.py",
+      "last_modified": 1796466435.6545372,
+      "line_count": 355,
+      "md5": "3eedc99350d5cecdadf66fcba049bfa9",
+      "method_count": 32,
+      "size": 14899,
+      "version_tags": []
+    }
+  },
+  "group": "test_task6_review_p0",
+  "schema_version": 2
+}

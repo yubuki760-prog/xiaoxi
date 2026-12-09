@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_rewrite_loop.py": {
+      "class_count": 5,
+      "file_name": "tests/test_arc_rewrite_loop.py",
+      "last_modified": 1796826048.1832604,
+      "line_count": 211,
+      "md5": "e2caf4440699df3dc0f5a5eb96b681d7",
+      "method_count": 23,
+      "size": 7885,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_rewrite_loop",
+  "schema_version": 2
+}

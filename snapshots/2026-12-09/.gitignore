@@ -1,0 +1,49 @@
+# ===== 筱溪智能文学创作助手 .gitignore =====
+# 敏感配置（API Key / 密钥绝不能入库）
+.env
+.env.*
+!.env.example
+
+# 运行时数据
+data/runtime/
+data/logs/
+data/cache/
+data/tmp/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 小说项目与知识库（用户产出，不应入库）
+novel_projects/
+knowledge_base/
+default_save/
+
+# 备份目录
+backup_files/
+core(备份*/
+th2(旧版本*/
+
+# 打包产物
+build/
+dist/
+*.spec.bak
+*.exe
+*.zip
+
+# 编辑器/系统
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 临时脚本
+fix_*.py
+tmp_*.py
+test_*.py
+
+# Hook 运行态（工具优先闸门的会话标记与日志）
+.trae/hooks/.state/

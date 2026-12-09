@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_e2e.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_run_e2e.py",
+      "last_modified": 1796389621.566679,
+      "line_count": 176,
+      "md5": "90df7f1a6aa2c01df6738f3f356327aa",
+      "method_count": 5,
+      "size": 8172,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_e2e",
+  "schema_version": 2
+}

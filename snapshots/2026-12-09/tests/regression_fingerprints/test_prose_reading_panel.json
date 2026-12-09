@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_reading_panel.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_reading_panel.py",
+      "last_modified": 1796664944.685421,
+      "line_count": 300,
+      "md5": "3d71fb72f62fcd68e19316d28de11948",
+      "method_count": 15,
+      "size": 12783,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_reading_panel",
+  "schema_version": 2
+}
