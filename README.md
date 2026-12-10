@@ -39,4 +39,4 @@
 
 > 仓库里放的是半编译快照，不是安装包。核心被我编译成了单个 Windows / CPython 3.11 扩展，没有做一键安装，需要自己装 Python 3.11、装依赖、配模型。
 
-Copyright © 2026 伊吹筱溪 · [专有许可](./LICENSE)
+Copyright © 2026 伊吹拉菲 · [专有许可](./LICENSE)
