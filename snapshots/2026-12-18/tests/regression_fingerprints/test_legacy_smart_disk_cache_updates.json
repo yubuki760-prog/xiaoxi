@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_smart_disk_cache_updates.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_smart_disk_cache_updates.py",
+      "last_modified": 1796973036.8208323,
+      "line_count": 111,
+      "md5": "4c2e803132c38623dd1a7c70a4e39f1f",
+      "method_count": 8,
+      "size": 3558,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_smart_disk_cache_updates",
+  "schema_version": 2
+}

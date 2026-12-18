@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_startup_assembly_contract.py": {
+      "class_count": 5,
+      "file_name": "tests/test_startup_assembly_contract.py",
+      "last_modified": 1796463654.8732557,
+      "line_count": 395,
+      "md5": "41ee87e23bd0e1b9b418916e74bdf2d0",
+      "method_count": 33,
+      "size": 15207,
+      "version_tags": []
+    }
+  },
+  "group": "test_startup_assembly_contract",
+  "schema_version": 2
+}

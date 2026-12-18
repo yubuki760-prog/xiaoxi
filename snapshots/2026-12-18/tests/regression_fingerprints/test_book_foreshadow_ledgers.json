@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_foreshadow_ledgers.py": {
+      "class_count": 3,
+      "file_name": "tests/test_book_foreshadow_ledgers.py",
+      "last_modified": 1797407113.0201008,
+      "line_count": 74,
+      "md5": "74f8605c6c61d189fd384d6a38c8484f",
+      "method_count": 7,
+      "size": 2646,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_foreshadow_ledgers",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plugin_manager_input_resilience.py": {
+      "class_count": 3,
+      "file_name": "tests/test_plugin_manager_input_resilience.py",
+      "last_modified": 1797430350.822575,
+      "line_count": 216,
+      "md5": "a5644d2062ed16c3f61af4ae877f7563",
+      "method_count": 18,
+      "size": 8469,
+      "version_tags": []
+    }
+  },
+  "group": "test_plugin_manager_input_resilience",
+  "schema_version": 2
+}

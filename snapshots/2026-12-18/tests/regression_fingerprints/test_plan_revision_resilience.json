@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plan_revision_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_plan_revision_resilience.py",
+      "last_modified": 1797583488.4800723,
+      "line_count": 77,
+      "md5": "58db9c1b1414507519fa1cb7d8e21145",
+      "method_count": 5,
+      "size": 3262,
+      "version_tags": []
+    }
+  },
+  "group": "test_plan_revision_resilience",
+  "schema_version": 2
+}

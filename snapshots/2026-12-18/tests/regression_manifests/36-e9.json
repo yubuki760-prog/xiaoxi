@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "36-e9",
+  "name": "E9 配置写入器",
+  "purpose": "防止 write_config_values 把数值 45 误写成 True / 枚举键无法写入（写坏 config.py 的病灶契约）。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_e9_config_writer.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

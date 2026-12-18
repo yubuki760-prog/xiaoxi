@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_snapshot_fltt2.py": {
+      "class_count": 0,
+      "file_name": "tests/test_stock_snapshot_fltt2.py",
+      "last_modified": 1797351962.2595196,
+      "line_count": 34,
+      "md5": "6285f633d42f6c782929050a27d0d981",
+      "method_count": 2,
+      "size": 1164,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_snapshot_fltt2",
+  "schema_version": 2
+}

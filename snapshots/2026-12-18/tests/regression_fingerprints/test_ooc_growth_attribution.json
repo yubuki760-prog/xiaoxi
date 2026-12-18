@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ooc_growth_attribution.py": {
+      "class_count": 2,
+      "file_name": "tests/test_ooc_growth_attribution.py",
+      "last_modified": 1797006271.0483198,
+      "line_count": 97,
+      "md5": "a1fce8fc6bcd3e2383bf2b8d501f86d6",
+      "method_count": 10,
+      "size": 3406,
+      "version_tags": []
+    }
+  },
+  "group": "test_ooc_growth_attribution",
+  "schema_version": 2
+}

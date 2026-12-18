@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_call_model_options_bridge.py": {
+      "class_count": 0,
+      "file_name": "tests/test_call_model_options_bridge.py",
+      "last_modified": 1796910949.0192325,
+      "line_count": 170,
+      "md5": "64f62699eb830eb1c4014215ac93107b",
+      "method_count": 16,
+      "size": 7340,
+      "version_tags": []
+    }
+  },
+  "group": "test_call_model_options_bridge",
+  "schema_version": 2
+}

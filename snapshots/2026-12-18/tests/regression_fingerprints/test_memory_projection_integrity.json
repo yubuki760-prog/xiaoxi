@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_memory_projection_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_memory_projection_integrity.py",
+      "last_modified": 1797414436.4345713,
+      "line_count": 89,
+      "md5": "76291a71e18c6fc2bbd3409cc952411b",
+      "method_count": 7,
+      "size": 3583,
+      "version_tags": []
+    }
+  },
+  "group": "test_memory_projection_integrity",
+  "schema_version": 2
+}

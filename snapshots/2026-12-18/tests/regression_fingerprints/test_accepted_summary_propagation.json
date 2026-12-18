@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_accepted_summary_propagation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_accepted_summary_propagation.py",
+      "last_modified": 1797075029.2151995,
+      "line_count": 67,
+      "md5": "a9d19cc5cb8ab2b5c7b0afc8c0a0c7c4",
+      "method_count": 6,
+      "size": 2604,
+      "version_tags": []
+    }
+  },
+  "group": "test_accepted_summary_propagation",
+  "schema_version": 2
+}

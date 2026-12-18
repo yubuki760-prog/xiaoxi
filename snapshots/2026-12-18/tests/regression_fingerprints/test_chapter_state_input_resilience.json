@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_state_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_state_input_resilience.py",
+      "last_modified": 1797424897.2507026,
+      "line_count": 80,
+      "md5": "032a699e924a6b9a19f6b69b95647e90",
+      "method_count": 6,
+      "size": 2861,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_state_input_resilience",
+  "schema_version": 2
+}

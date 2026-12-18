@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_quality_decision.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_quality_decision.py",
+      "last_modified": 1797534637.1895728,
+      "line_count": 34,
+      "md5": "3d08b24902494d0912851cd268f28745",
+      "method_count": 3,
+      "size": 1405,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_quality_decision",
+  "schema_version": 2
+}

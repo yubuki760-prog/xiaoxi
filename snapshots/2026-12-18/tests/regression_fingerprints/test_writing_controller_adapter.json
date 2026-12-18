@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_controller_adapter.py": {
+      "class_count": 7,
+      "file_name": "tests/test_writing_controller_adapter.py",
+      "last_modified": 1797438191.501027,
+      "line_count": 370,
+      "md5": "b7772d7ad6044b32c9cfa5008cd1f5db",
+      "method_count": 35,
+      "size": 14465,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_controller_adapter",
+  "schema_version": 2
+}

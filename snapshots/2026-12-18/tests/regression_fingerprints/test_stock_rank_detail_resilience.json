@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_rank_detail_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_rank_detail_resilience.py",
+      "last_modified": 1797349571.865587,
+      "line_count": 67,
+      "md5": "a3962e1923ee69bd4b2b4c6fd3833c1b",
+      "method_count": 6,
+      "size": 2362,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_rank_detail_resilience",
+  "schema_version": 2
+}

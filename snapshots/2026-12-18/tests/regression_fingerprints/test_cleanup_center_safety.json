@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cleanup_center_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_cleanup_center_safety.py",
+      "last_modified": 1797276571.5159853,
+      "line_count": 71,
+      "md5": "23b4567ffb4625911f299967e9c600db",
+      "method_count": 4,
+      "size": 2173,
+      "version_tags": []
+    }
+  },
+  "group": "test_cleanup_center_safety",
+  "schema_version": 2
+}

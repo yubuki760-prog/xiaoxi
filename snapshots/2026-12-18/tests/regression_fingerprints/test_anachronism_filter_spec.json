@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_anachronism_filter_spec.py": {
+      "class_count": 0,
+      "file_name": "tests/test_anachronism_filter_spec.py",
+      "last_modified": 1797095795.4775355,
+      "line_count": 37,
+      "md5": "be2cef60494880ae86353cc79d8b19cc",
+      "method_count": 3,
+      "size": 1493,
+      "version_tags": []
+    }
+  },
+  "group": "test_anachronism_filter_spec",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_identity_pronoun_prompt_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_identity_pronoun_prompt_contract.py",
+      "last_modified": 1797051356.471066,
+      "line_count": 100,
+      "md5": "1278ad5479d7b8a41bd94d74a981994f",
+      "method_count": 8,
+      "size": 4465,
+      "version_tags": []
+    }
+  },
+  "group": "test_identity_pronoun_prompt_contract",
+  "schema_version": 2
+}

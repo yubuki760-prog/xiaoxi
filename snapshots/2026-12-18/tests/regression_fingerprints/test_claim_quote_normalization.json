@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_claim_quote_normalization.py": {
+      "class_count": 0,
+      "file_name": "tests/test_claim_quote_normalization.py",
+      "last_modified": 1797361171.3754058,
+      "line_count": 116,
+      "md5": "eea14f991430628c5b19cc05e420f162",
+      "method_count": 6,
+      "size": 5251,
+      "version_tags": []
+    }
+  },
+  "group": "test_claim_quote_normalization",
+  "schema_version": 2
+}

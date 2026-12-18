@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_doubao_stock_anomaly_history_phantom.py": {
+      "class_count": 0,
+      "file_name": "tests/test_doubao_stock_anomaly_history_phantom.py",
+      "last_modified": 1791451119.768071,
+      "line_count": 44,
+      "md5": "011c27908b0294162288f4d0239dcf74",
+      "method_count": 1,
+      "size": 2201,
+      "version_tags": []
+    }
+  },
+  "group": "test_doubao_stock_anomaly_history_phantom",
+  "schema_version": 2
+}

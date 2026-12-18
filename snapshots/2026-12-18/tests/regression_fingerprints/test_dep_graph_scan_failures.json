@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_dep_graph_scan_failures.py": {
+      "class_count": 0,
+      "file_name": "tests/test_dep_graph_scan_failures.py",
+      "last_modified": 1797340845.9690986,
+      "line_count": 31,
+      "md5": "58d89da53a3f3197d6a3c2df90eddffb",
+      "method_count": 2,
+      "size": 1125,
+      "version_tags": []
+    }
+  },
+  "group": "test_dep_graph_scan_failures",
+  "schema_version": 2
+}

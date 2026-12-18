@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_data_quality_input_resilience.py": {
+      "class_count": 5,
+      "file_name": "tests/test_stock_data_quality_input_resilience.py",
+      "last_modified": 1797446596.0419192,
+      "line_count": 178,
+      "md5": "a8c6e9c2354f90162837195ce2b9d1a3",
+      "method_count": 17,
+      "size": 6239,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_data_quality_input_resilience",
+  "schema_version": 2
+}

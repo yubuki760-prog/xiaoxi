@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_progress_summary_provenance.py": {
+      "class_count": 0,
+      "file_name": "tests/test_progress_summary_provenance.py",
+      "last_modified": 1797077887.6832092,
+      "line_count": 82,
+      "md5": "d177617cc703183cb65660a555a07909",
+      "method_count": 3,
+      "size": 3478,
+      "version_tags": []
+    }
+  },
+  "group": "test_progress_summary_provenance",
+  "schema_version": 2
+}

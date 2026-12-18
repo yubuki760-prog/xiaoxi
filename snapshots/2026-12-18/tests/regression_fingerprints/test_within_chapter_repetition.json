@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_within_chapter_repetition.py": {
+      "class_count": 0,
+      "file_name": "tests/test_within_chapter_repetition.py",
+      "last_modified": 1797138028.8304925,
+      "line_count": 62,
+      "md5": "dcbd44652580ac95b545634f00c02aff",
+      "method_count": 3,
+      "size": 2886,
+      "version_tags": []
+    }
+  },
+  "group": "test_within_chapter_repetition",
+  "schema_version": 2
+}

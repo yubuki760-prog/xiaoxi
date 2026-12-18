@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_project_operation_lease.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_project_operation_lease.py",
+      "last_modified": 1797362083.9911952,
+      "line_count": 140,
+      "md5": "b97d50457dd6ad4cfefe0e6bd1e751e3",
+      "method_count": 9,
+      "size": 5747,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_project_operation_lease",
+  "schema_version": 2
+}

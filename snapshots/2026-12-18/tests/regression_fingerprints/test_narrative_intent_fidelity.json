@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_narrative_intent_fidelity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_narrative_intent_fidelity.py",
+      "last_modified": 1796477700.234135,
+      "line_count": 131,
+      "md5": "0e060714758832ca8da29973dc4cee02",
+      "method_count": 13,
+      "size": 6131,
+      "version_tags": []
+    }
+  },
+  "group": "test_narrative_intent_fidelity",
+  "schema_version": 2
+}

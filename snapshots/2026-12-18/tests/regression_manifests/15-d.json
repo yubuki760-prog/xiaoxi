@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "15-d",
+  "name": "角色弧线跟踪（质量增强批D）",
+  "purpose": "防止人物弧光跨章追踪退化为判罚硬化：弧光进度聚合（states/events/phases/stall_chapters/has_growth_line）/停滞≥6章 L2 三段句式软提示（punishable=False 不判罚）/无成长线角色不误报/无 task_id 零输出/状态不一致走 generation_soft_hints 通道。本锚点由需求漂移批5 代挂以满足 R2 全量锚定契约。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_character_arc_tracker.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

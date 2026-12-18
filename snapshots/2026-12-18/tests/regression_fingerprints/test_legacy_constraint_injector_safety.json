@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_constraint_injector_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_constraint_injector_safety.py",
+      "last_modified": 1796967182.3518853,
+      "line_count": 59,
+      "md5": "19fcf51c4b5937741aa2266f2d4396a2",
+      "method_count": 5,
+      "size": 1733,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_constraint_injector_safety",
+  "schema_version": 2
+}

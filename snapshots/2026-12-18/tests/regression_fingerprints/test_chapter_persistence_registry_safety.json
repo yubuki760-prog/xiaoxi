@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_persistence_registry_safety.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_persistence_registry_safety.py",
+      "last_modified": 1797425553.0808733,
+      "line_count": 54,
+      "md5": "bfb50b7e2aedfde2a9a57b28ef056782",
+      "method_count": 5,
+      "size": 1907,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_persistence_registry_safety",
+  "schema_version": 2
+}

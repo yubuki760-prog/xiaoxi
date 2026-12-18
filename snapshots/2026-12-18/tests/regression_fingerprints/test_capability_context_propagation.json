@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_capability_context_propagation.py": {
+      "class_count": 3,
+      "file_name": "tests/test_capability_context_propagation.py",
+      "last_modified": 1797075030.0170274,
+      "line_count": 63,
+      "md5": "a1e272c8c25de9fb2ea36c68d061d603",
+      "method_count": 6,
+      "size": 2011,
+      "version_tags": []
+    }
+  },
+  "group": "test_capability_context_propagation",
+  "schema_version": 2
+}

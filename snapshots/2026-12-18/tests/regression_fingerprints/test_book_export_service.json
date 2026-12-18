@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_export_service.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_export_service.py",
+      "last_modified": 1797405601.106488,
+      "line_count": 199,
+      "md5": "4192f96a8e596192cf1d7707405c1bf7",
+      "method_count": 9,
+      "size": 9085,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_export_service",
+  "schema_version": 2
+}

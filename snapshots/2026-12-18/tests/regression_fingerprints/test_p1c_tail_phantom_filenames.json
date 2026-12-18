@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_p1c_tail_phantom_filenames.py": {
+      "class_count": 0,
+      "file_name": "tests/test_p1c_tail_phantom_filenames.py",
+      "last_modified": 1792236372.5972521,
+      "line_count": 79,
+      "md5": "3514ce7c6e30f9c0ad2fda1e0146ff47",
+      "method_count": 3,
+      "size": 3252,
+      "version_tags": []
+    }
+  },
+  "group": "test_p1c_tail_phantom_filenames",
+  "schema_version": 2
+}

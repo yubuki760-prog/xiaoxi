@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_authoring_meta_quarantine.py": {
+      "class_count": 2,
+      "file_name": "tests/test_authoring_meta_quarantine.py",
+      "last_modified": 1796982976.813433,
+      "line_count": 264,
+      "md5": "9be0e185e03a8e155d806403e2cdfab1",
+      "method_count": 23,
+      "size": 10779,
+      "version_tags": []
+    }
+  },
+  "group": "test_authoring_meta_quarantine",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ordinary_repair_not_new_ability.py": {
+      "class_count": 0,
+      "file_name": "tests/test_ordinary_repair_not_new_ability.py",
+      "last_modified": 1797068959.9764082,
+      "line_count": 29,
+      "md5": "dbb915905b6b38cc1787f23615910e27",
+      "method_count": 3,
+      "size": 1172,
+      "version_tags": []
+    }
+  },
+  "group": "test_ordinary_repair_not_new_ability",
+  "schema_version": 2
+}

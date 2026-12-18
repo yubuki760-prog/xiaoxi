@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tools/run_regression_gate.py": {
+      "class_count": 1,
+      "file_name": "tools/run_regression_gate.py",
+      "last_modified": 1797583973.667765,
+      "line_count": 427,
+      "md5": "f26e55da8578a9a288412f0499991119",
+      "method_count": 11,
+      "size": 24748,
+      "version_tags": []
+    }
+  },
+  "group": "anchors",
+  "schema_version": 2
+}

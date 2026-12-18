@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_review_numeric_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_review_numeric_resilience.py",
+      "last_modified": 1797336217.209104,
+      "line_count": 50,
+      "md5": "1d52ec0bec5838394db33e807ee30f42",
+      "method_count": 5,
+      "size": 2100,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_review_numeric_resilience",
+  "schema_version": 2
+}

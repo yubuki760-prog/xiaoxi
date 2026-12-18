@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_on_demand_layout_contract.py": {
+      "class_count": 1,
+      "file_name": "tests/test_on_demand_layout_contract.py",
+      "last_modified": 1797342576.0469708,
+      "line_count": 266,
+      "md5": "d5c0a93c7473755a224ef376796145a7",
+      "method_count": 24,
+      "size": 11950,
+      "version_tags": []
+    }
+  },
+  "group": "test_on_demand_layout_contract",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_card_context_budget.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_card_context_budget.py",
+      "last_modified": 1796914787.3265347,
+      "line_count": 64,
+      "md5": "676dd6ccdb3a7c5a25f2dda3b82d79ab",
+      "method_count": 6,
+      "size": 1988,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_card_context_budget",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_prompt_summary_chapter_boundary.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_prompt_summary_chapter_boundary.py",
+      "last_modified": 1797493515.6258245,
+      "line_count": 62,
+      "md5": "c5f583115346e380181811d26474bee4",
+      "method_count": 3,
+      "size": 2645,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_prompt_summary_chapter_boundary",
+  "schema_version": 2
+}

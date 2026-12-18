@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_knowledge_injection_integrity.py": {
+      "class_count": 2,
+      "file_name": "tests/test_context_knowledge_injection_integrity.py",
+      "last_modified": 1797250545.3698392,
+      "line_count": 104,
+      "md5": "825e5450a2d16adfbc4e55243588c33b",
+      "method_count": 8,
+      "size": 3605,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_knowledge_injection_integrity",
+  "schema_version": 2
+}

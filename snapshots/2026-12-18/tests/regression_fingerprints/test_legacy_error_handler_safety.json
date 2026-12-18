@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_error_handler_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_error_handler_safety.py",
+      "last_modified": 1796828531.1244092,
+      "line_count": 89,
+      "md5": "580614450b9f1cd9628727d8ec53ad42",
+      "method_count": 7,
+      "size": 3441,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_error_handler_safety",
+  "schema_version": 2
+}

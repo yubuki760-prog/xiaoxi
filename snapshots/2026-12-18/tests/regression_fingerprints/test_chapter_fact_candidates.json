@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_fact_candidates.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_fact_candidates.py",
+      "last_modified": 1797089959.53778,
+      "line_count": 151,
+      "md5": "7bbf3809f4b55148c323931aca21dc72",
+      "method_count": 17,
+      "size": 6661,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_fact_candidates",
+  "schema_version": 2
+}

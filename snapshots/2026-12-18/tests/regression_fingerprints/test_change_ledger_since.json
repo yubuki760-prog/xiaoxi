@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_change_ledger_since.py": {
+      "class_count": 0,
+      "file_name": "tests/test_change_ledger_since.py",
+      "last_modified": 1796549178.601035,
+      "line_count": 102,
+      "md5": "e10e9732d16f18ec81cba4ecffeb179c",
+      "method_count": 9,
+      "size": 3386,
+      "version_tags": []
+    }
+  },
+  "group": "test_change_ledger_since",
+  "schema_version": 2
+}

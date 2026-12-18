@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_context_ccs.py": {
+      "class_count": 4,
+      "file_name": "tests/test_legacy_context_ccs.py",
+      "last_modified": 1797134129.4296558,
+      "line_count": 159,
+      "md5": "5baab44b5d7c5060e9776a8bd63b662d",
+      "method_count": 16,
+      "size": 5341,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_context_ccs",
+  "schema_version": 2
+}

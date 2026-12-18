@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_recovery_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_run_recovery_resilience.py",
+      "last_modified": 1797432212.5527873,
+      "line_count": 56,
+      "md5": "c7e3415edd764d421bd38d8726ed7f74",
+      "method_count": 2,
+      "size": 2204,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_recovery_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_freeform_writing_task_contract.py": {
+      "class_count": 2,
+      "file_name": "tests/test_freeform_writing_task_contract.py",
+      "last_modified": 1797078306.4751508,
+      "line_count": 148,
+      "md5": "5dc7163c4a0b62ea8e3fdf91835ab300",
+      "method_count": 16,
+      "size": 5165,
+      "version_tags": []
+    }
+  },
+  "group": "test_freeform_writing_task_contract",
+  "schema_version": 2
+}

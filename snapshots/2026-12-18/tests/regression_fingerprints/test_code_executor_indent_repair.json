@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_code_executor_indent_repair.py": {
+      "class_count": 0,
+      "file_name": "tests/test_code_executor_indent_repair.py",
+      "last_modified": 1797167558.7430904,
+      "line_count": 49,
+      "md5": "54909502dbb8009517e909c0f4a3e025",
+      "method_count": 4,
+      "size": 1401,
+      "version_tags": []
+    }
+  },
+  "group": "test_code_executor_indent_repair",
+  "schema_version": 2
+}

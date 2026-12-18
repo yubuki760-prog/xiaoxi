@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_forbidden_semantic_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_forbidden_semantic_evidence.py",
+      "last_modified": 1797417736.4577763,
+      "line_count": 119,
+      "md5": "11bb044992b78fd1cc9a8d15276ec971",
+      "method_count": 8,
+      "size": 5362,
+      "version_tags": []
+    }
+  },
+  "group": "test_forbidden_semantic_evidence",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_effect_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_effect_contract.py",
+      "last_modified": 1796716272.7086556,
+      "line_count": 25,
+      "md5": "77becc2f5c62630f97894f770b016653",
+      "method_count": 1,
+      "size": 826,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_effect_contract",
+  "schema_version": 2
+}

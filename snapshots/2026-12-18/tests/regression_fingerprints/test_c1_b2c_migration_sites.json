@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_c1_b2c_migration_sites.py": {
+      "class_count": 0,
+      "file_name": "tests/test_c1_b2c_migration_sites.py",
+      "last_modified": 1792397074.271136,
+      "line_count": 307,
+      "md5": "716ff6be3c738f973ca77d3274b1b3e0",
+      "method_count": 16,
+      "size": 13163,
+      "version_tags": []
+    }
+  },
+  "group": "test_c1_b2c_migration_sites",
+  "schema_version": 2
+}

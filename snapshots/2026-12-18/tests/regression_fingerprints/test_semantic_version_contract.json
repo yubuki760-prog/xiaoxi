@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_semantic_version_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_semantic_version_contract.py",
+      "last_modified": 1797279143.8433776,
+      "line_count": 43,
+      "md5": "ed580a02a7067056b9d8b1be707af4f5",
+      "method_count": 5,
+      "size": 1417,
+      "version_tags": []
+    }
+  },
+  "group": "test_semantic_version_contract",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_evolution_quality_guardian.py": {
+      "class_count": 0,
+      "file_name": "tests/test_evolution_quality_guardian.py",
+      "last_modified": 1797279421.7375944,
+      "line_count": 54,
+      "md5": "5723b0124bfdc8291a567ed09b98fbf4",
+      "method_count": 6,
+      "size": 1452,
+      "version_tags": []
+    }
+  },
+  "group": "test_evolution_quality_guardian",
+  "schema_version": 2
+}

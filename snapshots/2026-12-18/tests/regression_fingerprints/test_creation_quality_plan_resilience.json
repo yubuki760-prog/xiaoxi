@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_creation_quality_plan_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_creation_quality_plan_resilience.py",
+      "last_modified": 1797441292.1250644,
+      "line_count": 62,
+      "md5": "d3d6a2617c734f779409818bc1626ffc",
+      "method_count": 6,
+      "size": 2772,
+      "version_tags": []
+    }
+  },
+  "group": "test_creation_quality_plan_resilience",
+  "schema_version": 2
+}

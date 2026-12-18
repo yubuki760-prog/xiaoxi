@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_personality_training_inputs.py": {
+      "class_count": 1,
+      "file_name": "tests/test_personality_training_inputs.py",
+      "last_modified": 1797350915.5860407,
+      "line_count": 55,
+      "md5": "7416185b6eeaaa170b9d31acfdaedca0",
+      "method_count": 5,
+      "size": 2048,
+      "version_tags": []
+    }
+  },
+  "group": "test_personality_training_inputs",
+  "schema_version": 2
+}

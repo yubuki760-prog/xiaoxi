@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_budget_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_context_budget_resilience.py",
+      "last_modified": 1797406702.9163432,
+      "line_count": 73,
+      "md5": "2759c3e49d873af4b75a9b38d30531cc",
+      "method_count": 7,
+      "size": 2051,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_budget_resilience",
+  "schema_version": 2
+}

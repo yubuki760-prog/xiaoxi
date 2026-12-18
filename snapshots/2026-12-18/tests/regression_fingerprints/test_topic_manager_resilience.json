@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_topic_manager_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_topic_manager_resilience.py",
+      "last_modified": 1797310724.3357344,
+      "line_count": 138,
+      "md5": "97b98bf1ef8edeef952ffc335c0bdb39",
+      "method_count": 11,
+      "size": 5467,
+      "version_tags": []
+    }
+  },
+  "group": "test_topic_manager_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_state_contract_artifact.py": {
+      "class_count": 0,
+      "file_name": "tests/test_state_contract_artifact.py",
+      "last_modified": 1796384799.2089522,
+      "line_count": 275,
+      "md5": "2a034b16f934bcaf7d31a65982af08c8",
+      "method_count": 15,
+      "size": 9720,
+      "version_tags": []
+    }
+  },
+  "group": "test_state_contract_artifact",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_quote_normalization_order.py": {
+      "class_count": 2,
+      "file_name": "tests/test_arc_quote_normalization_order.py",
+      "last_modified": 1797056633.4955084,
+      "line_count": 30,
+      "md5": "d55ee8a4a9189767f86c59c7a81ef78f",
+      "method_count": 3,
+      "size": 1108,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_quote_normalization_order",
+  "schema_version": 2
+}

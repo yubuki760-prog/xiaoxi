@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_context_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_context_input_resilience.py",
+      "last_modified": 1797396497.7069738,
+      "line_count": 55,
+      "md5": "d3c5535e8852850f9556bbc3dbb93f99",
+      "method_count": 4,
+      "size": 1648,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_context_input_resilience",
+  "schema_version": 2
+}

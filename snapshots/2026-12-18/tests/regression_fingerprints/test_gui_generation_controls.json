@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_gui_generation_controls.py": {
+      "class_count": 0,
+      "file_name": "tests/test_gui_generation_controls.py",
+      "last_modified": 1796293283.2462497,
+      "line_count": 94,
+      "md5": "f2dfe146f1aa8f287238b347fe6f780e",
+      "method_count": 5,
+      "size": 4246,
+      "version_tags": []
+    }
+  },
+  "group": "test_gui_generation_controls",
+  "schema_version": 2
+}

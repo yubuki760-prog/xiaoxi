@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plot_phase_judge_context.py": {
+      "class_count": 0,
+      "file_name": "tests/test_plot_phase_judge_context.py",
+      "last_modified": 1797089786.5990503,
+      "line_count": 44,
+      "md5": "5ffeb4f8f7fea694a84d45f3f8d0e628",
+      "method_count": 3,
+      "size": 1929,
+      "version_tags": []
+    }
+  },
+  "group": "test_plot_phase_judge_context",
+  "schema_version": 2
+}

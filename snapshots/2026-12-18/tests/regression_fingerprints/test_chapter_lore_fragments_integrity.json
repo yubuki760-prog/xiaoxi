@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_lore_fragments_integrity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_lore_fragments_integrity.py",
+      "last_modified": 1797247016.2484453,
+      "line_count": 51,
+      "md5": "f5dc511d09bca3c1f279f021f587c854",
+      "method_count": 4,
+      "size": 1454,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_lore_fragments_integrity",
+  "schema_version": 2
+}

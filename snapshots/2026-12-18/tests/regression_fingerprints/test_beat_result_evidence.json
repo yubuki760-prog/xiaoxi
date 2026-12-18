@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_beat_result_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_beat_result_evidence.py",
+      "last_modified": 1797415141.8309379,
+      "line_count": 59,
+      "md5": "e9ee754609f9f44eecac0afa90a8caf1",
+      "method_count": 4,
+      "size": 2875,
+      "version_tags": []
+    }
+  },
+  "group": "test_beat_result_evidence",
+  "schema_version": 2
+}

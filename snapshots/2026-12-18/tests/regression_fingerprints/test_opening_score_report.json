@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_score_report.py": {
+      "class_count": 3,
+      "file_name": "tests/test_opening_score_report.py",
+      "last_modified": 1791751474.3689404,
+      "line_count": 78,
+      "md5": "fd0dfa4e3957a92eb47a9d28c8c08cae",
+      "method_count": 8,
+      "size": 3485,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_score_report",
+  "schema_version": 2
+}

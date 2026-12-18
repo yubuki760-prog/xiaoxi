@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_guidance_pack.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_guidance_pack.py",
+      "last_modified": 1797342324.8384523,
+      "line_count": 149,
+      "md5": "d01878dbe1316e8a56fec8ec2a7cc072",
+      "method_count": 11,
+      "size": 7298,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_guidance_pack",
+  "schema_version": 2
+}

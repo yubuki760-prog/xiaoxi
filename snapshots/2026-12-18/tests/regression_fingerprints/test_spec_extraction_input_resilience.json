@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_spec_extraction_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_spec_extraction_input_resilience.py",
+      "last_modified": 1797419479.2586222,
+      "line_count": 102,
+      "md5": "d940a410676e515466aeedb1286205da",
+      "method_count": 12,
+      "size": 4037,
+      "version_tags": []
+    }
+  },
+  "group": "test_spec_extraction_input_resilience",
+  "schema_version": 2
+}

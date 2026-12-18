@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_dirty_recovery_paths.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_dirty_recovery_paths.py",
+      "last_modified": 1797050368.062879,
+      "line_count": 72,
+      "md5": "a409a69295b801d34547549fa56d6ee7",
+      "method_count": 7,
+      "size": 2371,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_dirty_recovery_paths",
+  "schema_version": 2
+}

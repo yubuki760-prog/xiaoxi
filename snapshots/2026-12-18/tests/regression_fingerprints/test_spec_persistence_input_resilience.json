@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_spec_persistence_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_spec_persistence_input_resilience.py",
+      "last_modified": 1797398068.7684052,
+      "line_count": 59,
+      "md5": "0803666fef8584f81b1d047c2e7f148c",
+      "method_count": 5,
+      "size": 2054,
+      "version_tags": []
+    }
+  },
+  "group": "test_spec_persistence_input_resilience",
+  "schema_version": 2
+}

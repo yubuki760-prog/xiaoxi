@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_p1_ghost_imports.py": {
+      "class_count": 0,
+      "file_name": "tests/test_p1_ghost_imports.py",
+      "last_modified": 1792225263.1441176,
+      "line_count": 63,
+      "md5": "c5c033f08c416f88c875fe2a199cdc72",
+      "method_count": 5,
+      "size": 2786,
+      "version_tags": [
+        "V1.39"
+      ]
+    }
+  },
+  "group": "test_p1_ghost_imports",
+  "schema_version": 2
+}

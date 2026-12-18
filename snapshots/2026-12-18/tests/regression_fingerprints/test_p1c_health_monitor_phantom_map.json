@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_p1c_health_monitor_phantom_map.py": {
+      "class_count": 0,
+      "file_name": "tests/test_p1c_health_monitor_phantom_map.py",
+      "last_modified": 1792230237.2460368,
+      "line_count": 60,
+      "md5": "cda118f982545899b06894e9c6dccf06",
+      "method_count": 2,
+      "size": 2575,
+      "version_tags": []
+    }
+  },
+  "group": "test_p1c_health_monitor_phantom_map",
+  "schema_version": 2
+}

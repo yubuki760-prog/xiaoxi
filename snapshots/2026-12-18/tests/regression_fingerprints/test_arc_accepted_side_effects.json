@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_accepted_side_effects.py": {
+      "class_count": 1,
+      "file_name": "tests/test_arc_accepted_side_effects.py",
+      "last_modified": 1797435406.138437,
+      "line_count": 191,
+      "md5": "cacd0bd58db2101500740bcd0d493824",
+      "method_count": 9,
+      "size": 7993,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_accepted_side_effects",
+  "schema_version": 2
+}

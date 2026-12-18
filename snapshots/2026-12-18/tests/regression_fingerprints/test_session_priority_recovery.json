@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_session_priority_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_session_priority_recovery.py",
+      "last_modified": 1797083699.0889752,
+      "line_count": 159,
+      "md5": "4dea6cb1c90087e38134c49dde8e3cab",
+      "method_count": 12,
+      "size": 6441,
+      "version_tags": []
+    }
+  },
+  "group": "test_session_priority_recovery",
+  "schema_version": 2
+}

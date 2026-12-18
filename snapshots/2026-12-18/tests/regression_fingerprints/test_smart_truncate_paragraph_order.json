@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_smart_truncate_paragraph_order.py": {
+      "class_count": 0,
+      "file_name": "tests/test_smart_truncate_paragraph_order.py",
+      "last_modified": 1797265302.6722474,
+      "line_count": 22,
+      "md5": "43778fff7c9e2cc37adb33a824cb5aa4",
+      "method_count": 2,
+      "size": 833,
+      "version_tags": []
+    }
+  },
+  "group": "test_smart_truncate_paragraph_order",
+  "schema_version": 2
+}

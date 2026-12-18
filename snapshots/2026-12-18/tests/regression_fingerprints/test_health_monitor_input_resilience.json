@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_health_monitor_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_health_monitor_input_resilience.py",
+      "last_modified": 1797492694.312148,
+      "line_count": 99,
+      "md5": "4ed4d2eacdd42d9fb53ea67a8e4f9d5f",
+      "method_count": 7,
+      "size": 3877,
+      "version_tags": []
+    }
+  },
+  "group": "test_health_monitor_input_resilience",
+  "schema_version": 2
+}

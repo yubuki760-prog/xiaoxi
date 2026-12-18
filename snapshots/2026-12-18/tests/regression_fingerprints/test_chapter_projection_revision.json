@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_projection_revision.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_projection_revision.py",
+      "last_modified": 1797156118.4453962,
+      "line_count": 91,
+      "md5": "6f56fa44b41dbd94b08a444ee0603554",
+      "method_count": 6,
+      "size": 4304,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_projection_revision",
+  "schema_version": 2
+}

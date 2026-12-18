@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_api_disposition.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_api_disposition.py",
+      "last_modified": 1797438582.463385,
+      "line_count": 102,
+      "md5": "cdaa2baf4b7eb9bc5bca1c31bdfb4b76",
+      "method_count": 8,
+      "size": 5444,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_api_disposition",
+  "schema_version": 2
+}

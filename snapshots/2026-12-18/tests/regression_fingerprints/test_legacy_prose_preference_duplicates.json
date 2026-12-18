@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_prose_preference_duplicates.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_prose_preference_duplicates.py",
+      "last_modified": 1796919114.636142,
+      "line_count": 58,
+      "md5": "6a9212192eaf27215ca4ecc39baab8a3",
+      "method_count": 5,
+      "size": 1857,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_prose_preference_duplicates",
+  "schema_version": 2
+}

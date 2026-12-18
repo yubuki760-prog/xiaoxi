@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_session_status_slim.py": {
+      "class_count": 0,
+      "file_name": "tests/test_session_status_slim.py",
+      "last_modified": 1797528710.7822044,
+      "line_count": 72,
+      "md5": "00ddd0a47be7a9c3b8ad7f625b6bfc53",
+      "method_count": 5,
+      "size": 2553,
+      "version_tags": []
+    }
+  },
+  "group": "test_session_status_slim",
+  "schema_version": 2
+}

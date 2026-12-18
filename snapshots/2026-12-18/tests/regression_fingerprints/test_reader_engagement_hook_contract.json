@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reader_engagement_hook_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_reader_engagement_hook_contract.py",
+      "last_modified": 1797342700.6530118,
+      "line_count": 35,
+      "md5": "8542c9c8de319afed1d7644138ad0bd5",
+      "method_count": 4,
+      "size": 1338,
+      "version_tags": []
+    }
+  },
+  "group": "test_reader_engagement_hook_contract",
+  "schema_version": 2
+}

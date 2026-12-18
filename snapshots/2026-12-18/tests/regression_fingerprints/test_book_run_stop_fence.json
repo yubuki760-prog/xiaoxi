@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_stop_fence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_run_stop_fence.py",
+      "last_modified": 1797490395.1086495,
+      "line_count": 140,
+      "md5": "5ff8765730961ee4464789d9d35ea0b9",
+      "method_count": 6,
+      "size": 5513,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_stop_fence",
+  "schema_version": 2
+}

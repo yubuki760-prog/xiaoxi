@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_workspace_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_workspace_recovery.py",
+      "last_modified": 1797400283.054088,
+      "line_count": 75,
+      "md5": "fdd0624ef481d35a98684ddc36726df5",
+      "method_count": 3,
+      "size": 3414,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_workspace_recovery",
+  "schema_version": 2
+}

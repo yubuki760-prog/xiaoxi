@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_authoritative_pid_scan.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_authoritative_pid_scan.py",
+      "last_modified": 1796995426.7316291,
+      "line_count": 53,
+      "md5": "56c46493189b003dc18962db3e8c3665",
+      "method_count": 5,
+      "size": 1506,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_authoritative_pid_scan",
+  "schema_version": 2
+}

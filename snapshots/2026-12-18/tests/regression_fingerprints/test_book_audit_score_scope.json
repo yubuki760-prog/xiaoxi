@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_audit_score_scope.py": {
+      "class_count": 2,
+      "file_name": "tests/test_book_audit_score_scope.py",
+      "last_modified": 1796736218.8520567,
+      "line_count": 46,
+      "md5": "fb829ec968db4197c033f604877c331f",
+      "method_count": 7,
+      "size": 1500,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_audit_score_scope",
+  "schema_version": 2
+}

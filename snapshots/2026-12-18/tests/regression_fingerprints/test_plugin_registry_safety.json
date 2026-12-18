@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plugin_registry_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_plugin_registry_safety.py",
+      "last_modified": 1796738413.7733467,
+      "line_count": 53,
+      "md5": "4a633bbc111a1fd542365abed0b328ce",
+      "method_count": 4,
+      "size": 1843,
+      "version_tags": []
+    }
+  },
+  "group": "test_plugin_registry_safety",
+  "schema_version": 2
+}

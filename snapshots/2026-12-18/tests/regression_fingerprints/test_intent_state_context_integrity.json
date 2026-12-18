@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_intent_state_context_integrity.py": {
+      "class_count": 2,
+      "file_name": "tests/test_intent_state_context_integrity.py",
+      "last_modified": 1797237548.4889216,
+      "line_count": 51,
+      "md5": "e2eb874715d45a987db6bb4d7f7e9da0",
+      "method_count": 7,
+      "size": 1464,
+      "version_tags": []
+    }
+  },
+  "group": "test_intent_state_context_integrity",
+  "schema_version": 2
+}

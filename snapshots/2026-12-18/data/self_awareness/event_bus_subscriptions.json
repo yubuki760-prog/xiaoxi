@@ -1,0 +1,22 @@
+{
+  "chapter.generated": [
+    {
+      "subscription_id": "1ce4a515dd1c4a318e82fa02ad1fc8d0",
+      "event_name": "chapter.generated",
+      "priority": 5,
+      "subscriber_name": "_on_chapter_generated",
+      "active": true,
+      "created_at": "2026-12-18T11:10:03.416088+00:00"
+    }
+  ],
+  "quality.inspected": [
+    {
+      "subscription_id": "f03f147eb78c4c2eb210e0db822ffcf0",
+      "event_name": "quality.inspected",
+      "priority": 5,
+      "subscriber_name": "_on_quality_inspection_completed",
+      "active": true,
+      "created_at": "2026-12-18T11:10:03.425874+00:00"
+    }
+  ]
+}

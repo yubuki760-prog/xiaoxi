@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_module_availability_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_module_availability_safety.py",
+      "last_modified": 1796839312.0769958,
+      "line_count": 88,
+      "md5": "cf2a6fc3caa88eb9c690349fef4051cb",
+      "method_count": 5,
+      "size": 3133,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_module_availability_safety",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_relation_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_relation_integrity.py",
+      "last_modified": 1797334729.4786296,
+      "line_count": 49,
+      "md5": "d769041f36f3b2cff58f8411fb7db104",
+      "method_count": 5,
+      "size": 1634,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_relation_integrity",
+  "schema_version": 2
+}

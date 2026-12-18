@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_launcher_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_stock_launcher_resilience.py",
+      "last_modified": 1797408564.5474124,
+      "line_count": 75,
+      "md5": "0779eab97c7aab0a984a75c001a8d88a",
+      "method_count": 5,
+      "size": 2525,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_launcher_resilience",
+  "schema_version": 2
+}

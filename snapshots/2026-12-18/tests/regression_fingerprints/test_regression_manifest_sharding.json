@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_regression_manifest_sharding.py": {
+      "class_count": 0,
+      "file_name": "tests/test_regression_manifest_sharding.py",
+      "last_modified": 1797080804.651265,
+      "line_count": 159,
+      "md5": "8b478820c1a49226812ebf61d535e8e4",
+      "method_count": 11,
+      "size": 6196,
+      "version_tags": []
+    }
+  },
+  "group": "test_regression_manifest_sharding",
+  "schema_version": 2
+}

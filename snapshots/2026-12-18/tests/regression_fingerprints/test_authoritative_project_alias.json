@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_authoritative_project_alias.py": {
+      "class_count": 1,
+      "file_name": "tests/test_authoritative_project_alias.py",
+      "last_modified": 1797264851.051313,
+      "line_count": 91,
+      "md5": "e1b27a58103416007ce945a3eda3066b",
+      "method_count": 8,
+      "size": 2876,
+      "version_tags": []
+    }
+  },
+  "group": "test_authoritative_project_alias",
+  "schema_version": 2
+}

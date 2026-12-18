@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_policy_config_and_import_fallback.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_policy_config_and_import_fallback.py",
+      "last_modified": 1797271230.4547055,
+      "line_count": 41,
+      "md5": "d006c42eff2b90e78efd58d17bc8d970",
+      "method_count": 2,
+      "size": 1352,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_policy_config_and_import_fallback",
+  "schema_version": 2
+}

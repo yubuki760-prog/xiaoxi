@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_bugfix_3contracts.py": {
+      "class_count": 4,
+      "file_name": "tests/test_bugfix_3contracts.py",
+      "last_modified": 1796477683.0456426,
+      "line_count": 113,
+      "md5": "437d850199d279ddae8eb4e03068152b",
+      "method_count": 11,
+      "size": 4636,
+      "version_tags": []
+    }
+  },
+  "group": "test_bugfix_3contracts",
+  "schema_version": 2
+}

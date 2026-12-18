@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ai_controller_capability_routing.py": {
+      "class_count": 3,
+      "file_name": "tests/test_ai_controller_capability_routing.py",
+      "last_modified": 1791122573.1145768,
+      "line_count": 195,
+      "md5": "f8738256aec7b50dd0652e782d5e82fb",
+      "method_count": 16,
+      "size": 8834,
+      "version_tags": []
+    }
+  },
+  "group": "test_ai_controller_capability_routing",
+  "schema_version": 2
+}

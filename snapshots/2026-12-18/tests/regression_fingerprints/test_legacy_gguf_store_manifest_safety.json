@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_gguf_store_manifest_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_gguf_store_manifest_safety.py",
+      "last_modified": 1796984341.1206565,
+      "line_count": 141,
+      "md5": "207cea34e99e0e274f99a147bc68aed2",
+      "method_count": 11,
+      "size": 5052,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_gguf_store_manifest_safety",
+  "schema_version": 2
+}

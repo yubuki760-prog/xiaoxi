@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_lore_evidence_collection_context.py": {
+      "class_count": 0,
+      "file_name": "tests/test_lore_evidence_collection_context.py",
+      "last_modified": 1797332176.6133547,
+      "line_count": 55,
+      "md5": "9f5c23770ad76c2c1043186bbf1767eb",
+      "method_count": 3,
+      "size": 2328,
+      "version_tags": []
+    }
+  },
+  "group": "test_lore_evidence_collection_context",
+  "schema_version": 2
+}

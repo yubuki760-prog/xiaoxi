@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_snapshot_delivery_status.py": {
+      "class_count": 1,
+      "file_name": "tests/test_writing_snapshot_delivery_status.py",
+      "last_modified": 1797099238.4758155,
+      "line_count": 78,
+      "md5": "2353134cf9077df5905f161a6b737e40",
+      "method_count": 7,
+      "size": 2707,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_snapshot_delivery_status",
+  "schema_version": 2
+}

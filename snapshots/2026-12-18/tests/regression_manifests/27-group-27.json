@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "27-group-27",
+  "name": "极限边界压力测试",
+  "purpose": "守住 None、空设定、超大卡池、增量写盘、零设定提示渲染等边界。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_extreme_boundary_stress.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

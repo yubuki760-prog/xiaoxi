@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_reading_app.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_reading_app.py",
+      "last_modified": 1797339085.613336,
+      "line_count": 177,
+      "md5": "875b2a11046153c073f7067cf7e2fb0d",
+      "method_count": 10,
+      "size": 8340,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_reading_app",
+  "schema_version": 2
+}

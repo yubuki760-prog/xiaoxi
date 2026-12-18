@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prompt_context_setting_propagation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_prompt_context_setting_propagation.py",
+      "last_modified": 1797010723.7668455,
+      "line_count": 130,
+      "md5": "02574a866b1a61a652acc93c1ea86d93",
+      "method_count": 12,
+      "size": 5057,
+      "version_tags": []
+    }
+  },
+  "group": "test_prompt_context_setting_propagation",
+  "schema_version": 2
+}

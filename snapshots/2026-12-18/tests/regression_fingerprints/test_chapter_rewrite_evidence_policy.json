@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_rewrite_evidence_policy.py": {
+      "class_count": 2,
+      "file_name": "tests/test_chapter_rewrite_evidence_policy.py",
+      "last_modified": 1797355819.8687632,
+      "line_count": 84,
+      "md5": "f9aab2714b0af074ba9da5e0ea16af23",
+      "method_count": 8,
+      "size": 3298,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_rewrite_evidence_policy",
+  "schema_version": 2
+}

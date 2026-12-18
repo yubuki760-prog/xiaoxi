@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_web_research_search_errors.py": {
+      "class_count": 3,
+      "file_name": "tests/test_web_research_search_errors.py",
+      "last_modified": 1797133368.6596725,
+      "line_count": 63,
+      "md5": "f545c9fc63159afcc4957b34e9cec448",
+      "method_count": 5,
+      "size": 2207,
+      "version_tags": []
+    }
+  },
+  "group": "test_web_research_search_errors",
+  "schema_version": 2
+}

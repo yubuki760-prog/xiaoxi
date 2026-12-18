@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_milestone_tracker.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_milestone_tracker.py",
+      "last_modified": 1797431282.3527677,
+      "line_count": 121,
+      "md5": "ab398e3fea0796aeb33c08bcdb9bb559",
+      "method_count": 9,
+      "size": 4591,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_milestone_tracker",
+  "schema_version": 2
+}

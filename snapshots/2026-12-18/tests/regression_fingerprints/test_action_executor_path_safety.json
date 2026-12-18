@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_action_executor_path_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_action_executor_path_safety.py",
+      "last_modified": 1797252230.5510972,
+      "line_count": 56,
+      "md5": "95b0238efb205781cfc420372cac0854",
+      "method_count": 5,
+      "size": 1862,
+      "version_tags": []
+    }
+  },
+  "group": "test_action_executor_path_safety",
+  "schema_version": 2
+}

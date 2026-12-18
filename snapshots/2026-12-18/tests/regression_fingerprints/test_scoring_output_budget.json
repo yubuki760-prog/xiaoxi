@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_scoring_output_budget.py": {
+      "class_count": 0,
+      "file_name": "tests/test_scoring_output_budget.py",
+      "last_modified": 1797067128.1840336,
+      "line_count": 47,
+      "md5": "57ef4594410f035d2986d771cbbe32d7",
+      "method_count": 2,
+      "size": 2127,
+      "version_tags": []
+    }
+  },
+  "group": "test_scoring_output_budget",
+  "schema_version": 2
+}

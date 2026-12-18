@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_code_explore_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_code_explore_resilience.py",
+      "last_modified": 1797279440.6126678,
+      "line_count": 59,
+      "md5": "9a1ab3523c2c6e3a38f90319cc3f2031",
+      "method_count": 4,
+      "size": 2023,
+      "version_tags": []
+    }
+  },
+  "group": "test_code_explore_resilience",
+  "schema_version": 2
+}

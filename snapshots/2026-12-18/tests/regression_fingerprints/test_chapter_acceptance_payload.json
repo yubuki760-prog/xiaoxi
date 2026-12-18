@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_acceptance_payload.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_acceptance_payload.py",
+      "last_modified": 1796999362.3337657,
+      "line_count": 80,
+      "md5": "df04dc1e3f4e294a97d3f42b65c50098",
+      "method_count": 10,
+      "size": 3216,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_acceptance_payload",
+  "schema_version": 2
+}

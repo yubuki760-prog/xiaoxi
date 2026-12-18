@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_netease_input_contract.py": {
+      "class_count": 2,
+      "file_name": "tests/test_stock_netease_input_contract.py",
+      "last_modified": 1797332543.6220975,
+      "line_count": 65,
+      "md5": "acc41dd8c96cfaf897c0aff6eac8dac2",
+      "method_count": 9,
+      "size": 1988,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_netease_input_contract",
+  "schema_version": 2
+}

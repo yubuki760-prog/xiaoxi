@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_adjacent_chapter_continuity.py": {
+      "class_count": 2,
+      "file_name": "tests/test_adjacent_chapter_continuity.py",
+      "last_modified": 1797420835.3339267,
+      "line_count": 220,
+      "md5": "226122c626f20a139abb80fcd75b8104",
+      "method_count": 17,
+      "size": 9250,
+      "version_tags": []
+    }
+  },
+  "group": "test_adjacent_chapter_continuity",
+  "schema_version": 2
+}

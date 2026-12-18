@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_self_portrait_evidence.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_self_portrait_evidence.py",
+      "last_modified": 1796832771.4463823,
+      "line_count": 68,
+      "md5": "f1ba7dbf3ce0039e53c24ce689be1ed4",
+      "method_count": 6,
+      "size": 2504,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_self_portrait_evidence",
+  "schema_version": 2
+}

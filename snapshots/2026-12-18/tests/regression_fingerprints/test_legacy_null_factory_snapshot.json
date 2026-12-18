@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_null_factory_snapshot.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_null_factory_snapshot.py",
+      "last_modified": 1796991610.4883423,
+      "line_count": 47,
+      "md5": "f8f1e44f605bf008c738e3b9161928b5",
+      "method_count": 3,
+      "size": 1568,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_null_factory_snapshot",
+  "schema_version": 2
+}

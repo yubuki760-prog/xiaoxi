@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_doubao_personality_deep_copy_phantom.py": {
+      "class_count": 0,
+      "file_name": "tests/test_doubao_personality_deep_copy_phantom.py",
+      "last_modified": 1791452083.841343,
+      "line_count": 32,
+      "md5": "4e91da0c2ebd5f8d9b65b6a043882bd9",
+      "method_count": 1,
+      "size": 1429,
+      "version_tags": []
+    }
+  },
+  "group": "test_doubao_personality_deep_copy_phantom",
+  "schema_version": 2
+}

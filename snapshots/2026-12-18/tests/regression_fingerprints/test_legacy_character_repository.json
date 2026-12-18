@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_character_repository.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_character_repository.py",
+      "last_modified": 1796878014.9739995,
+      "line_count": 105,
+      "md5": "325984d55137d42cd14d87c76d680b36",
+      "method_count": 6,
+      "size": 3741,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_character_repository",
+  "schema_version": 2
+}

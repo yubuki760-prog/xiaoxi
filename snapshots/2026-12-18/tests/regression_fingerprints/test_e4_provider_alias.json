@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_e4_provider_alias.py": {
+      "class_count": 1,
+      "file_name": "tests/test_e4_provider_alias.py",
+      "last_modified": 1797327636.4165852,
+      "line_count": 168,
+      "md5": "ba0bcfb1b5477de74e0273743a579847",
+      "method_count": 16,
+      "size": 7211,
+      "version_tags": []
+    }
+  },
+  "group": "test_e4_provider_alias",
+  "schema_version": 2
+}

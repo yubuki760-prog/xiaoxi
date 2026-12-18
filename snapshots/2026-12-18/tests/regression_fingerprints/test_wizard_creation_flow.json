@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_wizard_creation_flow.py": {
+      "class_count": 1,
+      "file_name": "tests/test_wizard_creation_flow.py",
+      "last_modified": 1797404510.6289065,
+      "line_count": 132,
+      "md5": "bfd3e79c62ffdaada62a63d1dca07da7",
+      "method_count": 8,
+      "size": 5953,
+      "version_tags": []
+    }
+  },
+  "group": "test_wizard_creation_flow",
+  "schema_version": 2
+}

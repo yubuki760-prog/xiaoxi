@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task_recovery_selection_integrity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_task_recovery_selection_integrity.py",
+      "last_modified": 1797194084.856864,
+      "line_count": 66,
+      "md5": "e50c6a780af37ccab3693f5088e79538",
+      "method_count": 6,
+      "size": 2017,
+      "version_tags": []
+    }
+  },
+  "group": "test_task_recovery_selection_integrity",
+  "schema_version": 2
+}

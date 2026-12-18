@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_patch_orchestrator_identity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_patch_orchestrator_identity.py",
+      "last_modified": 1796990110.734664,
+      "line_count": 36,
+      "md5": "e4f519fe54e738eabbede784e5e8c27d",
+      "method_count": 2,
+      "size": 1237,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_patch_orchestrator_identity",
+  "schema_version": 2
+}

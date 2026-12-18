@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_mention_extraction.py": {
+      "class_count": 0,
+      "file_name": "tests/test_character_mention_extraction.py",
+      "last_modified": 1797397751.5763805,
+      "line_count": 50,
+      "md5": "de8a2e0626429e4d6197ae5fa4f6823a",
+      "method_count": 5,
+      "size": 1818,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_mention_extraction",
+  "schema_version": 2
+}

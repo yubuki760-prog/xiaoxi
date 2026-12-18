@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_world_state_v2_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_world_state_v2_integrity.py",
+      "last_modified": 1797142429.2086403,
+      "line_count": 83,
+      "md5": "decdf4e4ad895901682113c4f5115999",
+      "method_count": 6,
+      "size": 3229,
+      "version_tags": []
+    }
+  },
+  "group": "test_world_state_v2_integrity",
+  "schema_version": 2
+}

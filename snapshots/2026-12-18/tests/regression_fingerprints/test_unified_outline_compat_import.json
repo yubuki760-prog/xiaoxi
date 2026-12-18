@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_unified_outline_compat_import.py": {
+      "class_count": 0,
+      "file_name": "tests/test_unified_outline_compat_import.py",
+      "last_modified": 1797240707.80177,
+      "line_count": 57,
+      "md5": "e3291ddd574362aca8713cf508da2fac",
+      "method_count": 4,
+      "size": 1677,
+      "version_tags": []
+    }
+  },
+  "group": "test_unified_outline_compat_import",
+  "schema_version": 2
+}

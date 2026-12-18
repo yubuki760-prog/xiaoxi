@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_learned_knowledge_search_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_learned_knowledge_search_resilience.py",
+      "last_modified": 1797329807.0906646,
+      "line_count": 57,
+      "md5": "4f2c28d25b9922c057431ad36a072f34",
+      "method_count": 5,
+      "size": 2073,
+      "version_tags": []
+    }
+  },
+  "group": "test_learned_knowledge_search_resilience",
+  "schema_version": 2
+}

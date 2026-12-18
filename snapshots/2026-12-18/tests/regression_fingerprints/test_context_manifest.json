@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_manifest.py": {
+      "class_count": 0,
+      "file_name": "tests/test_context_manifest.py",
+      "last_modified": 1797155002.1359193,
+      "line_count": 100,
+      "md5": "f020d58095f49c164b0d3a5db7f4a6da",
+      "method_count": 4,
+      "size": 4236,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_manifest",
+  "schema_version": 2
+}

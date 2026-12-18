@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_semantic_merge_edges.py": {
+      "class_count": 0,
+      "file_name": "tests/test_demand_semantic_merge_edges.py",
+      "last_modified": 1797271206.8105054,
+      "line_count": 47,
+      "md5": "8e449852de08baf75c42fadaabffc50b",
+      "method_count": 3,
+      "size": 2102,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_semantic_merge_edges",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_validation_input_edge_resilience.py": {
+      "class_count": 2,
+      "file_name": "tests/test_validation_input_edge_resilience.py",
+      "last_modified": 1797426483.1076796,
+      "line_count": 72,
+      "md5": "807e3bd3366e9700a8c893ca83e070f2",
+      "method_count": 8,
+      "size": 2102,
+      "version_tags": []
+    }
+  },
+  "group": "test_validation_input_edge_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_native_engine_router_wiring.py": {
+      "class_count": 4,
+      "file_name": "tests/test_native_engine_router_wiring.py",
+      "last_modified": 1797572556.4876037,
+      "line_count": 113,
+      "md5": "c0af6606a3ce5d65fe14b286b9405284",
+      "method_count": 14,
+      "size": 4716,
+      "version_tags": []
+    }
+  },
+  "group": "test_native_engine_router_wiring",
+  "schema_version": 2
+}

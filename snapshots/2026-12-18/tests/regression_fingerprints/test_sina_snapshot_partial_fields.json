@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_sina_snapshot_partial_fields.py": {
+      "class_count": 2,
+      "file_name": "tests/test_sina_snapshot_partial_fields.py",
+      "last_modified": 1797322625.566612,
+      "line_count": 75,
+      "md5": "30fd278c270dbb4885ddfa7801174f57",
+      "method_count": 9,
+      "size": 2357,
+      "version_tags": []
+    }
+  },
+  "group": "test_sina_snapshot_partial_fields",
+  "schema_version": 2
+}

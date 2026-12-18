@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_accepted_quality_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_accepted_quality_recovery.py",
+      "last_modified": 1797156875.8995435,
+      "line_count": 95,
+      "md5": "af744e6457f5a4c99c98729c06662cf6",
+      "method_count": 4,
+      "size": 3850,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_accepted_quality_recovery",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_ticker_code_mapping.py": {
+      "class_count": 0,
+      "file_name": "tests/test_stock_ticker_code_mapping.py",
+      "last_modified": 1797333002.0295308,
+      "line_count": 44,
+      "md5": "808a0096696e7647006e318cf30ba5d6",
+      "method_count": 5,
+      "size": 1603,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_ticker_code_mapping",
+  "schema_version": 2
+}

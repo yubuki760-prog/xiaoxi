@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cross_domain_transfer_idempotency.py": {
+      "class_count": 0,
+      "file_name": "tests/test_cross_domain_transfer_idempotency.py",
+      "last_modified": 1797318697.9657207,
+      "line_count": 88,
+      "md5": "28059f1d4652a7f02becb541413a2257",
+      "method_count": 6,
+      "size": 2873,
+      "version_tags": []
+    }
+  },
+  "group": "test_cross_domain_transfer_idempotency",
+  "schema_version": 2
+}

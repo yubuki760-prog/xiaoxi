@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_merge_finite_scores.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_merge_finite_scores.py",
+      "last_modified": 1797244328.6734288,
+      "line_count": 47,
+      "md5": "f059a425d9a1777afd3c2db82ba34070",
+      "method_count": 3,
+      "size": 1405,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_merge_finite_scores",
+  "schema_version": 2
+}

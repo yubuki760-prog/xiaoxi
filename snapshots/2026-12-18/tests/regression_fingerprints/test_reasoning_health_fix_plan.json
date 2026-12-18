@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reasoning_health_fix_plan.py": {
+      "class_count": 1,
+      "file_name": "tests/test_reasoning_health_fix_plan.py",
+      "last_modified": 1791751474.1550272,
+      "line_count": 95,
+      "md5": "92e2a554a72dafe04b7dbf9784aa0649",
+      "method_count": 7,
+      "size": 3629,
+      "version_tags": []
+    }
+  },
+  "group": "test_reasoning_health_fix_plan",
+  "schema_version": 2
+}

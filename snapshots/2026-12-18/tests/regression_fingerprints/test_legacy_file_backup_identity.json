@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_file_backup_identity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_file_backup_identity.py",
+      "last_modified": 1796920671.6057954,
+      "line_count": 44,
+      "md5": "faa151678a658ec152ac66d36bb61ddf",
+      "method_count": 3,
+      "size": 1486,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_file_backup_identity",
+  "schema_version": 2
+}

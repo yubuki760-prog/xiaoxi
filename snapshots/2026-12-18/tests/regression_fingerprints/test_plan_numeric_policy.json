@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plan_numeric_policy.py": {
+      "class_count": 0,
+      "file_name": "tests/test_plan_numeric_policy.py",
+      "last_modified": 1797484522.9349926,
+      "line_count": 284,
+      "md5": "33613f0f7952f19105e021e627e2bece",
+      "method_count": 21,
+      "size": 10913,
+      "version_tags": []
+    }
+  },
+  "group": "test_plan_numeric_policy",
+  "schema_version": 2
+}

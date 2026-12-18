@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_ledger_import_shape.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_ledger_import_shape.py",
+      "last_modified": 1797264329.5030427,
+      "line_count": 36,
+      "md5": "29892eee2db029ae7ef2459db4b49e52",
+      "method_count": 3,
+      "size": 1108,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_ledger_import_shape",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_c1_atomic_write_sites_b2bii.py": {
+      "class_count": 2,
+      "file_name": "tests/test_c1_atomic_write_sites_b2bii.py",
+      "last_modified": 1796745577.9012432,
+      "line_count": 254,
+      "md5": "043f99dcf768565454ec80b04bb468a3",
+      "method_count": 20,
+      "size": 10515,
+      "version_tags": []
+    }
+  },
+  "group": "test_c1_atomic_write_sites_b2bii",
+  "schema_version": 2
+}

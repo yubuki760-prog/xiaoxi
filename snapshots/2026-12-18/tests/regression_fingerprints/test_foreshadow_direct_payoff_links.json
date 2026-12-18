@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadow_direct_payoff_links.py": {
+      "class_count": 0,
+      "file_name": "tests/test_foreshadow_direct_payoff_links.py",
+      "last_modified": 1797354321.2005818,
+      "line_count": 172,
+      "md5": "eb76158aac4d2c5e8028f0dd768d946d",
+      "method_count": 11,
+      "size": 6243,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadow_direct_payoff_links",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cohesion_targeted_files.py": {
+      "class_count": 0,
+      "file_name": "tests/test_cohesion_targeted_files.py",
+      "last_modified": 1797006078.6909337,
+      "line_count": 92,
+      "md5": "1656da4731fae39646c7d4cee6df1818",
+      "method_count": 4,
+      "size": 3466,
+      "version_tags": []
+    }
+  },
+  "group": "test_cohesion_targeted_files",
+  "schema_version": 2
+}

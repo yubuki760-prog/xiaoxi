@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_integrity_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_setting_integrity_input_resilience.py",
+      "last_modified": 1797495765.7107239,
+      "line_count": 76,
+      "md5": "a0f748a356907e313828632690a92546",
+      "method_count": 6,
+      "size": 2552,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_integrity_input_resilience",
+  "schema_version": 2
+}

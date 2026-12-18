@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_dynamic_wiring.py": {
+      "class_count": 3,
+      "file_name": "tests/test_dynamic_wiring.py",
+      "last_modified": 1796293101.7850766,
+      "line_count": 112,
+      "md5": "00e460896b0ae81bea899bbecd81bd1f",
+      "method_count": 13,
+      "size": 5189,
+      "version_tags": []
+    }
+  },
+  "group": "test_dynamic_wiring",
+  "schema_version": 2
+}

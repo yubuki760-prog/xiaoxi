@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_plan_metadata_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_plan_metadata_resilience.py",
+      "last_modified": 1797407765.0601776,
+      "line_count": 80,
+      "md5": "9496c2ce7fb3a82ade9053191039a22d",
+      "method_count": 9,
+      "size": 2192,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_plan_metadata_resilience",
+  "schema_version": 2
+}

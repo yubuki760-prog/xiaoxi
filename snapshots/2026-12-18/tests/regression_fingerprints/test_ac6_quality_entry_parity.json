@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac6_quality_entry_parity.py": {
+      "class_count": 6,
+      "file_name": "tests/test_ac6_quality_entry_parity.py",
+      "last_modified": 1796617905.1613443,
+      "line_count": 213,
+      "md5": "6b93ee3c180268feb3388a92b255b1f7",
+      "method_count": 17,
+      "size": 7270,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac6_quality_entry_parity",
+  "schema_version": 2
+}

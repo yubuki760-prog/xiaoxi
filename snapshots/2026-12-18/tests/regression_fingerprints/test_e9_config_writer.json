@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_e9_config_writer.py": {
+      "class_count": 0,
+      "file_name": "tests/test_e9_config_writer.py",
+      "last_modified": 1791751474.8623579,
+      "line_count": 154,
+      "md5": "616f83aa5b338d853ca36db895c71969",
+      "method_count": 17,
+      "size": 6168,
+      "version_tags": []
+    }
+  },
+  "group": "test_e9_config_writer",
+  "schema_version": 2
+}

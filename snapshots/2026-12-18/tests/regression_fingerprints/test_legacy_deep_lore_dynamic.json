@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_deep_lore_dynamic.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_deep_lore_dynamic.py",
+      "last_modified": 1796912428.085659,
+      "line_count": 49,
+      "md5": "1ebd05a5500e71e9a5d8d94fa407126d",
+      "method_count": 4,
+      "size": 1743,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_deep_lore_dynamic",
+  "schema_version": 2
+}

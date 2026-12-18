@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_mutation_field_delete.py": {
+      "class_count": 3,
+      "file_name": "tests/test_setting_mutation_field_delete.py",
+      "last_modified": 1797524091.7409732,
+      "line_count": 170,
+      "md5": "00d51529d913b2996d1a100a750ea0bc",
+      "method_count": 21,
+      "size": 6754,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_mutation_field_delete",
+  "schema_version": 2
+}

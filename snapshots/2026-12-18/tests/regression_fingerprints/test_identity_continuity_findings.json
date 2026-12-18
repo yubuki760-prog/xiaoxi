@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_identity_continuity_findings.py": {
+      "class_count": 0,
+      "file_name": "tests/test_identity_continuity_findings.py",
+      "last_modified": 1797396975.325878,
+      "line_count": 168,
+      "md5": "66e26d8118e42be27e281f687e65b74a",
+      "method_count": 15,
+      "size": 7886,
+      "version_tags": []
+    }
+  },
+  "group": "test_identity_continuity_findings",
+  "schema_version": 2
+}

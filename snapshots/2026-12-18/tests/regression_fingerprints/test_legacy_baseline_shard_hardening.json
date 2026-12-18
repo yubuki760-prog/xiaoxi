@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_baseline_shard_hardening.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_baseline_shard_hardening.py",
+      "last_modified": 1797009694.5746627,
+      "line_count": 72,
+      "md5": "b69b0a60cc8cb71ba968ff4afcbb8e9f",
+      "method_count": 3,
+      "size": 2512,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_baseline_shard_hardening",
+  "schema_version": 2
+}

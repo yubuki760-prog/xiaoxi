@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_offline_fallback_engine.py": {
+      "class_count": 1,
+      "file_name": "tests/test_offline_fallback_engine.py",
+      "last_modified": 1797137489.302471,
+      "line_count": 39,
+      "md5": "358d44a549f685b1a9eeee6a53763d28",
+      "method_count": 5,
+      "size": 1526,
+      "version_tags": []
+    }
+  },
+  "group": "test_offline_fallback_engine",
+  "schema_version": 2
+}

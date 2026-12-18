@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_mechanical_acceptance.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_mechanical_acceptance.py",
+      "last_modified": 1796992797.846133,
+      "line_count": 156,
+      "md5": "3630457b4c349cc611efe4abc03f1043",
+      "method_count": 9,
+      "size": 6442,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_mechanical_acceptance",
+  "schema_version": 2
+}

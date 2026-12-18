@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_text_paragraph_splitting.py": {
+      "class_count": 0,
+      "file_name": "tests/test_text_paragraph_splitting.py",
+      "last_modified": 1797270846.886413,
+      "line_count": 23,
+      "md5": "97a5a91e180765002898653870f8a43d",
+      "method_count": 3,
+      "size": 729,
+      "version_tags": []
+    }
+  },
+  "group": "test_text_paragraph_splitting",
+  "schema_version": 2
+}

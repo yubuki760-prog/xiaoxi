@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_volume_fidelity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_volume_fidelity.py",
+      "last_modified": 1796832850.5713062,
+      "line_count": 48,
+      "md5": "97c541838092c5bba464f97909a52c97",
+      "method_count": 5,
+      "size": 1922,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_volume_fidelity",
+  "schema_version": 2
+}

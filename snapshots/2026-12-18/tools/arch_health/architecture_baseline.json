@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "note": "精确模块边例外；新增同规则边不会被豁免。每条例外必须在对应迁移任务中消减。",
+  "exceptions": [
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller",
+      "target": "core.code_executor",
+      "reason": "迁移期存量例外：待对应责任域收敛，不能作为新依赖模板",
+      "owner": "controller-composition + corresponding-domain",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller",
+      "target": "core.plugin_auto_loader",
+      "reason": "迁移期存量例外：待对应责任域收敛，不能作为新依赖模板",
+      "owner": "controller-composition + corresponding-domain",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller",
+      "target": "core.self_cognition_navigator",
+      "reason": "迁移期存量例外：待对应责任域收敛，不能作为新依赖模板",
+      "owner": "controller-composition + corresponding-domain",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller",
+      "target": "core.self_evolution_engine",
+      "reason": "迁移期存量例外：待对应责任域收敛，不能作为新依赖模板",
+      "owner": "controller-composition + corresponding-domain",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller",
+      "target": "core.self_learning_engine",
+      "reason": "迁移期存量例外：待对应责任域收敛，不能作为新依赖模板",
+      "owner": "controller-composition + corresponding-domain",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller",
+      "target": "core.self_portrait_engine",
+      "reason": "迁移期存量例外：待对应责任域收敛，不能作为新依赖模板",
+      "owner": "controller-composition + corresponding-domain",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller_component_init_mixin",
+      "target": "core.code_executor",
+      "reason": "既有组件初始化装配；Task16 收紧控制器 mixin 规则后显形，不是新依赖模板",
+      "owner": "controller-composition",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller_component_init_mixin",
+      "target": "core.self_cognition_navigator",
+      "reason": "既有认知能力懒加载装配；待组装根注入后退出",
+      "owner": "evolution-domain + controller-composition",
+      "exit_task": "Task 17/18"
+    },
+    {
+      "code": "controller-to-integration",
+      "source": "core.ai_controller_component_init_mixin",
+      "target": "core.self_portrait_engine",
+      "reason": "既有自我画像懒加载装配；待组装根注入后退出",
+      "owner": "evolution-domain + controller-composition",
+      "exit_task": "Task 17/18"
+    }
+  ]
+}

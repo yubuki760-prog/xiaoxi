@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_batch_failure.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_batch_failure.py",
+      "last_modified": 1797339154.8736799,
+      "line_count": 53,
+      "md5": "147bbb5559df068918f30033558bfd6e",
+      "method_count": 4,
+      "size": 2023,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_batch_failure",
+  "schema_version": 2
+}

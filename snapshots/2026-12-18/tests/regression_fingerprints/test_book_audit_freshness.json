@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_audit_freshness.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_audit_freshness.py",
+      "last_modified": 1797331080.2948737,
+      "line_count": 77,
+      "md5": "0032bb01d74f5626a208d173d01f43c1",
+      "method_count": 4,
+      "size": 3637,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_audit_freshness",
+  "schema_version": 2
+}

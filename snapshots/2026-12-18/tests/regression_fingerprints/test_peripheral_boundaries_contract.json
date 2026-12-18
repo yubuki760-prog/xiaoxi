@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_peripheral_boundaries_contract.py": {
+      "class_count": 4,
+      "file_name": "tests/test_peripheral_boundaries_contract.py",
+      "last_modified": 1797341739.3210635,
+      "line_count": 272,
+      "md5": "99e0f903e4e5ee3dfe7931bf8d31cd89",
+      "method_count": 22,
+      "size": 9778,
+      "version_tags": []
+    }
+  },
+  "group": "test_peripheral_boundaries_contract",
+  "schema_version": 2
+}

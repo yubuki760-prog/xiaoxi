@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_colloquial_number_extraction.py": {
+      "class_count": 3,
+      "file_name": "tests/test_colloquial_number_extraction.py",
+      "last_modified": 1796235056.1120327,
+      "line_count": 89,
+      "md5": "1bb79cfdac2af5cec6572121ebe58a14",
+      "method_count": 11,
+      "size": 4080,
+      "version_tags": []
+    }
+  },
+  "group": "test_colloquial_number_extraction",
+  "schema_version": 2
+}

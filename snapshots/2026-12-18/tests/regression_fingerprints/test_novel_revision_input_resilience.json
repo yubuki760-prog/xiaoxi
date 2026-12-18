@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_novel_revision_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_novel_revision_input_resilience.py",
+      "last_modified": 1797408868.7949421,
+      "line_count": 50,
+      "md5": "ce9f1fe945c72397b06aaac6dd4cfe6c",
+      "method_count": 4,
+      "size": 1571,
+      "version_tags": []
+    }
+  },
+  "group": "test_novel_revision_input_resilience",
+  "schema_version": 2
+}

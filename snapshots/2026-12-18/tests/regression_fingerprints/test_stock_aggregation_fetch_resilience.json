@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_aggregation_fetch_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_aggregation_fetch_resilience.py",
+      "last_modified": 1797447033.0076804,
+      "line_count": 105,
+      "md5": "7393d01d954da6aa4f0b0199bf57801a",
+      "method_count": 13,
+      "size": 4442,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_aggregation_fetch_resilience",
+  "schema_version": 2
+}

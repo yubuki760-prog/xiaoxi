@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_setting_ledger_identity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_setting_ledger_identity.py",
+      "last_modified": 1796920941.5106573,
+      "line_count": 60,
+      "md5": "5f17b8b82a8190aef48bc0a7c59b7645",
+      "method_count": 4,
+      "size": 1851,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_setting_ledger_identity",
+  "schema_version": 2
+}

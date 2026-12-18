@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_p1b_ab_string_refs.py": {
+      "class_count": 0,
+      "file_name": "tests/test_p1b_ab_string_refs.py",
+      "last_modified": 1792228696.7871923,
+      "line_count": 73,
+      "md5": "edcae54d688ae1d7aa4afd035938a41c",
+      "method_count": 7,
+      "size": 3692,
+      "version_tags": [
+        "V7.13"
+      ]
+    }
+  },
+  "group": "test_p1b_ab_string_refs",
+  "schema_version": 2
+}

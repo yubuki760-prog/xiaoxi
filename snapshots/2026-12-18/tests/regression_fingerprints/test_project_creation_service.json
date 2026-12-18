@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_creation_service.py": {
+      "class_count": 4,
+      "file_name": "tests/test_project_creation_service.py",
+      "last_modified": 1797141255.942656,
+      "line_count": 529,
+      "md5": "1b082a944cd2969da07823f3bd54250c",
+      "method_count": 41,
+      "size": 22073,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_creation_service",
+  "schema_version": 2
+}

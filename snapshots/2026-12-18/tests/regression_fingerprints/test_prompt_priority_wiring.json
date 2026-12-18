@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prompt_priority_wiring.py": {
+      "class_count": 2,
+      "file_name": "tests/test_prompt_priority_wiring.py",
+      "last_modified": 1797573347.6834228,
+      "line_count": 199,
+      "md5": "c40f201f35b9d1c469fa9f04ea5222f2",
+      "method_count": 21,
+      "size": 8023,
+      "version_tags": []
+    }
+  },
+  "group": "test_prompt_priority_wiring",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_name_drift_precision.py": {
+      "class_count": 0,
+      "file_name": "tests/test_name_drift_precision.py",
+      "last_modified": 1797141115.3244412,
+      "line_count": 54,
+      "md5": "76d8a68e00b4e8926f34bc09c850b3ee",
+      "method_count": 5,
+      "size": 2603,
+      "version_tags": []
+    }
+  },
+  "group": "test_name_drift_precision",
+  "schema_version": 2
+}

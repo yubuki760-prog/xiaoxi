@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_progress_bar.py": {
+      "class_count": 3,
+      "file_name": "tests/test_legacy_progress_bar.py",
+      "last_modified": 1796917132.1462083,
+      "line_count": 63,
+      "md5": "fd1372c8c9708f49783a73033a1ae1d7",
+      "method_count": 9,
+      "size": 1282,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_progress_bar",
+  "schema_version": 2
+}

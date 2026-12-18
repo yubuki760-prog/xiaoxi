@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_intent_provider_failure.py": {
+      "class_count": 2,
+      "file_name": "tests/test_intent_provider_failure.py",
+      "last_modified": 1797343518.9918072,
+      "line_count": 43,
+      "md5": "d6e32e6e0fe611310c533433ec629bd8",
+      "method_count": 4,
+      "size": 1399,
+      "version_tags": []
+    }
+  },
+  "group": "test_intent_provider_failure",
+  "schema_version": 2
+}

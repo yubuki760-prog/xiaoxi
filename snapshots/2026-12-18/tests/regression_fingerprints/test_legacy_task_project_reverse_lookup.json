@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_task_project_reverse_lookup.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_task_project_reverse_lookup.py",
+      "last_modified": 1797004066.7711031,
+      "line_count": 53,
+      "md5": "0be11f2497cc6d30b45d7c20c7b5222b",
+      "method_count": 6,
+      "size": 1612,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_task_project_reverse_lookup",
+  "schema_version": 2
+}

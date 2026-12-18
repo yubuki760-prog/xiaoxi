@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_web_research_report_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_web_research_report_resilience.py",
+      "last_modified": 1797406943.4328306,
+      "line_count": 66,
+      "md5": "4f1c3e6e07dea230338ed21acc351ff5",
+      "method_count": 5,
+      "size": 1805,
+      "version_tags": []
+    }
+  },
+  "group": "test_web_research_report_resilience",
+  "schema_version": 2
+}

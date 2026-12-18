@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_news_session_bounds.py": {
+      "class_count": 1,
+      "file_name": "tests/test_news_session_bounds.py",
+      "last_modified": 1797349114.8747869,
+      "line_count": 51,
+      "md5": "4b3374cf68c84a07644df6f7f3ce7f76",
+      "method_count": 5,
+      "size": 1701,
+      "version_tags": []
+    }
+  },
+  "group": "test_news_session_bounds",
+  "schema_version": 2
+}

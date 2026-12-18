@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_local_gguf_thinking_channel.py": {
+      "class_count": 0,
+      "file_name": "tests/test_local_gguf_thinking_channel.py",
+      "last_modified": 1791829388.2046597,
+      "line_count": 42,
+      "md5": "1430453c5dc1498bdf9c08f4aff6fe68",
+      "method_count": 2,
+      "size": 1474,
+      "version_tags": []
+    }
+  },
+  "group": "test_local_gguf_thinking_channel",
+  "schema_version": 2
+}

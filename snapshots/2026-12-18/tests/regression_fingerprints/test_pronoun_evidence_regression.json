@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_pronoun_evidence_regression.py": {
+      "class_count": 0,
+      "file_name": "tests/test_pronoun_evidence_regression.py",
+      "last_modified": 1797356837.408325,
+      "line_count": 240,
+      "md5": "ef163f31dc2407f997dda07c52a27b7f",
+      "method_count": 13,
+      "size": 10722,
+      "version_tags": []
+    }
+  },
+  "group": "test_pronoun_evidence_regression",
+  "schema_version": 2
+}

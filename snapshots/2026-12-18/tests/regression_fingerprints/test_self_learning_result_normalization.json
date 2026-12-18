@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_learning_result_normalization.py": {
+      "class_count": 0,
+      "file_name": "tests/test_self_learning_result_normalization.py",
+      "last_modified": 1797334300.0811224,
+      "line_count": 83,
+      "md5": "80f511f5c89b37bae68b21fed1b6e99d",
+      "method_count": 6,
+      "size": 3324,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_learning_result_normalization",
+  "schema_version": 2
+}

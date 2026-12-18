@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_chapter_title_generator.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_chapter_title_generator.py",
+      "last_modified": 1796910683.376696,
+      "line_count": 30,
+      "md5": "56d45a43226a5e3946bffd8a38242f6f",
+      "method_count": 2,
+      "size": 1014,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_chapter_title_generator",
+  "schema_version": 2
+}

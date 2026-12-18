@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cas_accepted_summary_provenance.py": {
+      "class_count": 1,
+      "file_name": "tests/test_cas_accepted_summary_provenance.py",
+      "last_modified": 1797314243.2635887,
+      "line_count": 44,
+      "md5": "0e7385837f2a9a2131188e5a9ad940be",
+      "method_count": 6,
+      "size": 1439,
+      "version_tags": []
+    }
+  },
+  "group": "test_cas_accepted_summary_provenance",
+  "schema_version": 2
+}

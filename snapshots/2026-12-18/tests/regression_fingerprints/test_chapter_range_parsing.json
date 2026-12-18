@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_range_parsing.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_range_parsing.py",
+      "last_modified": 1797497779.3966732,
+      "line_count": 61,
+      "md5": "cce9539740ece1f7f03cabd0d8e22faa",
+      "method_count": 10,
+      "size": 2212,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_range_parsing",
+  "schema_version": 2
+}

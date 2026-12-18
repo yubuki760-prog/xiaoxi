@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_project_tree_identity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_project_tree_identity.py",
+      "last_modified": 1797073783.9835036,
+      "line_count": 47,
+      "md5": "c4fddab9f394f6ac418e246edc4a87a2",
+      "method_count": 3,
+      "size": 1370,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_project_tree_identity",
+  "schema_version": 2
+}

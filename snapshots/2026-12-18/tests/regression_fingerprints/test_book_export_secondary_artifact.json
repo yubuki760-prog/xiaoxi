@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_export_secondary_artifact.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_export_secondary_artifact.py",
+      "last_modified": 1797173917.693653,
+      "line_count": 47,
+      "md5": "ee7ea8ee1ea1854f71856964f10a7339",
+      "method_count": 2,
+      "size": 1929,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_export_secondary_artifact",
+  "schema_version": 2
+}

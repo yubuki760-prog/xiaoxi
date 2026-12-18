@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_finalize.py": {
+      "class_count": 2,
+      "file_name": "tests/test_book_run_finalize.py",
+      "last_modified": 1797164226.2755766,
+      "line_count": 112,
+      "md5": "7cbe54cca0a6c4a57e5aac4553202026",
+      "method_count": 5,
+      "size": 5361,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_finalize",
+  "schema_version": 2
+}

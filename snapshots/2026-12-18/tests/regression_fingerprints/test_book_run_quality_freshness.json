@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_quality_freshness.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_run_quality_freshness.py",
+      "last_modified": 1796751958.5831592,
+      "line_count": 102,
+      "md5": "c387278f1e458ca70ec8dc017253aa8d",
+      "method_count": 7,
+      "size": 3598,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_quality_freshness",
+  "schema_version": 2
+}

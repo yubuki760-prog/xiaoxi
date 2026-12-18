@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_word_count_reconciliation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_word_count_reconciliation.py",
+      "last_modified": 1796917796.7746484,
+      "line_count": 66,
+      "md5": "d42163f3b9e0ba5b346bddec2d63821a",
+      "method_count": 5,
+      "size": 2130,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_word_count_reconciliation",
+  "schema_version": 2
+}

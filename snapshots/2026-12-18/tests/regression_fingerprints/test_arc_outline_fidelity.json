@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_outline_fidelity.py": {
+      "class_count": 6,
+      "file_name": "tests/test_arc_outline_fidelity.py",
+      "last_modified": 1797081816.578838,
+      "line_count": 186,
+      "md5": "9ecf91a4562af336f3e548ae9f93f9af",
+      "method_count": 13,
+      "size": 8068,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_outline_fidelity",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_prompt_render.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_prompt_render.py",
+      "last_modified": 1796841169.669142,
+      "line_count": 36,
+      "md5": "f9c4e17146803774b0f5d20dc24a02b8",
+      "method_count": 2,
+      "size": 1188,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_prompt_render",
+  "schema_version": 2
+}

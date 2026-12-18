@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_repository_batch_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_setting_repository_batch_resilience.py",
+      "last_modified": 1797484353.126722,
+      "line_count": 93,
+      "md5": "05f5ccb13b4feba8885b5c5abe25f9fd",
+      "method_count": 12,
+      "size": 3144,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_repository_batch_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_dynamic_core_protection_category_rules.py": {
+      "class_count": 4,
+      "file_name": "tests/test_dynamic_core_protection_category_rules.py",
+      "last_modified": 1791751474.100583,
+      "line_count": 134,
+      "md5": "7617b538e481f5200153f53e9a9fbe7d",
+      "method_count": 8,
+      "size": 6029,
+      "version_tags": []
+    }
+  },
+  "group": "test_dynamic_core_protection_category_rules",
+  "schema_version": 2
+}

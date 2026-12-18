@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_f6c_short_name_guard.py": {
+      "class_count": 1,
+      "file_name": "tests/test_f6c_short_name_guard.py",
+      "last_modified": 1796244015.191316,
+      "line_count": 31,
+      "md5": "fe6c2d8b51d9c06bbf3187549fe1c8f8",
+      "method_count": 3,
+      "size": 1224,
+      "version_tags": []
+    }
+  },
+  "group": "test_f6c_short_name_guard",
+  "schema_version": 2
+}

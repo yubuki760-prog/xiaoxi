@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_healing_cleanup_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_self_healing_cleanup_integrity.py",
+      "last_modified": 1797243344.1332748,
+      "line_count": 43,
+      "md5": "8f33060fb95bf18ef963ba862429f6e0",
+      "method_count": 3,
+      "size": 1163,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_healing_cleanup_integrity",
+  "schema_version": 2
+}

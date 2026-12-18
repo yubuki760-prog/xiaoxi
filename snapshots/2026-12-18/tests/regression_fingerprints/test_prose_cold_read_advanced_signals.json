@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_cold_read_advanced_signals.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_cold_read_advanced_signals.py",
+      "last_modified": 1797360700.973783,
+      "line_count": 84,
+      "md5": "6943bcd547dee41a2aa7c634e23ba7bb",
+      "method_count": 5,
+      "size": 3554,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_cold_read_advanced_signals",
+  "schema_version": 2
+}

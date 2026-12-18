@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_user_demand_pattern_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_user_demand_pattern_resilience.py",
+      "last_modified": 1797437614.336147,
+      "line_count": 165,
+      "md5": "2c44d1c0b2d530599c79d017abfc0d1b",
+      "method_count": 16,
+      "size": 5596,
+      "version_tags": []
+    }
+  },
+  "group": "test_user_demand_pattern_resilience",
+  "schema_version": 2
+}

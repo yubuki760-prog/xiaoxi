@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_final_audit.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_final_audit.py",
+      "last_modified": 1797407122.5231895,
+      "line_count": 139,
+      "md5": "097a716d8be6a22085bb8b0db1a3e7c0",
+      "method_count": 9,
+      "size": 5694,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_final_audit",
+  "schema_version": 2
+}

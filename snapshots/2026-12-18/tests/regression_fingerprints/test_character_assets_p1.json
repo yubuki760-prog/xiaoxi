@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_assets_p1.py": {
+      "class_count": 8,
+      "file_name": "tests/test_character_assets_p1.py",
+      "last_modified": 1797061518.510636,
+      "line_count": 238,
+      "md5": "0a6d706dde16fdfe075edb45fb77baf0",
+      "method_count": 26,
+      "size": 11126,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_assets_p1",
+  "schema_version": 2
+}

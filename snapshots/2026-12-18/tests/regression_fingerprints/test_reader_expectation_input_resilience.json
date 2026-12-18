@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reader_expectation_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_reader_expectation_input_resilience.py",
+      "last_modified": 1797483723.2147622,
+      "line_count": 106,
+      "md5": "3f3631af077ff68f66d17df6bbdc0c02",
+      "method_count": 8,
+      "size": 4358,
+      "version_tags": []
+    }
+  },
+  "group": "test_reader_expectation_input_resilience",
+  "schema_version": 2
+}

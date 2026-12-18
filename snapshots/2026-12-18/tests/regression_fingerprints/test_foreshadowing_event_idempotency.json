@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadowing_event_idempotency.py": {
+      "class_count": 0,
+      "file_name": "tests/test_foreshadowing_event_idempotency.py",
+      "last_modified": 1797484181.707567,
+      "line_count": 99,
+      "md5": "97c2c3699eff31ce6113e01aa9867050",
+      "method_count": 6,
+      "size": 3625,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadowing_event_idempotency",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_intent_fewshot.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_intent_fewshot.py",
+      "last_modified": 1796841004.4122176,
+      "line_count": 47,
+      "md5": "6805c8685e71a1f813db719a461ef10a",
+      "method_count": 3,
+      "size": 1298,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_intent_fewshot",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_report_annotations_sync.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_report_annotations_sync.py",
+      "last_modified": 1796744562.5186024,
+      "line_count": 44,
+      "md5": "7861313f3e05d93f4c99a08163055948",
+      "method_count": 3,
+      "size": 1870,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_report_annotations_sync",
+  "schema_version": 2
+}

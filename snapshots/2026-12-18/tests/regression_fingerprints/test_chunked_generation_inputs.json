@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chunked_generation_inputs.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chunked_generation_inputs.py",
+      "last_modified": 1797348186.4948123,
+      "line_count": 36,
+      "md5": "fa12a4bcae65cdccb7ad50a7f07e2cfa",
+      "method_count": 2,
+      "size": 1237,
+      "version_tags": []
+    }
+  },
+  "group": "test_chunked_generation_inputs",
+  "schema_version": 2
+}

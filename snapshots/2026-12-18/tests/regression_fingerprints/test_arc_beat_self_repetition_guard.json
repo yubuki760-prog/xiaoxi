@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_beat_self_repetition_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_arc_beat_self_repetition_guard.py",
+      "last_modified": 1797400472.8288412,
+      "line_count": 112,
+      "md5": "2c619bb46625d67a738ff25871e8d89c",
+      "method_count": 6,
+      "size": 5944,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_beat_self_repetition_guard",
+  "schema_version": 2
+}

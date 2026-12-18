@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_accepted_summary_generation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_accepted_summary_generation.py",
+      "last_modified": 1797161667.209696,
+      "line_count": 57,
+      "md5": "de93c66dcf1fb245af26337df4116b25",
+      "method_count": 4,
+      "size": 2434,
+      "version_tags": []
+    }
+  },
+  "group": "test_accepted_summary_generation",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_architecture_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_architecture_contract.py",
+      "last_modified": 1796571977.8263836,
+      "line_count": 170,
+      "md5": "4eb6e214ff18ec763baa7cae9d1bdfcc",
+      "method_count": 12,
+      "size": 6455,
+      "version_tags": []
+    }
+  },
+  "group": "test_architecture_contract",
+  "schema_version": 2
+}

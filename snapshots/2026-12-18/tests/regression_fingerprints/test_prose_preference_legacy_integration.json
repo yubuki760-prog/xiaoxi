@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_preference_legacy_integration.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_preference_legacy_integration.py",
+      "last_modified": 1797058985.661182,
+      "line_count": 103,
+      "md5": "3e25d892361d72f87117ff4f8a56bd0c",
+      "method_count": 5,
+      "size": 4329,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_preference_legacy_integration",
+  "schema_version": 2
+}

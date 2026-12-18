@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_file_size_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_file_size_guard.py",
+      "last_modified": 1797085637.6462772,
+      "line_count": 227,
+      "md5": "90a54c9f9ca2e776f8ad5bc44c7a3761",
+      "method_count": 17,
+      "size": 9591,
+      "version_tags": []
+    }
+  },
+  "group": "test_file_size_guard",
+  "schema_version": 2
+}

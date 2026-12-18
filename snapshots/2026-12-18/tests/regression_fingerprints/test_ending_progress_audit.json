@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ending_progress_audit.py": {
+      "class_count": 1,
+      "file_name": "tests/test_ending_progress_audit.py",
+      "last_modified": 1797153763.176707,
+      "line_count": 92,
+      "md5": "f7286a33f0a5c1e637bad550ef9496c9",
+      "method_count": 7,
+      "size": 4034,
+      "version_tags": []
+    }
+  },
+  "group": "test_ending_progress_audit",
+  "schema_version": 2
+}

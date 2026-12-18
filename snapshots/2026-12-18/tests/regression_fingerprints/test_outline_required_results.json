@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_required_results.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_required_results.py",
+      "last_modified": 1797404806.3191626,
+      "line_count": 93,
+      "md5": "90058e71a940d191872e9795ac8f8f1d",
+      "method_count": 7,
+      "size": 4216,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_required_results",
+  "schema_version": 2
+}

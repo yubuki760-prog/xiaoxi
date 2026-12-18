@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_length_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_length_wiring.py",
+      "last_modified": 1797578055.8843646,
+      "line_count": 143,
+      "md5": "f15e92a277c01abb3af00ce73d758132",
+      "method_count": 7,
+      "size": 5778,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_length_wiring",
+  "schema_version": 2
+}

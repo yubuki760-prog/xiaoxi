@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_sector_resonance_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_sector_resonance_contract.py",
+      "last_modified": 1797321441.4686763,
+      "line_count": 62,
+      "md5": "3ba9d2cb1a09d04d4da5dd59dae61ea2",
+      "method_count": 6,
+      "size": 1941,
+      "version_tags": []
+    }
+  },
+  "group": "test_sector_resonance_contract",
+  "schema_version": 2
+}

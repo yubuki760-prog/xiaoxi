@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_summary_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_summary_evidence.py",
+      "last_modified": 1797314266.3089051,
+      "line_count": 185,
+      "md5": "f3d2d0b7da5b6c40b562f807241c0795",
+      "method_count": 10,
+      "size": 7322,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_summary_evidence",
+  "schema_version": 2
+}

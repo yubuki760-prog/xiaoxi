@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_knowledge_graph_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_knowledge_graph_resilience.py",
+      "last_modified": 1797273963.413255,
+      "line_count": 52,
+      "md5": "b4e114133bf27d115fc25d555579330a",
+      "method_count": 4,
+      "size": 1821,
+      "version_tags": []
+    }
+  },
+  "group": "test_knowledge_graph_resilience",
+  "schema_version": 2
+}

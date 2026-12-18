@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_persistence_live_path.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_persistence_live_path.py",
+      "last_modified": 1797344426.4521875,
+      "line_count": 277,
+      "md5": "bef07aaa4dd7aebce837875498f552de",
+      "method_count": 12,
+      "size": 11577,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_persistence_live_path",
+  "schema_version": 2
+}

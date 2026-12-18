@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_recovery_report_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_run_recovery_report_contract.py",
+      "last_modified": 1797432354.1455872,
+      "line_count": 124,
+      "md5": "f80ae9955a1f04722025ebb4feecba6f",
+      "method_count": 6,
+      "size": 4833,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_recovery_report_contract",
+  "schema_version": 2
+}

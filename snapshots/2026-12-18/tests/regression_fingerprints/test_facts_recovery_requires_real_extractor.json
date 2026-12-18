@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_facts_recovery_requires_real_extractor.py": {
+      "class_count": 0,
+      "file_name": "tests/test_facts_recovery_requires_real_extractor.py",
+      "last_modified": 1797164806.6710122,
+      "line_count": 46,
+      "md5": "7439bfac11521b23e0e3d898f44ee089",
+      "method_count": 3,
+      "size": 1787,
+      "version_tags": []
+    }
+  },
+  "group": "test_facts_recovery_requires_real_extractor",
+  "schema_version": 2
+}

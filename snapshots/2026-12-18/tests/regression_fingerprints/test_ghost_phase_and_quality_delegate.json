@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ghost_phase_and_quality_delegate.py": {
+      "class_count": 2,
+      "file_name": "tests/test_ghost_phase_and_quality_delegate.py",
+      "last_modified": 1796633585.3241186,
+      "line_count": 53,
+      "md5": "b018d9033a7add9ece007e0fa331b7fb",
+      "method_count": 5,
+      "size": 1672,
+      "version_tags": []
+    }
+  },
+  "group": "test_ghost_phase_and_quality_delegate",
+  "schema_version": 2
+}

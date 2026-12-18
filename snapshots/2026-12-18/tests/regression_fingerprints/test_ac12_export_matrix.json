@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac12_export_matrix.py": {
+      "class_count": 0,
+      "file_name": "tests/test_ac12_export_matrix.py",
+      "last_modified": 1797155668.2693448,
+      "line_count": 203,
+      "md5": "d7d0d5682051be03f069bc1b1b18ddec",
+      "method_count": 8,
+      "size": 9341,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac12_export_matrix",
+  "schema_version": 2
+}

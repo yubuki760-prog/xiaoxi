@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_recovery_trust.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_recovery_trust.py",
+      "last_modified": 1797486948.8363545,
+      "line_count": 155,
+      "md5": "d8e15c4044b85a3af4fbdfe7ccfcd11b",
+      "method_count": 10,
+      "size": 6371,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_recovery_trust",
+  "schema_version": 2
+}

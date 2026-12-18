@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_gui_model_size_status.py": {
+      "class_count": 3,
+      "file_name": "tests/test_gui_model_size_status.py",
+      "last_modified": 1796633147.126888,
+      "line_count": 47,
+      "md5": "fe705ec94e453e3ecfdfe7d9629b326f",
+      "method_count": 6,
+      "size": 1209,
+      "version_tags": []
+    }
+  },
+  "group": "test_gui_model_size_status",
+  "schema_version": 2
+}

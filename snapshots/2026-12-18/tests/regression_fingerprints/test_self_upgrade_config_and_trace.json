@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_upgrade_config_and_trace.py": {
+      "class_count": 0,
+      "file_name": "tests/test_self_upgrade_config_and_trace.py",
+      "last_modified": 1796633891.5565317,
+      "line_count": 47,
+      "md5": "b6e3a439306126aac57daee84a573967",
+      "method_count": 3,
+      "size": 1516,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_upgrade_config_and_trace",
+  "schema_version": 2
+}

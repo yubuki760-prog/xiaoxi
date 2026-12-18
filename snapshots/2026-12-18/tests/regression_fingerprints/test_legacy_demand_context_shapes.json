@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_demand_context_shapes.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_demand_context_shapes.py",
+      "last_modified": 1797006361.9037404,
+      "line_count": 48,
+      "md5": "3c37d132b6c7d01380305fb774481324",
+      "method_count": 4,
+      "size": 1438,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_demand_context_shapes",
+  "schema_version": 2
+}

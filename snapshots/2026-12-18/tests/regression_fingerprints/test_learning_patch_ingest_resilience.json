@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_learning_patch_ingest_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_learning_patch_ingest_resilience.py",
+      "last_modified": 1797401266.0397887,
+      "line_count": 67,
+      "md5": "0095a7d8201fc2f4859d7c4241672c75",
+      "method_count": 5,
+      "size": 2088,
+      "version_tags": []
+    }
+  },
+  "group": "test_learning_patch_ingest_resilience",
+  "schema_version": 2
+}

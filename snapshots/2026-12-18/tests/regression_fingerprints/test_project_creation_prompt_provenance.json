@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_creation_prompt_provenance.py": {
+      "class_count": 1,
+      "file_name": "tests/test_project_creation_prompt_provenance.py",
+      "last_modified": 1796838776.8600302,
+      "line_count": 77,
+      "md5": "e64250dd0a20b4639fc8784a8b1cdd0e",
+      "method_count": 4,
+      "size": 2841,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_creation_prompt_provenance",
+  "schema_version": 2
+}

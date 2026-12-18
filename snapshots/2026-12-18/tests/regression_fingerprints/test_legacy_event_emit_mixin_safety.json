@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_event_emit_mixin_safety.py": {
+      "class_count": 4,
+      "file_name": "tests/test_legacy_event_emit_mixin_safety.py",
+      "last_modified": 1796972775.2838242,
+      "line_count": 160,
+      "md5": "d8b9bcf1214821a28884562c4c2223ec",
+      "method_count": 14,
+      "size": 5067,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_event_emit_mixin_safety",
+  "schema_version": 2
+}

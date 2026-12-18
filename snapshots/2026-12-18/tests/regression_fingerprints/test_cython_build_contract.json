@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cython_build_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_cython_build_contract.py",
+      "last_modified": 1797277725.290979,
+      "line_count": 48,
+      "md5": "4573bfd7fe6ef169ac1e88f6e07dea97",
+      "method_count": 4,
+      "size": 2038,
+      "version_tags": []
+    }
+  },
+  "group": "test_cython_build_contract",
+  "schema_version": 2
+}

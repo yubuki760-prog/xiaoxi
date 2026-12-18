@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_python_code_generator_analysis.py": {
+      "class_count": 0,
+      "file_name": "tests/test_python_code_generator_analysis.py",
+      "last_modified": 1796714374.6020613,
+      "line_count": 41,
+      "md5": "2d1c02e46518fa95f8124644de72698d",
+      "method_count": 4,
+      "size": 1513,
+      "version_tags": []
+    }
+  },
+  "group": "test_python_code_generator_analysis",
+  "schema_version": 2
+}

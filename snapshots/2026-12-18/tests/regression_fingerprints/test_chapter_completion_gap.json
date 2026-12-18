@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_completion_gap.py": {
+      "class_count": 2,
+      "file_name": "tests/test_chapter_completion_gap.py",
+      "last_modified": 1797439562.9176786,
+      "line_count": 204,
+      "md5": "8f22e679ecafaee0b2b97fd2717d601e",
+      "method_count": 16,
+      "size": 7506,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_completion_gap",
+  "schema_version": 2
+}

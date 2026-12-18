@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_paths_writable_probe.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_paths_writable_probe.py",
+      "last_modified": 1796992413.41546,
+      "line_count": 24,
+      "md5": "41c3a40259507618e9f6aedcd41abc82",
+      "method_count": 2,
+      "size": 771,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_paths_writable_probe",
+  "schema_version": 2
+}

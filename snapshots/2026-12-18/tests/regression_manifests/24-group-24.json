@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "24-group-24",
+  "name": "在线学习闭环",
+  "purpose": "验证能力外问题可先查本地知识、再联网学习、沉淀审计并生成可追溯回答。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_online_learning_router.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

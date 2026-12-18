@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_tests_for_changes_minset.py": {
+      "class_count": 0,
+      "file_name": "tests/test_tests_for_changes_minset.py",
+      "last_modified": 1797489225.7923791,
+      "line_count": 51,
+      "md5": "e4f1ae352405d3ac6689b4b69d077151",
+      "method_count": 4,
+      "size": 1805,
+      "version_tags": []
+    }
+  },
+  "group": "test_tests_for_changes_minset",
+  "schema_version": 2
+}

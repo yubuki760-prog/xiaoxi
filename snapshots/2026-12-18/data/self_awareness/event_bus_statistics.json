@@ -1,0 +1,18 @@
+{
+  "total_events_published": 0,
+  "total_events_by_type": {},
+  "total_deliveries": 0,
+  "total_successful_deliveries": 0,
+  "total_failed_deliveries": 0,
+  "total_filtered_deliveries": 0,
+  "delivery_success_rate": 0.0,
+  "dead_letter_count": 0,
+  "active_subscriptions": 2,
+  "active_aggregators": 0,
+  "log_entries": 0,
+  "log_retention": 1000,
+  "aggregator_total_aggregations": 0,
+  "aggregator_total_timeout_flushes": 0,
+  "aggregator_total_failures": 0,
+  "aggregator_pending_events": 0
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_timeline_violation.py": {
+      "class_count": 2,
+      "file_name": "tests/test_character_timeline_violation.py",
+      "last_modified": 1796285658.4657228,
+      "line_count": 82,
+      "md5": "ecb96525e050016620b19771239594fd",
+      "method_count": 11,
+      "size": 3259,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_timeline_violation",
+  "schema_version": 2
+}

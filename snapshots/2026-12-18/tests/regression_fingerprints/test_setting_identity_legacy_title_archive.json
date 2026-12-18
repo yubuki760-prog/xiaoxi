@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_identity_legacy_title_archive.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_identity_legacy_title_archive.py",
+      "last_modified": 1797516930.8380072,
+      "line_count": 110,
+      "md5": "0b98032acc7595636ad7cab7ab9525fa",
+      "method_count": 7,
+      "size": 5381,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_identity_legacy_title_archive",
+  "schema_version": 2
+}

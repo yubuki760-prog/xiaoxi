@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_schema_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_schema_guard.py",
+      "last_modified": 1796840506.0289254,
+      "line_count": 31,
+      "md5": "9d0dd3d7ecbff6ebc0c702c3187e6e52",
+      "method_count": 4,
+      "size": 976,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_schema_guard",
+  "schema_version": 2
+}

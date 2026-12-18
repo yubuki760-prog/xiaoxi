@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_disk_cache_locks.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_disk_cache_locks.py",
+      "last_modified": 1796909518.984652,
+      "line_count": 93,
+      "md5": "ea4026db3a3f050f5368672e5b2b098e",
+      "method_count": 8,
+      "size": 2936,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_disk_cache_locks",
+  "schema_version": 2
+}

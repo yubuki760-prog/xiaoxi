@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "group": "22-group-22",
+  "name": "大纲确认与恢复应用服务",
+  "purpose": "统一待确认大纲查找/终态防复活、僵尸重生、确认记账、重复确认、修改保留原大纲与首批派发，防止控制器和旧执行器形成第二套规则。",
+  "timeout_seconds": 600,
+  "allow_repeated_tests": true,
+  "tests": [
+    "tests/test_outline_application_service.py",
+    "tests/test_pending_outline_zombie_plan.py",
+    "tests/test_outline_empty_zombie_guard.py",
+    "tests/test_reconciliation_outline_confirmation.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ],
+  "owned_tests": [
+    "tests/test_outline_application_service.py",
+    "tests/test_pending_outline_zombie_plan.py",
+    "tests/test_outline_empty_zombie_guard.py"
+  ]
+}

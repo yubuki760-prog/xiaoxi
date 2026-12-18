@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_history_state_support_integrity.py": {
+      "class_count": 2,
+      "file_name": "tests/test_history_state_support_integrity.py",
+      "last_modified": 1797190201.8217728,
+      "line_count": 90,
+      "md5": "ac2012ab0737920c4ab4cf940783e806",
+      "method_count": 10,
+      "size": 3291,
+      "version_tags": []
+    }
+  },
+  "group": "test_history_state_support_integrity",
+  "schema_version": 2
+}

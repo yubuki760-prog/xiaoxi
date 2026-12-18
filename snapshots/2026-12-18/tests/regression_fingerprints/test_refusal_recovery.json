@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_refusal_recovery.py": {
+      "class_count": 2,
+      "file_name": "tests/test_refusal_recovery.py",
+      "last_modified": 1796378697.2958882,
+      "line_count": 184,
+      "md5": "91f3bca8842c02be8baa719ab6f55acb",
+      "method_count": 13,
+      "size": 6635,
+      "version_tags": []
+    }
+  },
+  "group": "test_refusal_recovery",
+  "schema_version": 2
+}

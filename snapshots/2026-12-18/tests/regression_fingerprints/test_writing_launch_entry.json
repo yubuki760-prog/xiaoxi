@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_launch_entry.py": {
+      "class_count": 3,
+      "file_name": "tests/test_writing_launch_entry.py",
+      "last_modified": 1797485392.0537293,
+      "line_count": 171,
+      "md5": "faa2ef60ee7878039983d132270b8c98",
+      "method_count": 11,
+      "size": 6171,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_launch_entry",
+  "schema_version": 2
+}

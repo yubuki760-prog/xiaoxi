@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_video_watching_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_video_watching_input_resilience.py",
+      "last_modified": 1797395227.473998,
+      "line_count": 79,
+      "md5": "c97ac1e3e87d5baa46814b5c917dcd38",
+      "method_count": 8,
+      "size": 2497,
+      "version_tags": []
+    }
+  },
+  "group": "test_video_watching_input_resilience",
+  "schema_version": 2
+}

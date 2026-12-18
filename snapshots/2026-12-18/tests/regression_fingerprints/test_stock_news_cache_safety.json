@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_news_cache_safety.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_news_cache_safety.py",
+      "last_modified": 1797405902.2697878,
+      "line_count": 62,
+      "md5": "77cdc58ba926955a830760439c4371df",
+      "method_count": 6,
+      "size": 1951,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_news_cache_safety",
+  "schema_version": 2
+}

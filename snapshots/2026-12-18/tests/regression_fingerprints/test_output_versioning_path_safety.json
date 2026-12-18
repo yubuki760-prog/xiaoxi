@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_output_versioning_path_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_output_versioning_path_safety.py",
+      "last_modified": 1797359849.785901,
+      "line_count": 43,
+      "md5": "24c80e3223fbd12a0e1c92e855a58803",
+      "method_count": 4,
+      "size": 1556,
+      "version_tags": []
+    }
+  },
+  "group": "test_output_versioning_path_safety",
+  "schema_version": 2
+}

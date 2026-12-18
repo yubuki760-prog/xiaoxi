@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_external_injection_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_external_injection_input_resilience.py",
+      "last_modified": 1797417106.8413687,
+      "line_count": 64,
+      "md5": "e7280618986413d687d8ebbeed5c16db",
+      "method_count": 9,
+      "size": 2200,
+      "version_tags": []
+    }
+  },
+  "group": "test_external_injection_input_resilience",
+  "schema_version": 2
+}

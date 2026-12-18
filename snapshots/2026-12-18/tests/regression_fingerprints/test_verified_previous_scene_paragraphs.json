@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_verified_previous_scene_paragraphs.py": {
+      "class_count": 0,
+      "file_name": "tests/test_verified_previous_scene_paragraphs.py",
+      "last_modified": 1797396038.7829857,
+      "line_count": 63,
+      "md5": "1c7fdec61d912a71dba19dafce4495a9",
+      "method_count": 2,
+      "size": 2896,
+      "version_tags": []
+    }
+  },
+  "group": "test_verified_previous_scene_paragraphs",
+  "schema_version": 2
+}

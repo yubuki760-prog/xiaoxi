@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_command_audit_result_summary.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_command_audit_result_summary.py",
+      "last_modified": 1797493971.3205173,
+      "line_count": 54,
+      "md5": "6147611d97b95697425c05992d88dc37",
+      "method_count": 6,
+      "size": 1788,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_command_audit_result_summary",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_chapter_provenance.py": {
+      "class_count": 2,
+      "file_name": "tests/test_outline_chapter_provenance.py",
+      "last_modified": 1796899190.2313726,
+      "line_count": 145,
+      "md5": "da4fdd2a3e8d14b491ca68c0d8f61249",
+      "method_count": 12,
+      "size": 5964,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_chapter_provenance",
+  "schema_version": 2
+}

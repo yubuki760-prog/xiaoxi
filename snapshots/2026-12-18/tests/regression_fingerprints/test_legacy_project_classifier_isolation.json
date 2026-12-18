@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_project_classifier_isolation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_project_classifier_isolation.py",
+      "last_modified": 1796911288.644289,
+      "line_count": 52,
+      "md5": "f819e18261a4b127ec6d3ce6c20c0ac9",
+      "method_count": 4,
+      "size": 1471,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_project_classifier_isolation",
+  "schema_version": 2
+}

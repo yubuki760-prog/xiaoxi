@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_manuscript_workbench_service.py": {
+      "class_count": 2,
+      "file_name": "tests/test_manuscript_workbench_service.py",
+      "last_modified": 1797570748.174102,
+      "line_count": 403,
+      "md5": "b81272d41ca2b5c3b2dbd280b16d5b5e",
+      "method_count": 17,
+      "size": 18658,
+      "version_tags": []
+    }
+  },
+  "group": "test_manuscript_workbench_service",
+  "schema_version": 2
+}

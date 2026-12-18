@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_coherence_audit_quality_wiring.py": {
+      "class_count": 1,
+      "file_name": "tests/test_coherence_audit_quality_wiring.py",
+      "last_modified": 1791751474.9160688,
+      "line_count": 92,
+      "md5": "c4b36fd0b152cd6aa6339f0984e482aa",
+      "method_count": 8,
+      "size": 3188,
+      "version_tags": []
+    }
+  },
+  "group": "test_coherence_audit_quality_wiring",
+  "schema_version": 2
+}

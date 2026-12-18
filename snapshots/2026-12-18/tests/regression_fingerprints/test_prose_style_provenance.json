@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_style_provenance.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_style_provenance.py",
+      "last_modified": 1797054271.6861646,
+      "line_count": 166,
+      "md5": "6b4639922a455915bcc9ce6ab9c59fc7",
+      "method_count": 12,
+      "size": 7368,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_style_provenance",
+  "schema_version": 2
+}

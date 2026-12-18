@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_action_chat_routing.py": {
+      "class_count": 3,
+      "file_name": "tests/test_demand_action_chat_routing.py",
+      "last_modified": 1797342130.6034715,
+      "line_count": 181,
+      "md5": "48cd9a3774eed033c05f00bea5a49764",
+      "method_count": 10,
+      "size": 6807,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_action_chat_routing",
+  "schema_version": 2
+}

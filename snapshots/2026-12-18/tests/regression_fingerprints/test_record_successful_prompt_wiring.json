@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_record_successful_prompt_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_record_successful_prompt_wiring.py",
+      "last_modified": 1791751474.1418252,
+      "line_count": 111,
+      "md5": "17209745100582246a796803969a3d29",
+      "method_count": 5,
+      "size": 5162,
+      "version_tags": []
+    }
+  },
+  "group": "test_record_successful_prompt_wiring",
+  "schema_version": 2
+}

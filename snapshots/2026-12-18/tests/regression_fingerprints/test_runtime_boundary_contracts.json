@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_runtime_boundary_contracts.py": {
+      "class_count": 0,
+      "file_name": "tests/test_runtime_boundary_contracts.py",
+      "last_modified": 1796627680.111026,
+      "line_count": 52,
+      "md5": "6cade770711c0985e90a88463fcd77d7",
+      "method_count": 3,
+      "size": 1905,
+      "version_tags": []
+    }
+  },
+  "group": "test_runtime_boundary_contracts",
+  "schema_version": 2
+}

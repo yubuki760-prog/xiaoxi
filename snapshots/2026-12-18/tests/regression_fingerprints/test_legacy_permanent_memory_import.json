@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_permanent_memory_import.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_permanent_memory_import.py",
+      "last_modified": 1796913243.9424572,
+      "line_count": 66,
+      "md5": "27fea85c83c3d92ceb47360687d09f1c",
+      "method_count": 4,
+      "size": 1962,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_permanent_memory_import",
+  "schema_version": 2
+}

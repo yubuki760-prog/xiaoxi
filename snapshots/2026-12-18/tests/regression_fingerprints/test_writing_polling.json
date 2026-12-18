@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_polling.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_polling.py",
+      "last_modified": 1796625954.910723,
+      "line_count": 77,
+      "md5": "ac02628613887f1e88ee4118c360b49a",
+      "method_count": 3,
+      "size": 2046,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_polling",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task_plan_schema_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task_plan_schema_guard.py",
+      "last_modified": 1797415112.646951,
+      "line_count": 54,
+      "md5": "b9dfde48c06047b43524f5ea226dcb89",
+      "method_count": 4,
+      "size": 2110,
+      "version_tags": []
+    }
+  },
+  "group": "test_task_plan_schema_guard",
+  "schema_version": 2
+}

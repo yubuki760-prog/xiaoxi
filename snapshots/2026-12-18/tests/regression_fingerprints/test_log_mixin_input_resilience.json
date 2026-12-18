@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_log_mixin_input_resilience.py": {
+      "class_count": 3,
+      "file_name": "tests/test_log_mixin_input_resilience.py",
+      "last_modified": 1797433206.030295,
+      "line_count": 137,
+      "md5": "c6be729b7e3696e28b7531d1491e14f8",
+      "method_count": 12,
+      "size": 4282,
+      "version_tags": []
+    }
+  },
+  "group": "test_log_mixin_input_resilience",
+  "schema_version": 2
+}

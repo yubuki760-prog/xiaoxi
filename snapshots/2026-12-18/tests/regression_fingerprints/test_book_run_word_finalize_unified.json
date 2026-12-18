@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_word_finalize_unified.py": {
+      "class_count": 4,
+      "file_name": "tests/test_book_run_word_finalize_unified.py",
+      "last_modified": 1797525053.6017523,
+      "line_count": 221,
+      "md5": "b6254883e760a96b540bd2dae6831e49",
+      "method_count": 19,
+      "size": 8076,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_word_finalize_unified",
+  "schema_version": 2
+}

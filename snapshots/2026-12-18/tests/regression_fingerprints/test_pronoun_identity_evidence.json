@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_pronoun_identity_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_pronoun_identity_evidence.py",
+      "last_modified": 1797055102.408189,
+      "line_count": 57,
+      "md5": "c83b0f85a4339f6f04b626c0b5683378",
+      "method_count": 4,
+      "size": 2416,
+      "version_tags": []
+    }
+  },
+  "group": "test_pronoun_identity_evidence",
+  "schema_version": 2
+}

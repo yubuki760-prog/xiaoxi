@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_core_fortress_baseline_isolation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_core_fortress_baseline_isolation.py",
+      "last_modified": 1797508197.664315,
+      "line_count": 35,
+      "md5": "ec59057f8e97adfb0e7de984f9ac406b",
+      "method_count": 3,
+      "size": 1375,
+      "version_tags": []
+    }
+  },
+  "group": "test_core_fortress_baseline_isolation",
+  "schema_version": 2
+}

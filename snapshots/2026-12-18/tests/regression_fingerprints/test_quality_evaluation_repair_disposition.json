@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_evaluation_repair_disposition.py": {
+      "class_count": 2,
+      "file_name": "tests/test_quality_evaluation_repair_disposition.py",
+      "last_modified": 1797534439.8148775,
+      "line_count": 158,
+      "md5": "2a1313e7e58f06e6c0de6eeeb1eec80c",
+      "method_count": 10,
+      "size": 6386,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_evaluation_repair_disposition",
+  "schema_version": 2
+}

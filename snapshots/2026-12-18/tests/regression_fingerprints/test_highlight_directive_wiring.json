@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_highlight_directive_wiring.py": {
+      "class_count": 1,
+      "file_name": "tests/test_highlight_directive_wiring.py",
+      "last_modified": 1796806195.7011533,
+      "line_count": 86,
+      "md5": "47d3fb375f3486d35169843d2c3fba8c",
+      "method_count": 6,
+      "size": 3177,
+      "version_tags": [
+        "V8.0"
+      ]
+    }
+  },
+  "group": "test_highlight_directive_wiring",
+  "schema_version": 2
+}

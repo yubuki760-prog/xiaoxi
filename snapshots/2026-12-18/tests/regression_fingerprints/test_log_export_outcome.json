@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_log_export_outcome.py": {
+      "class_count": 0,
+      "file_name": "tests/test_log_export_outcome.py",
+      "last_modified": 1797340229.4352326,
+      "line_count": 44,
+      "md5": "cb11a110892b1341f09918078df824a3",
+      "method_count": 3,
+      "size": 1519,
+      "version_tags": []
+    }
+  },
+  "group": "test_log_export_outcome",
+  "schema_version": 2
+}

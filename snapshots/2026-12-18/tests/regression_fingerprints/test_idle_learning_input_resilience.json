@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_idle_learning_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_idle_learning_input_resilience.py",
+      "last_modified": 1797448260.632439,
+      "line_count": 116,
+      "md5": "fe51d69a970927f985565d5b38c3e36d",
+      "method_count": 12,
+      "size": 4243,
+      "version_tags": []
+    }
+  },
+  "group": "test_idle_learning_input_resilience",
+  "schema_version": 2
+}

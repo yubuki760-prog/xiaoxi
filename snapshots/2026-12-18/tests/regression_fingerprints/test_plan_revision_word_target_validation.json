@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plan_revision_word_target_validation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_plan_revision_word_target_validation.py",
+      "last_modified": 1797499135.7166135,
+      "line_count": 104,
+      "md5": "a2705a801922952641fdeef42c7bde55",
+      "method_count": 5,
+      "size": 3753,
+      "version_tags": []
+    }
+  },
+  "group": "test_plan_revision_word_target_validation",
+  "schema_version": 2
+}

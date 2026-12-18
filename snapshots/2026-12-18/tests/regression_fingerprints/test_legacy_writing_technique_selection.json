@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_writing_technique_selection.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_writing_technique_selection.py",
+      "last_modified": 1797012728.9816337,
+      "line_count": 62,
+      "md5": "1ff32c8536ae4be5620418c0638d260d",
+      "method_count": 8,
+      "size": 2150,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_writing_technique_selection",
+  "schema_version": 2
+}

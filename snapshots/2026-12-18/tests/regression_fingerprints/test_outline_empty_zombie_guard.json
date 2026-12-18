@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_empty_zombie_guard.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_empty_zombie_guard.py",
+      "last_modified": 1796241765.2081084,
+      "line_count": 84,
+      "md5": "8959351b216d59fb0d78f2fda8e5e910",
+      "method_count": 7,
+      "size": 4140,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_empty_zombie_guard",
+  "schema_version": 2
+}

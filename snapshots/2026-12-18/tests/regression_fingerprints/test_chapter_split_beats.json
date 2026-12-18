@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_split_beats.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_split_beats.py",
+      "last_modified": 1796389976.7692995,
+      "line_count": 79,
+      "md5": "17732629c53dc87e535bff699d3f9ef6",
+      "method_count": 5,
+      "size": 3368,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_split_beats",
+  "schema_version": 2
+}

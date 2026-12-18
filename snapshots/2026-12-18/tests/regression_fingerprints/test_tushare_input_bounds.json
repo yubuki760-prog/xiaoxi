@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_tushare_input_bounds.py": {
+      "class_count": 0,
+      "file_name": "tests/test_tushare_input_bounds.py",
+      "last_modified": 1797344165.7999153,
+      "line_count": 33,
+      "md5": "db1a84b4c1b3370269428e4e17fd4b06",
+      "method_count": 3,
+      "size": 1098,
+      "version_tags": []
+    }
+  },
+  "group": "test_tushare_input_bounds",
+  "schema_version": 2
+}

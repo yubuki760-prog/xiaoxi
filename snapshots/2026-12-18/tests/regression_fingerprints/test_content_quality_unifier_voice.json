@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_content_quality_unifier_voice.py": {
+      "class_count": 1,
+      "file_name": "tests/test_content_quality_unifier_voice.py",
+      "last_modified": 1797144546.0154285,
+      "line_count": 45,
+      "md5": "ecc9d7b2056b580f3afc71d31dffddb3",
+      "method_count": 4,
+      "size": 1733,
+      "version_tags": []
+    }
+  },
+  "group": "test_content_quality_unifier_voice",
+  "schema_version": 2
+}

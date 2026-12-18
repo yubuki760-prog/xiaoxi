@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_chapter_rewrite_backup.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_chapter_rewrite_backup.py",
+      "last_modified": 1797487148.4639153,
+      "line_count": 167,
+      "md5": "41a0907c034e1e0fbb6c1fd376b14794",
+      "method_count": 11,
+      "size": 6068,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_chapter_rewrite_backup",
+  "schema_version": 2
+}

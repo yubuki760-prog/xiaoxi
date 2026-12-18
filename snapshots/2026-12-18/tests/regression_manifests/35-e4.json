@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "35-e4",
+  "name": "E4 提供方别名映射",
+  "purpose": "防止 UI 五选一 provider 值与 registry 注册名断链、LLM 超时键名分裂（launcher 写入 → core 消费贯通）。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_e4_provider_alias.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

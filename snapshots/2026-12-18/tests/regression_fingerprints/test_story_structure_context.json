@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_story_structure_context.py": {
+      "class_count": 0,
+      "file_name": "tests/test_story_structure_context.py",
+      "last_modified": 1796804864.8093126,
+      "line_count": 152,
+      "md5": "aa95e39b26038d1d5717be71ac0e59b6",
+      "method_count": 8,
+      "size": 7001,
+      "version_tags": []
+    }
+  },
+  "group": "test_story_structure_context",
+  "schema_version": 2
+}

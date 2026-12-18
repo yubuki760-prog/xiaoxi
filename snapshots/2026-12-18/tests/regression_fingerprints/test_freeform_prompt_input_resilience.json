@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_freeform_prompt_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_freeform_prompt_input_resilience.py",
+      "last_modified": 1797416615.6695511,
+      "line_count": 62,
+      "md5": "a84eae6fac4760b13409636c65362bc9",
+      "method_count": 7,
+      "size": 1738,
+      "version_tags": []
+    }
+  },
+  "group": "test_freeform_prompt_input_resilience",
+  "schema_version": 2
+}

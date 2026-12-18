@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_conflict_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_conflict_input_resilience.py",
+      "last_modified": 1797495296.3157928,
+      "line_count": 63,
+      "md5": "54990a38ea57401286e834f631e7cbe0",
+      "method_count": 5,
+      "size": 2261,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_conflict_input_resilience",
+  "schema_version": 2
+}

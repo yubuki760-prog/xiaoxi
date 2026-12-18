@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chat_support_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chat_support_input_resilience.py",
+      "last_modified": 1797417704.2160852,
+      "line_count": 75,
+      "md5": "e82da3e6bebb2805eadf287e3bd27539",
+      "method_count": 9,
+      "size": 2154,
+      "version_tags": []
+    }
+  },
+  "group": "test_chat_support_input_resilience",
+  "schema_version": 2
+}

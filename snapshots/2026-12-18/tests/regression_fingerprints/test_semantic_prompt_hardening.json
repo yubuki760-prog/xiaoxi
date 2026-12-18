@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_semantic_prompt_hardening.py": {
+      "class_count": 0,
+      "file_name": "tests/test_semantic_prompt_hardening.py",
+      "last_modified": 1791751473.6354299,
+      "line_count": 112,
+      "md5": "1ccf4567027b18cf04bc297ce5541fdc",
+      "method_count": 8,
+      "size": 4862,
+      "version_tags": []
+    }
+  },
+  "group": "test_semantic_prompt_hardening",
+  "schema_version": 2
+}

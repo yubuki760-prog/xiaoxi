@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadow_recovery_requires_extractor.py": {
+      "class_count": 0,
+      "file_name": "tests/test_foreshadow_recovery_requires_extractor.py",
+      "last_modified": 1797313025.2991982,
+      "line_count": 127,
+      "md5": "2d016556240027fc800e4497ebe0c5f5",
+      "method_count": 6,
+      "size": 5530,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadow_recovery_requires_extractor",
+  "schema_version": 2
+}

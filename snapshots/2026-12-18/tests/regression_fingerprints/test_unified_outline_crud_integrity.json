@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_unified_outline_crud_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_unified_outline_crud_integrity.py",
+      "last_modified": 1797239875.4325957,
+      "line_count": 41,
+      "md5": "8b4ae2e1d45e05f23bdeebbe012aaefd",
+      "method_count": 4,
+      "size": 1234,
+      "version_tags": []
+    }
+  },
+  "group": "test_unified_outline_crud_integrity",
+  "schema_version": 2
+}

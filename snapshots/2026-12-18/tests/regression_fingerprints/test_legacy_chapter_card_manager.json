@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_chapter_card_manager.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_chapter_card_manager.py",
+      "last_modified": 1797239765.3058183,
+      "line_count": 96,
+      "md5": "8524a27780a4275f7bd80d2ae81fa87a",
+      "method_count": 7,
+      "size": 3889,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_chapter_card_manager",
+  "schema_version": 2
+}

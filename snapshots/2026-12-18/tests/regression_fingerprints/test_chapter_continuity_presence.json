@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_continuity_presence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_continuity_presence.py",
+      "last_modified": 1797510295.3991,
+      "line_count": 78,
+      "md5": "420080bb7868ee4c51df9a45d4e008eb",
+      "method_count": 7,
+      "size": 3490,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_continuity_presence",
+  "schema_version": 2
+}

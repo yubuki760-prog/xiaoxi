@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_launcher_provider_resolution.py": {
+      "class_count": 0,
+      "file_name": "tests/test_launcher_provider_resolution.py",
+      "last_modified": 1797326132.8500261,
+      "line_count": 49,
+      "md5": "4133f90313ac5be4d5cc00bebb7286ed",
+      "method_count": 5,
+      "size": 1670,
+      "version_tags": []
+    }
+  },
+  "group": "test_launcher_provider_resolution",
+  "schema_version": 2
+}

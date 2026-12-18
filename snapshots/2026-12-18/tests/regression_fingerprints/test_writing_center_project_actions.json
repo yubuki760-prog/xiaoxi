@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_center_project_actions.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_center_project_actions.py",
+      "last_modified": 1797098706.5502677,
+      "line_count": 75,
+      "md5": "d7717b6caee747514084373f93338f51",
+      "method_count": 2,
+      "size": 3548,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_center_project_actions",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_dynamic_kind_validation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_dynamic_kind_validation.py",
+      "last_modified": 1796912159.0278852,
+      "line_count": 35,
+      "md5": "67dc6b82c0bc82904a69a94c3d868179",
+      "method_count": 3,
+      "size": 1038,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_dynamic_kind_validation",
+  "schema_version": 2
+}

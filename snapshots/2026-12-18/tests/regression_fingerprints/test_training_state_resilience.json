@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_training_state_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_training_state_resilience.py",
+      "last_modified": 1797278444.452626,
+      "line_count": 49,
+      "md5": "123915f25e0ec3eb0192f6ca949f88aa",
+      "method_count": 4,
+      "size": 1717,
+      "version_tags": []
+    }
+  },
+  "group": "test_training_state_resilience",
+  "schema_version": 2
+}

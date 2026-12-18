@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_model_download_integrity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_model_download_integrity.py",
+      "last_modified": 1797313482.137183,
+      "line_count": 141,
+      "md5": "47f9cf3e3858425ca68f64a1da611c74",
+      "method_count": 10,
+      "size": 4520,
+      "version_tags": []
+    }
+  },
+  "group": "test_model_download_integrity",
+  "schema_version": 2
+}

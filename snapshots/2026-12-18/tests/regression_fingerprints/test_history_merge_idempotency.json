@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_history_merge_idempotency.py": {
+      "class_count": 0,
+      "file_name": "tests/test_history_merge_idempotency.py",
+      "last_modified": 1797339820.0127838,
+      "line_count": 39,
+      "md5": "ead48e2819ae9d35162ae4bb3997bd3b",
+      "method_count": 3,
+      "size": 1481,
+      "version_tags": []
+    }
+  },
+  "group": "test_history_merge_idempotency",
+  "schema_version": 2
+}

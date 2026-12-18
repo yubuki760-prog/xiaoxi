@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_filler_honesty.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_filler_honesty.py",
+      "last_modified": 1797348443.8029914,
+      "line_count": 38,
+      "md5": "e4893e9abe2d853fec83169d22f441f1",
+      "method_count": 2,
+      "size": 1297,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_filler_honesty",
+  "schema_version": 2
+}

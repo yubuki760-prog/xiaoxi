@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_routing_contract_prompt_binding.py": {
+      "class_count": 0,
+      "file_name": "tests/test_routing_contract_prompt_binding.py",
+      "last_modified": 1797404172.0346942,
+      "line_count": 61,
+      "md5": "c1d217d42363d637d946242f97dbb467",
+      "method_count": 5,
+      "size": 1838,
+      "version_tags": []
+    }
+  },
+  "group": "test_routing_contract_prompt_binding",
+  "schema_version": 2
+}

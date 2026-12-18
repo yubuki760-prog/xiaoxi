@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_vector_accepted_visibility.py": {
+      "class_count": 0,
+      "file_name": "tests/test_vector_accepted_visibility.py",
+      "last_modified": 1797241348.983418,
+      "line_count": 81,
+      "md5": "7a4f57f8b3ce087153c2966017d61745",
+      "method_count": 3,
+      "size": 3720,
+      "version_tags": []
+    }
+  },
+  "group": "test_vector_accepted_visibility",
+  "schema_version": 2
+}

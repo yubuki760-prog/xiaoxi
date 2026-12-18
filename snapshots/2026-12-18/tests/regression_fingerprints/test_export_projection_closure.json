@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_export_projection_closure.py": {
+      "class_count": 0,
+      "file_name": "tests/test_export_projection_closure.py",
+      "last_modified": 1797572667.8711169,
+      "line_count": 72,
+      "md5": "f1580605667377e5d57838e7484611b1",
+      "method_count": 3,
+      "size": 2862,
+      "version_tags": []
+    }
+  },
+  "group": "test_export_projection_closure",
+  "schema_version": 2
+}

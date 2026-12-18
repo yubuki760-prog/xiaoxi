@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_param_mapper_repeat_penalty.py": {
+      "class_count": 1,
+      "file_name": "tests/test_param_mapper_repeat_penalty.py",
+      "last_modified": 1791834907.2887304,
+      "line_count": 39,
+      "md5": "2482680a1661bf6d6ca70573ac1b1847",
+      "method_count": 3,
+      "size": 1888,
+      "version_tags": []
+    }
+  },
+  "group": "test_param_mapper_repeat_penalty",
+  "schema_version": 2
+}

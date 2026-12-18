@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_progress_reopened_chapter_reconcile.py": {
+      "class_count": 0,
+      "file_name": "tests/test_progress_reopened_chapter_reconcile.py",
+      "last_modified": 1797328844.3165812,
+      "line_count": 86,
+      "md5": "4321758948d75349e47799356017618d",
+      "method_count": 4,
+      "size": 3447,
+      "version_tags": []
+    }
+  },
+  "group": "test_progress_reopened_chapter_reconcile",
+  "schema_version": 2
+}

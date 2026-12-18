@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_mutation_persistence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_mutation_persistence.py",
+      "last_modified": 1797516846.1315634,
+      "line_count": 218,
+      "md5": "70d0d1a1c86a9f7c3279d2b0892a821b",
+      "method_count": 16,
+      "size": 9740,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_mutation_persistence",
+  "schema_version": 2
+}

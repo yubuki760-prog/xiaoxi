@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_llm_learning_engine.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_llm_learning_engine.py",
+      "last_modified": 1796916212.206886,
+      "line_count": 135,
+      "md5": "b4552af6440c147a8c411c9127747f3a",
+      "method_count": 8,
+      "size": 4388,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_llm_learning_engine",
+  "schema_version": 2
+}

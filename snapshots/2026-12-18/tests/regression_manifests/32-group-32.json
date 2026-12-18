@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "32-group-32",
+  "name": "无工程内联文本评估契约",
+  "purpose": "守住无工程时粘贴正文求评估必须走 chapter_evaluation 并产出报告：schema/matrix/边界/下压闸门/handler 五面一致。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_intent_evaluation_no_project.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

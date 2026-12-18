@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_manual_chapter_evaluation.py": {
+      "class_count": 4,
+      "file_name": "tests/test_manual_chapter_evaluation.py",
+      "last_modified": 1797513682.334611,
+      "line_count": 144,
+      "md5": "8846c739c86c548e5e9b6f23913974dc",
+      "method_count": 18,
+      "size": 5007,
+      "version_tags": []
+    }
+  },
+  "group": "test_manual_chapter_evaluation",
+  "schema_version": 2
+}

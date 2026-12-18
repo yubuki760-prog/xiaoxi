@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_capability_degradation_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_capability_degradation_input_resilience.py",
+      "last_modified": 1797489869.7194467,
+      "line_count": 109,
+      "md5": "4c1238262cc0fa0a92393de2c7ee5ad7",
+      "method_count": 9,
+      "size": 4200,
+      "version_tags": []
+    }
+  },
+  "group": "test_capability_degradation_input_resilience",
+  "schema_version": 2
+}

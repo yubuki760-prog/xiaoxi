@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_capability_chain_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_capability_chain_contract.py",
+      "last_modified": 1797314025.1660953,
+      "line_count": 106,
+      "md5": "d78b03025f6ab2a58b4b8f6f3435c995",
+      "method_count": 6,
+      "size": 3044,
+      "version_tags": []
+    }
+  },
+  "group": "test_capability_chain_contract",
+  "schema_version": 2
+}

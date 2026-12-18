@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_decision_downgrade_policy.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_decision_downgrade_policy.py",
+      "last_modified": 1797534400.3297348,
+      "line_count": 97,
+      "md5": "84f09c6fc9806551b3c438140b1e000d",
+      "method_count": 5,
+      "size": 3774,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_decision_downgrade_policy",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_launcher_profile_corrupt_backup.py": {
+      "class_count": 0,
+      "file_name": "tests/test_launcher_profile_corrupt_backup.py",
+      "last_modified": 1797500214.3619254,
+      "line_count": 117,
+      "md5": "2683c0c0be31edb7343d69af8213647f",
+      "method_count": 10,
+      "size": 4300,
+      "version_tags": []
+    }
+  },
+  "group": "test_launcher_profile_corrupt_backup",
+  "schema_version": 2
+}

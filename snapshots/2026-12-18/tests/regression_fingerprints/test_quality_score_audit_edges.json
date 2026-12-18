@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_score_audit_edges.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_score_audit_edges.py",
+      "last_modified": 1797152207.0687833,
+      "line_count": 93,
+      "md5": "7fe9280de661c81cc35749cb7aa5107c",
+      "method_count": 6,
+      "size": 3569,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_score_audit_edges",
+  "schema_version": 2
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "03-p0",
+  "name": "项目指导包（题材软化P0）",
+  "purpose": "题材软化改革 P0：项目指导包生成/兜底显式标注(N3)/空包零行为变化(N6)/用户话语留痕(N1)/落盘往返契约",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_project_guidance_pack.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_ai_controller_cdt.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_ai_controller_cdt.py",
+      "last_modified": 1796830666.4415789,
+      "line_count": 84,
+      "md5": "ebf2661bfd64f2ccffce6446358c0eff",
+      "method_count": 7,
+      "size": 2535,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_ai_controller_cdt",
+  "schema_version": 2
+}

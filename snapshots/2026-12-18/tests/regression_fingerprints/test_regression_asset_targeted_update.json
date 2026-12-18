@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_regression_asset_targeted_update.py": {
+      "class_count": 0,
+      "file_name": "tests/test_regression_asset_targeted_update.py",
+      "last_modified": 1797155796.622957,
+      "line_count": 94,
+      "md5": "0ba7de74db92565f47dee800b8eba4ac",
+      "method_count": 8,
+      "size": 2956,
+      "version_tags": []
+    }
+  },
+  "group": "test_regression_asset_targeted_update",
+  "schema_version": 2
+}

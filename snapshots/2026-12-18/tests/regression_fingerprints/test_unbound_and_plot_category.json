@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_unbound_and_plot_category.py": {
+      "class_count": 1,
+      "file_name": "tests/test_unbound_and_plot_category.py",
+      "last_modified": 1796626887.7555578,
+      "line_count": 47,
+      "md5": "98ce48ebb2ee4e7156e21a3b3a315ba5",
+      "method_count": 4,
+      "size": 1554,
+      "version_tags": []
+    }
+  },
+  "group": "test_unbound_and_plot_category",
+  "schema_version": 2
+}

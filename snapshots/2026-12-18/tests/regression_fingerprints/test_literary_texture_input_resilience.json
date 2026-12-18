@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_literary_texture_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_literary_texture_input_resilience.py",
+      "last_modified": 1797417386.4655485,
+      "line_count": 54,
+      "md5": "78180335c51075490ce9c0b55ee68dda",
+      "method_count": 4,
+      "size": 1475,
+      "version_tags": []
+    }
+  },
+  "group": "test_literary_texture_input_resilience",
+  "schema_version": 2
+}

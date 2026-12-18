@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_session_render.py": {
+      "class_count": 0,
+      "file_name": "tests/test_session_render.py",
+      "last_modified": 1797528581.4826355,
+      "line_count": 117,
+      "md5": "0c7a4f59a7862f65f938ce3c523a43cc",
+      "method_count": 6,
+      "size": 4119,
+      "version_tags": []
+    }
+  },
+  "group": "test_session_render",
+  "schema_version": 2
+}

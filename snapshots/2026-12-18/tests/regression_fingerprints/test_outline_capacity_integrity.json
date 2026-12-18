@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_capacity_integrity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_capacity_integrity.py",
+      "last_modified": 1797140430.7177217,
+      "line_count": 86,
+      "md5": "86bb5ec260f0312a8da83419e56ed8e2",
+      "method_count": 11,
+      "size": 2483,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_capacity_integrity",
+  "schema_version": 2
+}

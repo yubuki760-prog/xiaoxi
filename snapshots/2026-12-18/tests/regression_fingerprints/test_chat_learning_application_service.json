@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chat_learning_application_service.py": {
+      "class_count": 10,
+      "file_name": "tests/test_chat_learning_application_service.py",
+      "last_modified": 1796556117.5054052,
+      "line_count": 482,
+      "md5": "1d9a2158145fb467b74e28c4c48abfa1",
+      "method_count": 59,
+      "size": 18685,
+      "version_tags": []
+    }
+  },
+  "group": "test_chat_learning_application_service",
+  "schema_version": 2
+}

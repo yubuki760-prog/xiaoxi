@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_engine_initializer_lifecycle.py": {
+      "class_count": 1,
+      "file_name": "tests/test_engine_initializer_lifecycle.py",
+      "last_modified": 1797399231.5610576,
+      "line_count": 229,
+      "md5": "d09a88099f5979429a6691ffa77122c3",
+      "method_count": 14,
+      "size": 7834,
+      "version_tags": []
+    }
+  },
+  "group": "test_engine_initializer_lifecycle",
+  "schema_version": 2
+}

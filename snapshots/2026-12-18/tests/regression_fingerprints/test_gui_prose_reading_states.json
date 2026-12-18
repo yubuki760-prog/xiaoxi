@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_gui_prose_reading_states.py": {
+      "class_count": 2,
+      "file_name": "tests/test_gui_prose_reading_states.py",
+      "last_modified": 1796665000.3285737,
+      "line_count": 182,
+      "md5": "666bfdc7bcf51aef273c1da58d650dfc",
+      "method_count": 15,
+      "size": 7679,
+      "version_tags": []
+    }
+  },
+  "group": "test_gui_prose_reading_states",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_vector_memory_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_vector_memory_input_resilience.py",
+      "last_modified": 1797443403.0935266,
+      "line_count": 60,
+      "md5": "071c71dcb9973c5af46ae16f2768d785",
+      "method_count": 5,
+      "size": 2546,
+      "version_tags": []
+    }
+  },
+  "group": "test_vector_memory_input_resilience",
+  "schema_version": 2
+}

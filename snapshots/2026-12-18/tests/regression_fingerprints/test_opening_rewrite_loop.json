@@ -1,0 +1,18 @@
+{
+  "fingerprints": {
+    "tests/test_opening_rewrite_loop.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_rewrite_loop.py",
+      "last_modified": 1796804047.3831825,
+      "line_count": 121,
+      "md5": "887a8e2fbea2f873b63bbca7890b37db",
+      "method_count": 7,
+      "size": 6587,
+      "version_tags": [
+        "V20.7"
+      ]
+    }
+  },
+  "group": "test_opening_rewrite_loop",
+  "schema_version": 2
+}

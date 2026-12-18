@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_verified_previous_context.py": {
+      "class_count": 0,
+      "file_name": "tests/test_verified_previous_context.py",
+      "last_modified": 1797516979.6242876,
+      "line_count": 127,
+      "md5": "9baf2de008f47d6e8e25d4fdaba60fcd",
+      "method_count": 7,
+      "size": 5439,
+      "version_tags": []
+    }
+  },
+  "group": "test_verified_previous_context",
+  "schema_version": 2
+}

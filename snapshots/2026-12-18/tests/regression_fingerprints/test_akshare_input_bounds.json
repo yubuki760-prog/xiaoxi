@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_akshare_input_bounds.py": {
+      "class_count": 0,
+      "file_name": "tests/test_akshare_input_bounds.py",
+      "last_modified": 1797343651.113511,
+      "line_count": 39,
+      "md5": "31c6204491549efae27f69c2c31d7429",
+      "method_count": 4,
+      "size": 1238,
+      "version_tags": []
+    }
+  },
+  "group": "test_akshare_input_bounds",
+  "schema_version": 2
+}

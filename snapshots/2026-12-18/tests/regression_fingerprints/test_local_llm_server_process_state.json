@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_local_llm_server_process_state.py": {
+      "class_count": 1,
+      "file_name": "tests/test_local_llm_server_process_state.py",
+      "last_modified": 1797404926.5653129,
+      "line_count": 95,
+      "md5": "8f233cd0d60a8c6ed58be3ad4d8d5631",
+      "method_count": 10,
+      "size": 2680,
+      "version_tags": []
+    }
+  },
+  "group": "test_local_llm_server_process_state",
+  "schema_version": 2
+}

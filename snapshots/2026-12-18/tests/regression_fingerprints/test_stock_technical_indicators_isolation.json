@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_technical_indicators_isolation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_stock_technical_indicators_isolation.py",
+      "last_modified": 1797495168.521804,
+      "line_count": 121,
+      "md5": "f46ef7cacc7ca402bba1284b6ed8fbb3",
+      "method_count": 7,
+      "size": 3878,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_technical_indicators_isolation",
+  "schema_version": 2
+}

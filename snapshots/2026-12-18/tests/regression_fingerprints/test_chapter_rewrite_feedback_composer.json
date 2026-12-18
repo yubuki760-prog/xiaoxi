@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_rewrite_feedback_composer.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_rewrite_feedback_composer.py",
+      "last_modified": 1797343628.4884768,
+      "line_count": 14,
+      "md5": "c3ee655252645cae1bf65bb4349e688e",
+      "method_count": 1,
+      "size": 735,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_rewrite_feedback_composer",
+  "schema_version": 2
+}

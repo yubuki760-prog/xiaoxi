@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_c2_quality_no_fallback.py": {
+      "class_count": 0,
+      "file_name": "tests/test_c2_quality_no_fallback.py",
+      "last_modified": 1797006687.0199084,
+      "line_count": 121,
+      "md5": "1d79d48aa99c884c0dc4f9efdd010824",
+      "method_count": 10,
+      "size": 5923,
+      "version_tags": []
+    }
+  },
+  "group": "test_c2_quality_no_fallback",
+  "schema_version": 2
+}

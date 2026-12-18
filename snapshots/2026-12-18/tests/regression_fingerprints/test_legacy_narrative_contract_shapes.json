@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_narrative_contract_shapes.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_narrative_contract_shapes.py",
+      "last_modified": 1797002008.294901,
+      "line_count": 65,
+      "md5": "1152a879c4a2c613a41c83c7a5fcaa79",
+      "method_count": 5,
+      "size": 2141,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_narrative_contract_shapes",
+  "schema_version": 2
+}

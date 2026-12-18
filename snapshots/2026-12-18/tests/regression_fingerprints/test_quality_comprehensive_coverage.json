@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_comprehensive_coverage.py": {
+      "class_count": 1,
+      "file_name": "tests/test_quality_comprehensive_coverage.py",
+      "last_modified": 1797339785.7826717,
+      "line_count": 171,
+      "md5": "c0854b04e03ab75c537c954fe8b33787",
+      "method_count": 12,
+      "size": 6400,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_comprehensive_coverage",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_hotspot_analysis_metrics.py": {
+      "class_count": 0,
+      "file_name": "tests/test_hotspot_analysis_metrics.py",
+      "last_modified": 1797277258.0493903,
+      "line_count": 45,
+      "md5": "7722be48294f4c5dca4b27c579eb9beb",
+      "method_count": 3,
+      "size": 1479,
+      "version_tags": []
+    }
+  },
+  "group": "test_hotspot_analysis_metrics",
+  "schema_version": 2
+}

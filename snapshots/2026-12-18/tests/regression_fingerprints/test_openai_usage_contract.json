@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_openai_usage_contract.py": {
+      "class_count": 2,
+      "file_name": "tests/test_openai_usage_contract.py",
+      "last_modified": 1797413139.684647,
+      "line_count": 148,
+      "md5": "eccc2a0852f0ed2fe43f0a29e4a20271",
+      "method_count": 17,
+      "size": 5260,
+      "version_tags": []
+    }
+  },
+  "group": "test_openai_usage_contract",
+  "schema_version": 2
+}

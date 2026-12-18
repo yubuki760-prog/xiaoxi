@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plan_revision_service.py": {
+      "class_count": 4,
+      "file_name": "tests/test_plan_revision_service.py",
+      "last_modified": 1797498087.8077426,
+      "line_count": 269,
+      "md5": "c0f2765240b2092aca3d48e6d7e21184",
+      "method_count": 18,
+      "size": 9806,
+      "version_tags": []
+    }
+  },
+  "group": "test_plan_revision_service",
+  "schema_version": 2
+}

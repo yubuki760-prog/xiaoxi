@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task6_executor_quality.py": {
+      "class_count": 2,
+      "file_name": "tests/test_task6_executor_quality.py",
+      "last_modified": 1797439502.6717632,
+      "line_count": 471,
+      "md5": "e117d15da979a55d084cc03fa49c90eb",
+      "method_count": 27,
+      "size": 18952,
+      "version_tags": []
+    }
+  },
+  "group": "test_task6_executor_quality",
+  "schema_version": 2
+}

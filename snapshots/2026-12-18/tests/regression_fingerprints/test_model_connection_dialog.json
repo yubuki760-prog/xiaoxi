@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_model_connection_dialog.py": {
+      "class_count": 8,
+      "file_name": "tests/test_model_connection_dialog.py",
+      "last_modified": 1792011358.2240672,
+      "line_count": 325,
+      "md5": "6ef4d8bd7e1a0e5401ff6b6ca4f6f5e6",
+      "method_count": 31,
+      "size": 14388,
+      "version_tags": []
+    }
+  },
+  "group": "test_model_connection_dialog",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_full_audit_failure_and_freshness.py": {
+      "class_count": 0,
+      "file_name": "tests/test_full_audit_failure_and_freshness.py",
+      "last_modified": 1797348588.1650867,
+      "line_count": 49,
+      "md5": "d9e9dcb8615f42e4838e99967b009c9f",
+      "method_count": 2,
+      "size": 2275,
+      "version_tags": []
+    }
+  },
+  "group": "test_full_audit_failure_and_freshness",
+  "schema_version": 2
+}

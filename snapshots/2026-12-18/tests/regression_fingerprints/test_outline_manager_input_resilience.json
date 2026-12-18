@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_manager_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_manager_input_resilience.py",
+      "last_modified": 1797494736.28051,
+      "line_count": 73,
+      "md5": "da8e12f38e9a6ede839ce10988aab592",
+      "method_count": 5,
+      "size": 2538,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_manager_input_resilience",
+  "schema_version": 2
+}

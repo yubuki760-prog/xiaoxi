@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_fact_pipeline_indexes.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_fact_pipeline_indexes.py",
+      "last_modified": 1796911741.6275797,
+      "line_count": 47,
+      "md5": "c9c1ba8ec3f5bde3b0e6466e829cf436",
+      "method_count": 4,
+      "size": 1376,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_fact_pipeline_indexes",
+  "schema_version": 2
+}

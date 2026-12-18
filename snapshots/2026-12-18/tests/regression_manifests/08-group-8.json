@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "08-group-8",
+  "name": "历史互斥回归矩阵",
+  "purpose": "验证历轮修复同时存在时不互相破坏：设定卡、时间线、状态持久化、上下文抽取、世界真相读取、补丁链路。",
+  "timeout_seconds": 900,
+  "tests": [
+    "tests/test_historical_regression_mutex_matrix.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

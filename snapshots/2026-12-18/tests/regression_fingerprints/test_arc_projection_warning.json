@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_projection_warning.py": {
+      "class_count": 0,
+      "file_name": "tests/test_arc_projection_warning.py",
+      "last_modified": 1797056979.5040994,
+      "line_count": 30,
+      "md5": "aa3bde9f4525a1bfaa2a5e20e85314c3",
+      "method_count": 2,
+      "size": 1154,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_projection_warning",
+  "schema_version": 2
+}

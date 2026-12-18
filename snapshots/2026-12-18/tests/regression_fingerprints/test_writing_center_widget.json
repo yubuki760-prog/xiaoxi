@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_center_widget.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_center_widget.py",
+      "last_modified": 1797410193.9904912,
+      "line_count": 309,
+      "md5": "5afbe663b22892ea53ea0953dbd8b2c5",
+      "method_count": 21,
+      "size": 12531,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_center_widget",
+  "schema_version": 2
+}

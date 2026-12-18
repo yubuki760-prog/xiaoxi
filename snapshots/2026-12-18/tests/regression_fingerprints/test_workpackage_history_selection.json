@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_workpackage_history_selection.py": {
+      "class_count": 0,
+      "file_name": "tests/test_workpackage_history_selection.py",
+      "last_modified": 1797396214.2500901,
+      "line_count": 64,
+      "md5": "0dc6938a025e162ee6c682d25d59a276",
+      "method_count": 3,
+      "size": 2563,
+      "version_tags": []
+    }
+  },
+  "group": "test_workpackage_history_selection",
+  "schema_version": 2
+}

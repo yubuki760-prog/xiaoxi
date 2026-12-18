@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_novel_platform_publish_plugin.py": {
+      "class_count": 9,
+      "file_name": "tests/test_novel_platform_publish_plugin.py",
+      "last_modified": 1791751474.182521,
+      "line_count": 714,
+      "md5": "c2e8ab618969a466157bd8c91ace5c24",
+      "method_count": 30,
+      "size": 37713,
+      "version_tags": []
+    }
+  },
+  "group": "test_novel_platform_publish_plugin",
+  "schema_version": 2
+}

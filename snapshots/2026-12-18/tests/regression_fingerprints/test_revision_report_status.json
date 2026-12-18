@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_revision_report_status.py": {
+      "class_count": 0,
+      "file_name": "tests/test_revision_report_status.py",
+      "last_modified": 1796724536.3911035,
+      "line_count": 58,
+      "md5": "9e0aec51eddfc02f216e254850f14c8c",
+      "method_count": 4,
+      "size": 2250,
+      "version_tags": []
+    }
+  },
+  "group": "test_revision_report_status",
+  "schema_version": 2
+}

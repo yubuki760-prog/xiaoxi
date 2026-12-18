@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_extension_persistence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_extension_persistence.py",
+      "last_modified": 1797270120.208051,
+      "line_count": 52,
+      "md5": "d34d990e7ad1728688d25df17a7a837d",
+      "method_count": 4,
+      "size": 1775,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_extension_persistence",
+  "schema_version": 2
+}

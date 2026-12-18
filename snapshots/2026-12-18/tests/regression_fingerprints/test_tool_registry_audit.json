@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_tool_registry_audit.py": {
+      "class_count": 0,
+      "file_name": "tests/test_tool_registry_audit.py",
+      "last_modified": 1796725439.5046902,
+      "line_count": 233,
+      "md5": "fbe2493fa7208f78bac9dd183c2eaac4",
+      "method_count": 17,
+      "size": 8331,
+      "version_tags": []
+    }
+  },
+  "group": "test_tool_registry_audit",
+  "schema_version": 2
+}

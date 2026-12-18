@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_safe_call_callable_metadata.py": {
+      "class_count": 0,
+      "file_name": "tests/test_safe_call_callable_metadata.py",
+      "last_modified": 1797094229.0461488,
+      "line_count": 29,
+      "md5": "6b5f1f8c59647a6ba9f2e3276eccc672",
+      "method_count": 2,
+      "size": 917,
+      "version_tags": []
+    }
+  },
+  "group": "test_safe_call_callable_metadata",
+  "schema_version": 2
+}

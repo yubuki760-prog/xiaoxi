@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_word_count_demand_input.py": {
+      "class_count": 1,
+      "file_name": "tests/test_word_count_demand_input.py",
+      "last_modified": 1797421098.2753787,
+      "line_count": 129,
+      "md5": "e6f306a2b05503781b0c4750d4b9e6a9",
+      "method_count": 11,
+      "size": 4481,
+      "version_tags": []
+    }
+  },
+  "group": "test_word_count_demand_input",
+  "schema_version": 2
+}

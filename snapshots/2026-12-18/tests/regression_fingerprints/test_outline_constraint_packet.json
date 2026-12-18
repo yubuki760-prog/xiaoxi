@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_constraint_packet.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_constraint_packet.py",
+      "last_modified": 1797507373.3354094,
+      "line_count": 117,
+      "md5": "b51c7fd1001e42053d7d06b5cd847319",
+      "method_count": 9,
+      "size": 4176,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_constraint_packet",
+  "schema_version": 2
+}

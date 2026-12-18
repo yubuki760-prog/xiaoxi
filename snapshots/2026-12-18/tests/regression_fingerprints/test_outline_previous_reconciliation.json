@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_previous_reconciliation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_previous_reconciliation.py",
+      "last_modified": 1797424828.9760172,
+      "line_count": 132,
+      "md5": "918cf11e1f16c390ea0309759d3f35cf",
+      "method_count": 7,
+      "size": 6297,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_previous_reconciliation",
+  "schema_version": 2
+}

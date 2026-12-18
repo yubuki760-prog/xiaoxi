@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_json_schema_response_format.py": {
+      "class_count": 0,
+      "file_name": "tests/test_json_schema_response_format.py",
+      "last_modified": 1796706864.2008994,
+      "line_count": 232,
+      "md5": "cc12c64e426798c9e957b79da89d7c50",
+      "method_count": 15,
+      "size": 10576,
+      "version_tags": []
+    }
+  },
+  "group": "test_json_schema_response_format",
+  "schema_version": 2
+}

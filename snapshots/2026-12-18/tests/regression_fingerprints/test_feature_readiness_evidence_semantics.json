@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_feature_readiness_evidence_semantics.py": {
+      "class_count": 0,
+      "file_name": "tests/test_feature_readiness_evidence_semantics.py",
+      "last_modified": 1797345502.6579535,
+      "line_count": 34,
+      "md5": "23a4cb3ca37f95376afa575a67bc68d5",
+      "method_count": 1,
+      "size": 1495,
+      "version_tags": []
+    }
+  },
+  "group": "test_feature_readiness_evidence_semantics",
+  "schema_version": 2
+}

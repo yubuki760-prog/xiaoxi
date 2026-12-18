@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_state_bridge.py": {
+      "class_count": 7,
+      "file_name": "tests/test_context_state_bridge.py",
+      "last_modified": 1797155095.8763864,
+      "line_count": 162,
+      "md5": "9a6f135c792afd849117ecd5852fdf34",
+      "method_count": 16,
+      "size": 6111,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_state_bridge",
+  "schema_version": 2
+}

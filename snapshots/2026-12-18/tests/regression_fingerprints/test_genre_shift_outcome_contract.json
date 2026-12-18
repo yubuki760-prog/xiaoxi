@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_genre_shift_outcome_contract.py": {
+      "class_count": 3,
+      "file_name": "tests/test_genre_shift_outcome_contract.py",
+      "last_modified": 1797338505.7849822,
+      "line_count": 94,
+      "md5": "55f0bd4e6807d3524b642c4855e3b190",
+      "method_count": 12,
+      "size": 3170,
+      "version_tags": []
+    }
+  },
+  "group": "test_genre_shift_outcome_contract",
+  "schema_version": 2
+}

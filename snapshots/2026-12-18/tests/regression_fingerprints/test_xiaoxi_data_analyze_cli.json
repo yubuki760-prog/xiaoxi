@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_xiaoxi_data_analyze_cli.py": {
+      "class_count": 0,
+      "file_name": "tests/test_xiaoxi_data_analyze_cli.py",
+      "last_modified": 1797488603.5915594,
+      "line_count": 155,
+      "md5": "c15468c4ce51fc090239fefeb66e9313",
+      "method_count": 13,
+      "size": 6152,
+      "version_tags": []
+    }
+  },
+  "group": "test_xiaoxi_data_analyze_cli",
+  "schema_version": 2
+}

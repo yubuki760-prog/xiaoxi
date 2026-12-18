@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_l0_rewrite_evidence.py": {
+      "class_count": 4,
+      "file_name": "tests/test_quality_l0_rewrite_evidence.py",
+      "last_modified": 1796910367.2880592,
+      "line_count": 113,
+      "md5": "0265d8d55272d1fa5cedd7659cb9779b",
+      "method_count": 9,
+      "size": 4122,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_l0_rewrite_evidence",
+  "schema_version": 2
+}

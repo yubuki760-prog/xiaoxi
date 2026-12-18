@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_accepted_fact_snapshot_projection.py": {
+      "class_count": 0,
+      "file_name": "tests/test_accepted_fact_snapshot_projection.py",
+      "last_modified": 1797257732.3743207,
+      "line_count": 165,
+      "md5": "ac822c3889f3f3f61fec6529eeea69c5",
+      "method_count": 8,
+      "size": 7081,
+      "version_tags": []
+    }
+  },
+  "group": "test_accepted_fact_snapshot_projection",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_poller_failure.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_poller_failure.py",
+      "last_modified": 1797342264.225307,
+      "line_count": 35,
+      "md5": "a7270555fc4713956ca309dec29a21cd",
+      "method_count": 1,
+      "size": 1071,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_poller_failure",
+  "schema_version": 2
+}

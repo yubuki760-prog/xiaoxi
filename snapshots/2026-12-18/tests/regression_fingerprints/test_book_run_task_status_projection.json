@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_task_status_projection.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_run_task_status_projection.py",
+      "last_modified": 1797507506.5568516,
+      "line_count": 160,
+      "md5": "067209ff57413e2289c59157597a20e4",
+      "method_count": 12,
+      "size": 6473,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_task_status_projection",
+  "schema_version": 2
+}

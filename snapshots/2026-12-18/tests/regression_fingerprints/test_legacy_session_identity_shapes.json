@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_session_identity_shapes.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_session_identity_shapes.py",
+      "last_modified": 1797008021.8202703,
+      "line_count": 26,
+      "md5": "87024a3fa9979d2bda80698cca1977e8",
+      "method_count": 2,
+      "size": 756,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_session_identity_shapes",
+  "schema_version": 2
+}

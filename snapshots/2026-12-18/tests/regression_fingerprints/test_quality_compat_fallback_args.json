@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_compat_fallback_args.py": {
+      "class_count": 1,
+      "file_name": "tests/test_quality_compat_fallback_args.py",
+      "last_modified": 1796630471.0987544,
+      "line_count": 33,
+      "md5": "be1949bb2db1fa0db282792cd76ce4e8",
+      "method_count": 3,
+      "size": 966,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_compat_fallback_args",
+  "schema_version": 2
+}

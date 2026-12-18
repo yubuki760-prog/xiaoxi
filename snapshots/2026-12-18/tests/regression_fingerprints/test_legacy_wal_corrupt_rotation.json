@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_wal_corrupt_rotation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_wal_corrupt_rotation.py",
+      "last_modified": 1797007268.3994255,
+      "line_count": 55,
+      "md5": "4abc21f7512e607e623bf7465d621f4a",
+      "method_count": 5,
+      "size": 1854,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_wal_corrupt_rotation",
+  "schema_version": 2
+}

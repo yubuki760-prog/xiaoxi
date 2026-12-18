@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_chapter_lifecycle_atomic.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_chapter_lifecycle_atomic.py",
+      "last_modified": 1796917983.9841225,
+      "line_count": 51,
+      "md5": "86ffff0833e02b700a148a6bd635f23e",
+      "method_count": 3,
+      "size": 1462,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_chapter_lifecycle_atomic",
+  "schema_version": 2
+}

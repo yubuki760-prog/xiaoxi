@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_ledger_container_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_demand_ledger_container_safety.py",
+      "last_modified": 1797351686.8487823,
+      "line_count": 54,
+      "md5": "5835ab29732740b6514edc131c31020f",
+      "method_count": 3,
+      "size": 1768,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_ledger_container_safety",
+  "schema_version": 2
+}

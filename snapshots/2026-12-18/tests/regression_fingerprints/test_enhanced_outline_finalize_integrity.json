@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_enhanced_outline_finalize_integrity.py": {
+      "class_count": 3,
+      "file_name": "tests/test_enhanced_outline_finalize_integrity.py",
+      "last_modified": 1797197125.6690302,
+      "line_count": 85,
+      "md5": "197a7902134edf83cec6469a28dfacca",
+      "method_count": 10,
+      "size": 2692,
+      "version_tags": []
+    }
+  },
+  "group": "test_enhanced_outline_finalize_integrity",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_character_arc_tracker.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_character_arc_tracker.py",
+      "last_modified": 1796919006.807201,
+      "line_count": 51,
+      "md5": "10a2157dbf212031379621a9a1329328",
+      "method_count": 4,
+      "size": 1688,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_character_arc_tracker",
+  "schema_version": 2
+}

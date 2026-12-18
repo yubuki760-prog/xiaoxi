@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_progress_completion_sync.py": {
+      "class_count": 1,
+      "file_name": "tests/test_progress_completion_sync.py",
+      "last_modified": 1797347677.9318326,
+      "line_count": 57,
+      "md5": "b979660bd7aa12d937846fa3ecb03644",
+      "method_count": 8,
+      "size": 1779,
+      "version_tags": []
+    }
+  },
+  "group": "test_progress_completion_sync",
+  "schema_version": 2
+}

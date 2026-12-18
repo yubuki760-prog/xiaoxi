@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_psm_accepted_completed_count.py": {
+      "class_count": 1,
+      "file_name": "tests/test_psm_accepted_completed_count.py",
+      "last_modified": 1797524918.5051057,
+      "line_count": 72,
+      "md5": "8f0fbdf2482d32e93b99b3877e4cff23",
+      "method_count": 6,
+      "size": 2587,
+      "version_tags": []
+    }
+  },
+  "group": "test_psm_accepted_completed_count",
+  "schema_version": 2
+}

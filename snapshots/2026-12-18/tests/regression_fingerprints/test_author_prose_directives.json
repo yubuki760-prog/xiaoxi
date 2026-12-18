@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_author_prose_directives.py": {
+      "class_count": 0,
+      "file_name": "tests/test_author_prose_directives.py",
+      "last_modified": 1797346619.233262,
+      "line_count": 213,
+      "md5": "277e49c0a9c3ab9b7644b74af0bbf53a",
+      "method_count": 15,
+      "size": 9845,
+      "version_tags": []
+    }
+  },
+  "group": "test_author_prose_directives",
+  "schema_version": 2
+}

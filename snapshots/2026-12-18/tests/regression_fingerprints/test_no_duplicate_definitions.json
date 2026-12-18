@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_no_duplicate_definitions.py": {
+      "class_count": 0,
+      "file_name": "tests/test_no_duplicate_definitions.py",
+      "last_modified": 1796102861.1100388,
+      "line_count": 101,
+      "md5": "8de49401371799d319670d1e1763ceaa",
+      "method_count": 4,
+      "size": 4696,
+      "version_tags": []
+    }
+  },
+  "group": "test_no_duplicate_definitions",
+  "schema_version": 2
+}

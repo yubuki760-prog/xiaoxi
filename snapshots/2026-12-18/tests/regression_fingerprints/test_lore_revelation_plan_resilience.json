@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_lore_revelation_plan_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_lore_revelation_plan_resilience.py",
+      "last_modified": 1797493108.2071283,
+      "line_count": 106,
+      "md5": "2d2b2d7d5ec2a24d60fdecab49171d79",
+      "method_count": 6,
+      "size": 4063,
+      "version_tags": []
+    }
+  },
+  "group": "test_lore_revelation_plan_resilience",
+  "schema_version": 2
+}

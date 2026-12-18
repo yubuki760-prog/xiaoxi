@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_unverified_evidence_policy.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_unverified_evidence_policy.py",
+      "last_modified": 1797344336.6964087,
+      "line_count": 97,
+      "md5": "7b2a7e00c3af9a949fb85da790712e26",
+      "method_count": 4,
+      "size": 4478,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_unverified_evidence_policy",
+  "schema_version": 2
+}

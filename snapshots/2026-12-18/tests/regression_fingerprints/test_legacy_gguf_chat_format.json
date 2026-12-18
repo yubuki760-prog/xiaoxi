@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_gguf_chat_format.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_gguf_chat_format.py",
+      "last_modified": 1797010413.7459779,
+      "line_count": 68,
+      "md5": "9c9e7c9b16ff962545c1b8ad53809c6f",
+      "method_count": 5,
+      "size": 2243,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_gguf_chat_format",
+  "schema_version": 2
+}

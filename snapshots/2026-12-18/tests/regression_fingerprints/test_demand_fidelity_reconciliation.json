@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_fidelity_reconciliation.py": {
+      "class_count": 6,
+      "file_name": "tests/test_demand_fidelity_reconciliation.py",
+      "last_modified": 1796307375.7617354,
+      "line_count": 144,
+      "md5": "7cf7916069d41565fd979deac6f9601d",
+      "method_count": 14,
+      "size": 6226,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_fidelity_reconciliation",
+  "schema_version": 2
+}

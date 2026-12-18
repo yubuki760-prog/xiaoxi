@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_gate_weight.py": {
+      "class_count": 5,
+      "file_name": "tests/test_opening_gate_weight.py",
+      "last_modified": 1796819740.336566,
+      "line_count": 367,
+      "md5": "4612c4167dd41c84dfde6ed98855c8b9",
+      "method_count": 18,
+      "size": 15583,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_gate_weight",
+  "schema_version": 2
+}

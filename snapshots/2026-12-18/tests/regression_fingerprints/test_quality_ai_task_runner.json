@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_ai_task_runner.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_ai_task_runner.py",
+      "last_modified": 1796974566.1267138,
+      "line_count": 39,
+      "md5": "bd2e23a080d8f64d1c7356ab6d12b8aa",
+      "method_count": 2,
+      "size": 1067,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_ai_task_runner",
+  "schema_version": 2
+}

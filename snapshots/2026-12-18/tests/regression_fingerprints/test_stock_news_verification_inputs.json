@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_news_verification_inputs.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_news_verification_inputs.py",
+      "last_modified": 1797356918.7007725,
+      "line_count": 60,
+      "md5": "82a6c652c878ad8ef42d3f86b667ab26",
+      "method_count": 6,
+      "size": 1859,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_news_verification_inputs",
+  "schema_version": 2
+}

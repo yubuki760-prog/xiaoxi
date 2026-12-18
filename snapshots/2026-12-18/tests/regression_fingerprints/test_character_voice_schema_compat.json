@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_voice_schema_compat.py": {
+      "class_count": 3,
+      "file_name": "tests/test_character_voice_schema_compat.py",
+      "last_modified": 1796721455.5066347,
+      "line_count": 148,
+      "md5": "5bb73386dca3dd18bd587864a9ef73f3",
+      "method_count": 11,
+      "size": 5735,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_voice_schema_compat",
+  "schema_version": 2
+}

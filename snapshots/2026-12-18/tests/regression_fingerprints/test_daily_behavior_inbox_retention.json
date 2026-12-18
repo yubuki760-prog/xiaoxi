@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_daily_behavior_inbox_retention.py": {
+      "class_count": 0,
+      "file_name": "tests/test_daily_behavior_inbox_retention.py",
+      "last_modified": 1796645158.6921399,
+      "line_count": 53,
+      "md5": "b131b5b89be6a5ebf45afd5bfd780a53",
+      "method_count": 3,
+      "size": 1775,
+      "version_tags": []
+    }
+  },
+  "group": "test_daily_behavior_inbox_retention",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_audit_evidence_locator.py": {
+      "class_count": 0,
+      "file_name": "tests/test_audit_evidence_locator.py",
+      "last_modified": 1797142038.8350534,
+      "line_count": 108,
+      "md5": "4287647fd790599c52ee5aab29ad35e7",
+      "method_count": 8,
+      "size": 4404,
+      "version_tags": []
+    }
+  },
+  "group": "test_audit_evidence_locator",
+  "schema_version": 2
+}

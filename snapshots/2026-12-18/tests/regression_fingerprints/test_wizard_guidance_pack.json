@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_wizard_guidance_pack.py": {
+      "class_count": 1,
+      "file_name": "tests/test_wizard_guidance_pack.py",
+      "last_modified": 1797342174.722085,
+      "line_count": 110,
+      "md5": "6c7549acd0e9f0e3ce6712410c532ff1",
+      "method_count": 7,
+      "size": 3834,
+      "version_tags": []
+    }
+  },
+  "group": "test_wizard_guidance_pack",
+  "schema_version": 2
+}

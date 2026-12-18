@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_b_name_anchor.py": {
+      "class_count": 2,
+      "file_name": "tests/test_b_name_anchor.py",
+      "last_modified": 1796244218.4104571,
+      "line_count": 57,
+      "md5": "665406d1d639c534c07471157fe5bab8",
+      "method_count": 7,
+      "size": 2063,
+      "version_tags": []
+    }
+  },
+  "group": "test_b_name_anchor",
+  "schema_version": 2
+}

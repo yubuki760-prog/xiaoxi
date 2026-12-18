@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_title_index_consistency.py": {
+      "class_count": 1,
+      "file_name": "tests/test_setting_title_index_consistency.py",
+      "last_modified": 1797326389.3350787,
+      "line_count": 65,
+      "md5": "49c1ebced5f646a6c4bc0a98e7f17511",
+      "method_count": 6,
+      "size": 2023,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_title_index_consistency",
+  "schema_version": 2
+}

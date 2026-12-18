@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_provider_empty_content_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_provider_empty_content_contract.py",
+      "last_modified": 1797404185.739962,
+      "line_count": 78,
+      "md5": "1589c119840f8f2544076b7b782564c0",
+      "method_count": 7,
+      "size": 2535,
+      "version_tags": []
+    }
+  },
+  "group": "test_provider_empty_content_contract",
+  "schema_version": 2
+}

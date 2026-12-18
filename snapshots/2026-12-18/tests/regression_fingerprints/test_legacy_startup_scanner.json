@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_startup_scanner.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_startup_scanner.py",
+      "last_modified": 1796913704.0149322,
+      "line_count": 53,
+      "md5": "0e04f0982816999bde8c34f5998ea623",
+      "method_count": 5,
+      "size": 1600,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_startup_scanner",
+  "schema_version": 2
+}

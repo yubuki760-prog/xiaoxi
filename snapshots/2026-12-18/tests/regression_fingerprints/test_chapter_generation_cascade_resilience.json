@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_generation_cascade_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_generation_cascade_resilience.py",
+      "last_modified": 1797410699.1134777,
+      "line_count": 106,
+      "md5": "cc0f79a8446b78ca823ce374ce3eb2e5",
+      "method_count": 12,
+      "size": 3147,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_generation_cascade_resilience",
+  "schema_version": 2
+}

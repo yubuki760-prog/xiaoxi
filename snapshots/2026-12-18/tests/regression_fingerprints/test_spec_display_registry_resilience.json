@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_spec_display_registry_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_spec_display_registry_resilience.py",
+      "last_modified": 1797491531.6550784,
+      "line_count": 131,
+      "md5": "8f45b51eb3a5f5083b221ebd81897d1f",
+      "method_count": 10,
+      "size": 4797,
+      "version_tags": []
+    }
+  },
+  "group": "test_spec_display_registry_resilience",
+  "schema_version": 2
+}

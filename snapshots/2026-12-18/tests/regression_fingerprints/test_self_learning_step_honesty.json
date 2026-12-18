@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_learning_step_honesty.py": {
+      "class_count": 3,
+      "file_name": "tests/test_self_learning_step_honesty.py",
+      "last_modified": 1797333842.441138,
+      "line_count": 80,
+      "md5": "4ce7ed0f22819f6b60d76def9aa245bd",
+      "method_count": 12,
+      "size": 2958,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_learning_step_honesty",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_plan_migration_workspace.py": {
+      "class_count": 2,
+      "file_name": "tests/test_writing_plan_migration_workspace.py",
+      "last_modified": 1796964190.373032,
+      "line_count": 54,
+      "md5": "ce627c9da3bdb5523e256b1eeccca75d",
+      "method_count": 6,
+      "size": 1912,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_plan_migration_workspace",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_volume_node_numeric_units.py": {
+      "class_count": 0,
+      "file_name": "tests/test_volume_node_numeric_units.py",
+      "last_modified": 1797345481.081961,
+      "line_count": 41,
+      "md5": "453bb1abaabd9b7a8a9968eb9ce93607",
+      "method_count": 1,
+      "size": 1572,
+      "version_tags": []
+    }
+  },
+  "group": "test_volume_node_numeric_units",
+  "schema_version": 2
+}

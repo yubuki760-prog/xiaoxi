@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_dialog_spec_preservation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_dialog_spec_preservation.py",
+      "last_modified": 1797137634.9626844,
+      "line_count": 135,
+      "md5": "6f958961d5a0cdb3f39dfd4c3e904e5a",
+      "method_count": 9,
+      "size": 4796,
+      "version_tags": []
+    }
+  },
+  "group": "test_dialog_spec_preservation",
+  "schema_version": 2
+}

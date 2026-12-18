@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_summary_chapter_identity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_context_summary_chapter_identity.py",
+      "last_modified": 1797268436.0906541,
+      "line_count": 63,
+      "md5": "c4a58147e00f2e890c2073f02441eb93",
+      "method_count": 4,
+      "size": 2278,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_summary_chapter_identity",
+  "schema_version": 2
+}

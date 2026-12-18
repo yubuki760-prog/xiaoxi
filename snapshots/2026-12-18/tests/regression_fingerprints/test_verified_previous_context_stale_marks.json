@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_verified_previous_context_stale_marks.py": {
+      "class_count": 0,
+      "file_name": "tests/test_verified_previous_context_stale_marks.py",
+      "last_modified": 1797516986.4766998,
+      "line_count": 119,
+      "md5": "2faf0a742b88925d6d54b4d6ba33556c",
+      "method_count": 6,
+      "size": 5835,
+      "version_tags": []
+    }
+  },
+  "group": "test_verified_previous_context_stale_marks",
+  "schema_version": 2
+}

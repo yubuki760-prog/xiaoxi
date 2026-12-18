@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_news_llm_learning_unbound.py": {
+      "class_count": 2,
+      "file_name": "tests/test_stock_news_llm_learning_unbound.py",
+      "last_modified": 1796642805.9981248,
+      "line_count": 48,
+      "md5": "011fa5a588240ae6b8fe99afa3df3292",
+      "method_count": 5,
+      "size": 1814,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_news_llm_learning_unbound",
+  "schema_version": 2
+}

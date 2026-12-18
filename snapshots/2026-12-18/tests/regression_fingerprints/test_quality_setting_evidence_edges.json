@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_setting_evidence_edges.py": {
+      "class_count": 1,
+      "file_name": "tests/test_quality_setting_evidence_edges.py",
+      "last_modified": 1797436757.076466,
+      "line_count": 67,
+      "md5": "2ad611f93ea78948818d64c31b01629d",
+      "method_count": 7,
+      "size": 2777,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_setting_evidence_edges",
+  "schema_version": 2
+}

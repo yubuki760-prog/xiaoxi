@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_long_form_audit_layers.py": {
+      "class_count": 1,
+      "file_name": "tests/test_long_form_audit_layers.py",
+      "last_modified": 1796723108.1104383,
+      "line_count": 230,
+      "md5": "bbd3d349047c42ece9547723e96557a5",
+      "method_count": 14,
+      "size": 9668,
+      "version_tags": []
+    }
+  },
+  "group": "test_long_form_audit_layers",
+  "schema_version": 2
+}

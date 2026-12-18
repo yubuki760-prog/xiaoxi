@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_macro_recorder_playback.py": {
+      "class_count": 0,
+      "file_name": "tests/test_macro_recorder_playback.py",
+      "last_modified": 1796835905.1578174,
+      "line_count": 61,
+      "md5": "47313ee63e53fb6c02de0c930bd0fc56",
+      "method_count": 4,
+      "size": 1857,
+      "version_tags": []
+    }
+  },
+  "group": "test_macro_recorder_playback",
+  "schema_version": 2
+}

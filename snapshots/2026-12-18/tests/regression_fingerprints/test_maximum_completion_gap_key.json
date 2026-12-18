@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_maximum_completion_gap_key.py": {
+      "class_count": 0,
+      "file_name": "tests/test_maximum_completion_gap_key.py",
+      "last_modified": 1797272898.1174805,
+      "line_count": 47,
+      "md5": "0f43d168cb595bbd069ad29250ef3173",
+      "method_count": 3,
+      "size": 1476,
+      "version_tags": []
+    }
+  },
+  "group": "test_maximum_completion_gap_key",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_forbidden_fiction_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_forbidden_fiction_evidence.py",
+      "last_modified": 1797418429.3747437,
+      "line_count": 76,
+      "md5": "9b3086c178700ad234572a99e7d383a0",
+      "method_count": 5,
+      "size": 3629,
+      "version_tags": []
+    }
+  },
+  "group": "test_forbidden_fiction_evidence",
+  "schema_version": 2
+}

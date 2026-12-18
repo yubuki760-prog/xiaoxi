@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_highlight_director_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_highlight_director_contract.py",
+      "last_modified": 1797343134.150734,
+      "line_count": 93,
+      "md5": "0090ac637611c90f9e6c54c9c4e5d910",
+      "method_count": 7,
+      "size": 3311,
+      "version_tags": []
+    }
+  },
+  "group": "test_highlight_director_contract",
+  "schema_version": 2
+}

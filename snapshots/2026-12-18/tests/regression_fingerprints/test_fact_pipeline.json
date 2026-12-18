@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_fact_pipeline.py": {
+      "class_count": 6,
+      "file_name": "tests/test_fact_pipeline.py",
+      "last_modified": 1797404395.340274,
+      "line_count": 195,
+      "md5": "0a3dd24d8667ebc08e1f25465847a127",
+      "method_count": 28,
+      "size": 8447,
+      "version_tags": []
+    }
+  },
+  "group": "test_fact_pipeline",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_context_input_bounds.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_context_input_bounds.py",
+      "last_modified": 1797350251.8997073,
+      "line_count": 33,
+      "md5": "4be4b40b899318fb71eb129f88f15836",
+      "method_count": 5,
+      "size": 1061,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_context_input_bounds",
+  "schema_version": 2
+}

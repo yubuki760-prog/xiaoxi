@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_single_instance_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_single_instance_guard.py",
+      "last_modified": 1797501360.9701087,
+      "line_count": 154,
+      "md5": "63158df7cd98744475f2a1c2b5535d01",
+      "method_count": 9,
+      "size": 6001,
+      "version_tags": []
+    }
+  },
+  "group": "test_single_instance_guard",
+  "schema_version": 2
+}

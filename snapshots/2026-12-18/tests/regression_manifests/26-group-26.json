@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "26-group-26",
+  "name": "全功能实现矩阵",
+  "purpose": "防止关键入口退化为空壳/占位实现。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_full_feature_implementation_matrix.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_pronoun_warning_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_pronoun_warning_evidence.py",
+      "last_modified": 1797153196.5005283,
+      "line_count": 89,
+      "md5": "787f96b37d833ffed63990615630ff7b",
+      "method_count": 4,
+      "size": 4068,
+      "version_tags": []
+    }
+  },
+  "group": "test_pronoun_warning_evidence",
+  "schema_version": 2
+}

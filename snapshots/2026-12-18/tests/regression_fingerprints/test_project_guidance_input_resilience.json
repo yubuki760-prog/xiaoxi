@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_guidance_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_guidance_input_resilience.py",
+      "last_modified": 1797395602.522237,
+      "line_count": 60,
+      "md5": "7fad425cd8864655d4f39f236d3d09b3",
+      "method_count": 4,
+      "size": 1622,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_guidance_input_resilience",
+  "schema_version": 2
+}

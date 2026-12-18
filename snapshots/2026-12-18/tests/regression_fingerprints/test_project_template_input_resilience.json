@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_template_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_template_input_resilience.py",
+      "last_modified": 1797499615.1662536,
+      "line_count": 124,
+      "md5": "26b7b73a7f451b37674c031dfadfbafd",
+      "method_count": 8,
+      "size": 4439,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_template_input_resilience",
+  "schema_version": 2
+}

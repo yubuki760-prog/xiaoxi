@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_base_enhancer_fallback_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_base_enhancer_fallback_resilience.py",
+      "last_modified": 1797414838.1290467,
+      "line_count": 119,
+      "md5": "e3a944acbddc57c7aa65e856e2f87a43",
+      "method_count": 11,
+      "size": 3519,
+      "version_tags": []
+    }
+  },
+  "group": "test_base_enhancer_fallback_resilience",
+  "schema_version": 2
+}

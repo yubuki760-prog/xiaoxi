@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_data_bus_factory_contract.py": {
+      "class_count": 6,
+      "file_name": "tests/test_stock_data_bus_factory_contract.py",
+      "last_modified": 1791751474.8911915,
+      "line_count": 135,
+      "md5": "6d08fced51666de47961233b188e9ff9",
+      "method_count": 12,
+      "size": 5423,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_data_bus_factory_contract",
+  "schema_version": 2
+}

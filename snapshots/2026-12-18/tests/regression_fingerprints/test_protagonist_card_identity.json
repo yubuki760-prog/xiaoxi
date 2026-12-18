@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_protagonist_card_identity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_protagonist_card_identity.py",
+      "last_modified": 1797397890.4731638,
+      "line_count": 92,
+      "md5": "6dc4be8525ab65596b3f44d418068a26",
+      "method_count": 5,
+      "size": 4638,
+      "version_tags": []
+    }
+  },
+  "group": "test_protagonist_card_identity",
+  "schema_version": 2
+}

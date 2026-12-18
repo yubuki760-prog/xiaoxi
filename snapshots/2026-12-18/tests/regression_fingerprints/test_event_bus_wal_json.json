@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_event_bus_wal_json.py": {
+      "class_count": 0,
+      "file_name": "tests/test_event_bus_wal_json.py",
+      "last_modified": 1797084555.8875754,
+      "line_count": 34,
+      "md5": "dd6181a1c340ab43980a930b1d628e82",
+      "method_count": 1,
+      "size": 1437,
+      "version_tags": []
+    }
+  },
+  "group": "test_event_bus_wal_json",
+  "schema_version": 2
+}

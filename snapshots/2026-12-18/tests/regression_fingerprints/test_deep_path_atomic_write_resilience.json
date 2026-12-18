@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_deep_path_atomic_write_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_deep_path_atomic_write_resilience.py",
+      "last_modified": 1797502049.679804,
+      "line_count": 89,
+      "md5": "0fd08e979e20556399351925709705a2",
+      "method_count": 7,
+      "size": 3751,
+      "version_tags": []
+    }
+  },
+  "group": "test_deep_path_atomic_write_resilience",
+  "schema_version": 2
+}

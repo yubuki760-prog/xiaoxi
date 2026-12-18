@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_text_risk_signals.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_text_risk_signals.py",
+      "last_modified": 1797407710.317688,
+      "line_count": 286,
+      "md5": "a8d3200d32d1b4059ed38e4b603ae303",
+      "method_count": 17,
+      "size": 14699,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_text_risk_signals",
+  "schema_version": 2
+}

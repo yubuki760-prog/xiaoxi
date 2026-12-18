@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_story_fallback_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_story_fallback_input_resilience.py",
+      "last_modified": 1797400896.8298724,
+      "line_count": 52,
+      "md5": "aaf665031a2eec25d4c87eee9a222826",
+      "method_count": 4,
+      "size": 1759,
+      "version_tags": []
+    }
+  },
+  "group": "test_story_fallback_input_resilience",
+  "schema_version": 2
+}

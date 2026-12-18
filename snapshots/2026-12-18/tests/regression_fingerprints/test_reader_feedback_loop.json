@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reader_feedback_loop.py": {
+      "class_count": 4,
+      "file_name": "tests/test_reader_feedback_loop.py",
+      "last_modified": 1796311236.3609903,
+      "line_count": 212,
+      "md5": "f51ed19309257d4d02f05d4bfa46fd9b",
+      "method_count": 19,
+      "size": 8851,
+      "version_tags": []
+    }
+  },
+  "group": "test_reader_feedback_loop",
+  "schema_version": 2
+}

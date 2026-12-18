@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_meta_evolution_history_dedup.py": {
+      "class_count": 0,
+      "file_name": "tests/test_meta_evolution_history_dedup.py",
+      "last_modified": 1796992457.214033,
+      "line_count": 137,
+      "md5": "addab62108cba0ebbd48b15957e70c0b",
+      "method_count": 9,
+      "size": 4628,
+      "version_tags": []
+    }
+  },
+  "group": "test_meta_evolution_history_dedup",
+  "schema_version": 2
+}

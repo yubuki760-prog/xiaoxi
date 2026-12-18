@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadow_accepted_source_hash.py": {
+      "class_count": 2,
+      "file_name": "tests/test_foreshadow_accepted_source_hash.py",
+      "last_modified": 1797193257.338148,
+      "line_count": 155,
+      "md5": "59c046ff49a2801e94e4bf6c51417cc6",
+      "method_count": 11,
+      "size": 6470,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadow_accepted_source_hash",
+  "schema_version": 2
+}

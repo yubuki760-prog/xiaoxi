@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_event_bus_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_event_bus_input_resilience.py",
+      "last_modified": 1797427650.2806437,
+      "line_count": 138,
+      "md5": "544e010a2b9b9cbf250e467d2d7c242c",
+      "method_count": 11,
+      "size": 4722,
+      "version_tags": []
+    }
+  },
+  "group": "test_event_bus_input_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_extreme_boundary_stress.py": {
+      "class_count": 0,
+      "file_name": "tests/test_extreme_boundary_stress.py",
+      "last_modified": 1796917148.5603485,
+      "line_count": 375,
+      "md5": "8210ebbebbe63ade460a5b250b2b7c81",
+      "method_count": 15,
+      "size": 16925,
+      "version_tags": []
+    }
+  },
+  "group": "test_extreme_boundary_stress",
+  "schema_version": 2
+}

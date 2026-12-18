@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_setting_repository_models.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_setting_repository_models.py",
+      "last_modified": 1797324328.936932,
+      "line_count": 145,
+      "md5": "c49df1462128c7f7dbb6e7d0f768faa9",
+      "method_count": 10,
+      "size": 4897,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_setting_repository_models",
+  "schema_version": 2
+}

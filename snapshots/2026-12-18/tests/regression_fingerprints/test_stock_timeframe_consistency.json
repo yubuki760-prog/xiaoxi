@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_timeframe_consistency.py": {
+      "class_count": 0,
+      "file_name": "tests/test_stock_timeframe_consistency.py",
+      "last_modified": 1797314297.8502367,
+      "line_count": 68,
+      "md5": "32ed7a3968ecf24925feb80699656d42",
+      "method_count": 5,
+      "size": 2424,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_timeframe_consistency",
+  "schema_version": 2
+}

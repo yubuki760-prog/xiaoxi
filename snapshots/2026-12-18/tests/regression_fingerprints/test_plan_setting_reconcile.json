@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plan_setting_reconcile.py": {
+      "class_count": 4,
+      "file_name": "tests/test_plan_setting_reconcile.py",
+      "last_modified": 1797571890.1784055,
+      "line_count": 139,
+      "md5": "e0b987384c5087af144bdd779fa86247",
+      "method_count": 11,
+      "size": 5385,
+      "version_tags": []
+    }
+  },
+  "group": "test_plan_setting_reconcile",
+  "schema_version": 2
+}

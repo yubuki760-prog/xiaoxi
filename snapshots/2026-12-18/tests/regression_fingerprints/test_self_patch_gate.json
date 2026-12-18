@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_patch_gate.py": {
+      "class_count": 2,
+      "file_name": "tests/test_self_patch_gate.py",
+      "last_modified": 1791752944.6358624,
+      "line_count": 150,
+      "md5": "bd20fcb11d1a4bfed79f214527a8f60a",
+      "method_count": 13,
+      "size": 5880,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_patch_gate",
+  "schema_version": 2
+}

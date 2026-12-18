@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_unified_outline_state_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_unified_outline_state_resilience.py",
+      "last_modified": 1797439042.6773684,
+      "line_count": 95,
+      "md5": "6cf06f135a6d2d47568075b4ec1c1291",
+      "method_count": 9,
+      "size": 3846,
+      "version_tags": []
+    }
+  },
+  "group": "test_unified_outline_state_resilience",
+  "schema_version": 2
+}

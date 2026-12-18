@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_genre_soften_p2.py": {
+      "class_count": 5,
+      "file_name": "tests/test_genre_soften_p2.py",
+      "last_modified": 1796473473.7368639,
+      "line_count": 137,
+      "md5": "74220815db6ff6ed5d9a5e64215e741a",
+      "method_count": 16,
+      "size": 5936,
+      "version_tags": []
+    }
+  },
+  "group": "test_genre_soften_p2",
+  "schema_version": 2
+}

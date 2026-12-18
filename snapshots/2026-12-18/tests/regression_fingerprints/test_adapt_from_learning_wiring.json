@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_adapt_from_learning_wiring.py": {
+      "class_count": 3,
+      "file_name": "tests/test_adapt_from_learning_wiring.py",
+      "last_modified": 1791751474.2807486,
+      "line_count": 208,
+      "md5": "2607b2cb908568058d698a9bf0a25967",
+      "method_count": 15,
+      "size": 7767,
+      "version_tags": []
+    }
+  },
+  "group": "test_adapt_from_learning_wiring",
+  "schema_version": 2
+}

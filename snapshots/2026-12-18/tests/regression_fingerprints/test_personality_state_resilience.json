@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_personality_state_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_personality_state_resilience.py",
+      "last_modified": 1797396055.8056958,
+      "line_count": 77,
+      "md5": "8737de4b7bd47a67db60202ea7238e5a",
+      "method_count": 4,
+      "size": 2857,
+      "version_tags": []
+    }
+  },
+  "group": "test_personality_state_resilience",
+  "schema_version": 2
+}

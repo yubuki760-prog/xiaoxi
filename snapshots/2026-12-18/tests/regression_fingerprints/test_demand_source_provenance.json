@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_demand_source_provenance.py": {
+      "class_count": 2,
+      "file_name": "tests/test_demand_source_provenance.py",
+      "last_modified": 1797421483.1037638,
+      "line_count": 179,
+      "md5": "8eb10df11b02d56beaf185baf7334c23",
+      "method_count": 12,
+      "size": 6706,
+      "version_tags": []
+    }
+  },
+  "group": "test_demand_source_provenance",
+  "schema_version": 2
+}

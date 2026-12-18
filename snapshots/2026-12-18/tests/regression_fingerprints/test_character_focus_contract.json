@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_focus_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_character_focus_contract.py",
+      "last_modified": 1796836185.5817442,
+      "line_count": 53,
+      "md5": "614070e5c9fc9454f17c4e43a3f67e6e",
+      "method_count": 4,
+      "size": 2174,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_focus_contract",
+  "schema_version": 2
+}

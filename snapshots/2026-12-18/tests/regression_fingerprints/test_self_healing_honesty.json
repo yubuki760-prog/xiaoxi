@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_healing_honesty.py": {
+      "class_count": 0,
+      "file_name": "tests/test_self_healing_honesty.py",
+      "last_modified": 1797316077.0130882,
+      "line_count": 95,
+      "md5": "8eb1e82474a3deddc68c01236fa8218e",
+      "method_count": 5,
+      "size": 3246,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_healing_honesty",
+  "schema_version": 2
+}

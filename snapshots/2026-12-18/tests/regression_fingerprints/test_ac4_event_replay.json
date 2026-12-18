@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac4_event_replay.py": {
+      "class_count": 0,
+      "file_name": "tests/test_ac4_event_replay.py",
+      "last_modified": 1797441179.9627664,
+      "line_count": 156,
+      "md5": "8ab12680d41a8e80e091eca4b275dfd8",
+      "method_count": 4,
+      "size": 6896,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac4_event_replay",
+  "schema_version": 2
+}

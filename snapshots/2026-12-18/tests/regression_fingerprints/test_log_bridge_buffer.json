@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_log_bridge_buffer.py": {
+      "class_count": 0,
+      "file_name": "tests/test_log_bridge_buffer.py",
+      "last_modified": 1797092914.8960683,
+      "line_count": 19,
+      "md5": "cf2f16ab1f04b928a9027d399417db7e",
+      "method_count": 2,
+      "size": 646,
+      "version_tags": []
+    }
+  },
+  "group": "test_log_bridge_buffer",
+  "schema_version": 2
+}

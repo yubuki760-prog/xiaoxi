@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_length_completion_plan.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_length_completion_plan.py",
+      "last_modified": 1797136567.535516,
+      "line_count": 102,
+      "md5": "956afea4ec41aec63d246447eeaf6ff4",
+      "method_count": 6,
+      "size": 4451,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_length_completion_plan",
+  "schema_version": 2
+}

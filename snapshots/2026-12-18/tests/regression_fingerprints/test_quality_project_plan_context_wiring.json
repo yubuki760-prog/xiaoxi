@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_project_plan_context_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_project_plan_context_wiring.py",
+      "last_modified": 1796963878.7296543,
+      "line_count": 29,
+      "md5": "0a4b62ff9b31e220af6a14eb0d4b8282",
+      "method_count": 1,
+      "size": 1262,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_project_plan_context_wiring",
+  "schema_version": 2
+}

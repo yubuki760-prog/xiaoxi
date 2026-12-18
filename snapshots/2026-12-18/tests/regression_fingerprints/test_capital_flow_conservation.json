@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_capital_flow_conservation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_capital_flow_conservation.py",
+      "last_modified": 1797319093.3486247,
+      "line_count": 79,
+      "md5": "3c25d950388ab112ac1c58fd68b7481a",
+      "method_count": 4,
+      "size": 2754,
+      "version_tags": []
+    }
+  },
+  "group": "test_capital_flow_conservation",
+  "schema_version": 2
+}

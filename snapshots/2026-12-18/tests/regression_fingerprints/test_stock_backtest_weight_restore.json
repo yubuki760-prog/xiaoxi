@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_backtest_weight_restore.py": {
+      "class_count": 2,
+      "file_name": "tests/test_stock_backtest_weight_restore.py",
+      "last_modified": 1796983335.1123228,
+      "line_count": 82,
+      "md5": "b4f994c64708ed31b2d5867ff4ed0124",
+      "method_count": 8,
+      "size": 3033,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_backtest_weight_restore",
+  "schema_version": 2
+}

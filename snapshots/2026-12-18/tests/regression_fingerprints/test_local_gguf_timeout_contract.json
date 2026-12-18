@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_local_gguf_timeout_contract.py": {
+      "class_count": 1,
+      "file_name": "tests/test_local_gguf_timeout_contract.py",
+      "last_modified": 1797336716.2174885,
+      "line_count": 134,
+      "md5": "c426d0b5e1695dfc237ccd98a495a99b",
+      "method_count": 6,
+      "size": 5289,
+      "version_tags": []
+    }
+  },
+  "group": "test_local_gguf_timeout_contract",
+  "schema_version": 2
+}

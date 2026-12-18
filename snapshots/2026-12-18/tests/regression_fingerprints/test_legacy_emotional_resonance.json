@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_emotional_resonance.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_emotional_resonance.py",
+      "last_modified": 1797011664.191248,
+      "line_count": 54,
+      "md5": "864e3295483a9312f1b9bdf15791f4bc",
+      "method_count": 7,
+      "size": 1857,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_emotional_resonance",
+  "schema_version": 2
+}

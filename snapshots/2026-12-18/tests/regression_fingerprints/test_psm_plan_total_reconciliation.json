@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_psm_plan_total_reconciliation.py": {
+      "class_count": 2,
+      "file_name": "tests/test_psm_plan_total_reconciliation.py",
+      "last_modified": 1797570264.40589,
+      "line_count": 78,
+      "md5": "d3ab859739e30e5e2791dad83ae694ff",
+      "method_count": 12,
+      "size": 2680,
+      "version_tags": []
+    }
+  },
+  "group": "test_psm_plan_total_reconciliation",
+  "schema_version": 2
+}

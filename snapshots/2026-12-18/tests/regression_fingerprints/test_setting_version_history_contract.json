@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_version_history_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_version_history_contract.py",
+      "last_modified": 1797319930.3481874,
+      "line_count": 104,
+      "md5": "1a5808da82be77eb79563b862907fd4c",
+      "method_count": 7,
+      "size": 3250,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_version_history_contract",
+  "schema_version": 2
+}

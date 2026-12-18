@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_project_selection_consistency.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_project_selection_consistency.py",
+      "last_modified": 1797568610.0490212,
+      "line_count": 129,
+      "md5": "bccea015f65c225e1dcd6ef6c7c4a567",
+      "method_count": 5,
+      "size": 5385,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_project_selection_consistency",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_user_constraint_project_scope.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_user_constraint_project_scope.py",
+      "last_modified": 1797345018.4642513,
+      "line_count": 165,
+      "md5": "d27e06fb2344908c7add2d4898138684",
+      "method_count": 11,
+      "size": 5501,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_user_constraint_project_scope",
+  "schema_version": 2
+}

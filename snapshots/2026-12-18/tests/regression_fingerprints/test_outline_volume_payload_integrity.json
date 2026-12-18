@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_volume_payload_integrity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_volume_payload_integrity.py",
+      "last_modified": 1797250858.353083,
+      "line_count": 62,
+      "md5": "db4b5c4d34d19c3678036c6ed502552f",
+      "method_count": 6,
+      "size": 1732,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_volume_payload_integrity",
+  "schema_version": 2
+}

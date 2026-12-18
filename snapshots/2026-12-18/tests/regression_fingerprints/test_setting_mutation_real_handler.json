@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_mutation_real_handler.py": {
+      "class_count": 3,
+      "file_name": "tests/test_setting_mutation_real_handler.py",
+      "last_modified": 1797524108.1971672,
+      "line_count": 228,
+      "md5": "421595d8c1aa4ea55022a056d95370e3",
+      "method_count": 25,
+      "size": 9288,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_mutation_real_handler",
+  "schema_version": 2
+}

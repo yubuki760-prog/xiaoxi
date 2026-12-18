@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_state_sync_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_state_sync_input_resilience.py",
+      "last_modified": 1797442840.7938855,
+      "line_count": 87,
+      "md5": "15739949916ec2e1c9b1accb2d61bc20",
+      "method_count": 7,
+      "size": 3370,
+      "version_tags": []
+    }
+  },
+  "group": "test_state_sync_input_resilience",
+  "schema_version": 2
+}

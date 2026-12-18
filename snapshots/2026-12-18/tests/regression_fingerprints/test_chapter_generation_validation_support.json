@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_generation_validation_support.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_generation_validation_support.py",
+      "last_modified": 1797147290.3383203,
+      "line_count": 48,
+      "md5": "4d05ac60172e0b795c50a4023cfad183",
+      "method_count": 4,
+      "size": 1961,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_generation_validation_support",
+  "schema_version": 2
+}

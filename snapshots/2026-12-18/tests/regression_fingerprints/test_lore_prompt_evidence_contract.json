@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_lore_prompt_evidence_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_lore_prompt_evidence_contract.py",
+      "last_modified": 1797006978.0982368,
+      "line_count": 46,
+      "md5": "cec6755042645e572fe93a888a1a5f5c",
+      "method_count": 3,
+      "size": 1651,
+      "version_tags": []
+    }
+  },
+  "group": "test_lore_prompt_evidence_contract",
+  "schema_version": 2
+}

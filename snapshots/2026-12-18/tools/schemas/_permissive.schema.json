@@ -1,0 +1,6 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "permissive-fallback",
+  "description": "宽松兜底 schema：不做任何结构约束，仅要求被校验文件可被解析为合法 JSON/YAML。用于在缺少专用 <文件名>.schema.json 时捕获配置文件语法损坏（截断、非法转义、重复键等）。",
+  "type": ["object", "array", "string", "number", "boolean", "null"]
+}

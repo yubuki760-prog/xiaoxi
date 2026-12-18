@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_setting_propagation_safety.py": {
+      "class_count": 2,
+      "file_name": "tests/test_legacy_setting_propagation_safety.py",
+      "last_modified": 1797511577.9473767,
+      "line_count": 155,
+      "md5": "df1ee96042ac05b6dc2c14b56a7268b6",
+      "method_count": 13,
+      "size": 6086,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_setting_propagation_safety",
+  "schema_version": 2
+}

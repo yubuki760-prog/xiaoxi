@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_propagation_receipt.py": {
+      "class_count": 2,
+      "file_name": "tests/test_context_propagation_receipt.py",
+      "last_modified": 1797241840.0158057,
+      "line_count": 67,
+      "md5": "b47be00ca763ff159cb945579bdbeade",
+      "method_count": 7,
+      "size": 2806,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_propagation_receipt",
+  "schema_version": 2
+}

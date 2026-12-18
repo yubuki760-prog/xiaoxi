@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_ipc_time_window.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_ipc_time_window.py",
+      "last_modified": 1797348569.9356537,
+      "line_count": 30,
+      "md5": "2b48e5c05365ec0b6515752422029d72",
+      "method_count": 3,
+      "size": 964,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_ipc_time_window",
+  "schema_version": 2
+}

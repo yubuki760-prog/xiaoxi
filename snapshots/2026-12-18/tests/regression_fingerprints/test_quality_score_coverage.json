@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_score_coverage.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_score_coverage.py",
+      "last_modified": 1797362033.7558882,
+      "line_count": 176,
+      "md5": "a94018294fde1a2745302758a0490c82",
+      "method_count": 15,
+      "size": 7056,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_score_coverage",
+  "schema_version": 2
+}

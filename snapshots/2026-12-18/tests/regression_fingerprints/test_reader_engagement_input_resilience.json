@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reader_engagement_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_reader_engagement_input_resilience.py",
+      "last_modified": 1797436333.0059698,
+      "line_count": 122,
+      "md5": "525bd5584780104efdd24f395499da86",
+      "method_count": 9,
+      "size": 4747,
+      "version_tags": []
+    }
+  },
+  "group": "test_reader_engagement_input_resilience",
+  "schema_version": 2
+}

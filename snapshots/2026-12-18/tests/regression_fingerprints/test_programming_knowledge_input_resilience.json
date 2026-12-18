@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_programming_knowledge_input_resilience.py": {
+      "class_count": 2,
+      "file_name": "tests/test_programming_knowledge_input_resilience.py",
+      "last_modified": 1797361642.7200603,
+      "line_count": 73,
+      "md5": "21bd094e5bc7ba21eddc55c284751d50",
+      "method_count": 8,
+      "size": 1884,
+      "version_tags": []
+    }
+  },
+  "group": "test_programming_knowledge_input_resilience",
+  "schema_version": 2
+}

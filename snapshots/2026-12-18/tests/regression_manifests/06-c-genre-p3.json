@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "06-c-genre-p3",
+  "name": "C组genre软化（题材软化P3）",
+  "purpose": "题材软化改革 P3：质检改指导包约束检查（无包走 is_exception 不否决 D16），设定/分类器题材硬分支降级资料库+软标注(N3/R4)，genre 仅作资料检索软标签",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_genre_soften_p3.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

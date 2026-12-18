@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_timeline_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_character_timeline_input_resilience.py",
+      "last_modified": 1797487593.953752,
+      "line_count": 50,
+      "md5": "b47dc03df25965777b2e5aaa567ee145",
+      "method_count": 5,
+      "size": 2313,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_timeline_input_resilience",
+  "schema_version": 2
+}

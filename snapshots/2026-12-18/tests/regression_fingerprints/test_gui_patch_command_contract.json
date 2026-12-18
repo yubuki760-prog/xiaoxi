@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_gui_patch_command_contract.py": {
+      "class_count": 1,
+      "file_name": "tests/test_gui_patch_command_contract.py",
+      "last_modified": 1796809808.3548348,
+      "line_count": 42,
+      "md5": "50e350e2006f132908caa012c3ebee02",
+      "method_count": 4,
+      "size": 1793,
+      "version_tags": []
+    }
+  },
+  "group": "test_gui_patch_command_contract",
+  "schema_version": 2
+}

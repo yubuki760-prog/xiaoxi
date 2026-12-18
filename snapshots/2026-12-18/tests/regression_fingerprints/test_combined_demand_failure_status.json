@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_combined_demand_failure_status.py": {
+      "class_count": 0,
+      "file_name": "tests/test_combined_demand_failure_status.py",
+      "last_modified": 1797248515.0160124,
+      "line_count": 55,
+      "md5": "9a80776ea88f0c86a2d4659648f7bc11",
+      "method_count": 5,
+      "size": 1809,
+      "version_tags": []
+    }
+  },
+  "group": "test_combined_demand_failure_status",
+  "schema_version": 2
+}

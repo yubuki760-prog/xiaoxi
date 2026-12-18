@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_degradation_registry.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_degradation_registry.py",
+      "last_modified": 1796916886.1420295,
+      "line_count": 64,
+      "md5": "a6691e6b1d94ca6fc19c59c46f5fcaf3",
+      "method_count": 4,
+      "size": 1785,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_degradation_registry",
+  "schema_version": 2
+}

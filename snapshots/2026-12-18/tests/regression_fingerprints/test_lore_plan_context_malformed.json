@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_lore_plan_context_malformed.py": {
+      "class_count": 0,
+      "file_name": "tests/test_lore_plan_context_malformed.py",
+      "last_modified": 1797309958.7804017,
+      "line_count": 60,
+      "md5": "4df27fbf02b4274f7b6ba294921abce2",
+      "method_count": 3,
+      "size": 2242,
+      "version_tags": []
+    }
+  },
+  "group": "test_lore_plan_context_malformed",
+  "schema_version": 2
+}

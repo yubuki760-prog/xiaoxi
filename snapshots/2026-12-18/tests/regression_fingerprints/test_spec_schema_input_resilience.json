@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_spec_schema_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_spec_schema_input_resilience.py",
+      "last_modified": 1797361024.7330675,
+      "line_count": 44,
+      "md5": "42e5fb170709a12637c4a11d18716a4c",
+      "method_count": 3,
+      "size": 1551,
+      "version_tags": []
+    }
+  },
+  "group": "test_spec_schema_input_resilience",
+  "schema_version": 2
+}

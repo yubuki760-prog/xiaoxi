@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_event_tracker.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_event_tracker.py",
+      "last_modified": 1796919511.3571866,
+      "line_count": 47,
+      "md5": "ddf8f1ac9daf28b23e6610ab1c651abc",
+      "method_count": 4,
+      "size": 1412,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_event_tracker",
+  "schema_version": 2
+}

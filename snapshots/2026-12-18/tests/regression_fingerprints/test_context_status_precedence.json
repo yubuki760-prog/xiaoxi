@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_status_precedence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_context_status_precedence.py",
+      "last_modified": 1797327635.7922602,
+      "line_count": 43,
+      "md5": "09f915baab0259e776fdaaf9539e4285",
+      "method_count": 2,
+      "size": 1483,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_status_precedence",
+  "schema_version": 2
+}

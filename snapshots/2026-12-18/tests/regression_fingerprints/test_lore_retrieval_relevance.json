@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_lore_retrieval_relevance.py": {
+      "class_count": 0,
+      "file_name": "tests/test_lore_retrieval_relevance.py",
+      "last_modified": 1797138829.0068696,
+      "line_count": 95,
+      "md5": "de9a03382d5dd96cd7f6b01840628267",
+      "method_count": 8,
+      "size": 3044,
+      "version_tags": []
+    }
+  },
+  "group": "test_lore_retrieval_relevance",
+  "schema_version": 2
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "group": "54-group-54",
+  "name": "2026-12-18 模拟测试缺陷收编回归",
+  "purpose": "收编 GI 批次 A-D 与并行会话产出的 12 个新回归测试：BookRun 复用/断点续跑修订回退、配置治理自学习、跨能力真实执行、导出投影闭合、手稿工作台、元策略选择接线、原生引擎路由接线、计划-设定对账、提示词优先级接线、PSM 计划总量对账、子进程超时、写作项目选择一致性——固化 2026-12-18 模拟测试暴露缺陷的修复成果，防止回流。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_book_run_reuse_and_resume.py",
+    "tests/test_config_governance_auto_learn.py",
+    "tests/test_cross_capability_real_execution.py",
+    "tests/test_export_projection_closure.py",
+    "tests/test_manuscript_workbench_service.py",
+    "tests/test_meta_strategy_selection_wiring.py",
+    "tests/test_native_engine_router_wiring.py",
+    "tests/test_plan_setting_reconcile.py",
+    "tests/test_prompt_priority_wiring.py",
+    "tests/test_psm_plan_total_reconciliation.py",
+    "tests/test_subprocess_runner_timeout.py",
+    "tests/test_writing_project_selection_consistency.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

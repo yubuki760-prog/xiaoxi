@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_acceptance_evidence.py": {
+      "class_count": 1,
+      "file_name": "tests/test_book_run_acceptance_evidence.py",
+      "last_modified": 1797433782.883657,
+      "line_count": 90,
+      "md5": "8e7cdc1d2170ee78d2c21eeaa56124a0",
+      "method_count": 10,
+      "size": 3289,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_acceptance_evidence",
+  "schema_version": 2
+}

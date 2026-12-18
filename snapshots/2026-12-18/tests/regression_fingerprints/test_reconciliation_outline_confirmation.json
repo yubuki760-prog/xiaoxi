@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reconciliation_outline_confirmation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_reconciliation_outline_confirmation.py",
+      "last_modified": 1797066490.9217591,
+      "line_count": 441,
+      "md5": "fb6ad8d596104a863e125a4c282f4d47",
+      "method_count": 21,
+      "size": 19522,
+      "version_tags": []
+    }
+  },
+  "group": "test_reconciliation_outline_confirmation",
+  "schema_version": 2
+}

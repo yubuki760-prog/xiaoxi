@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_web_research_creation_routing.py": {
+      "class_count": 0,
+      "file_name": "tests/test_web_research_creation_routing.py",
+      "last_modified": 1797077216.6903641,
+      "line_count": 28,
+      "md5": "b9bbd95faa407bc9c4f0d4d390241524",
+      "method_count": 3,
+      "size": 1194,
+      "version_tags": []
+    }
+  },
+  "group": "test_web_research_creation_routing",
+  "schema_version": 2
+}

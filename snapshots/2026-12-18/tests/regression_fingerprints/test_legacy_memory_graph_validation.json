@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_memory_graph_validation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_memory_graph_validation.py",
+      "last_modified": 1796919860.6073253,
+      "line_count": 65,
+      "md5": "0ac9015b39fa39871c581d19a04ff2aa",
+      "method_count": 4,
+      "size": 1922,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_memory_graph_validation",
+  "schema_version": 2
+}

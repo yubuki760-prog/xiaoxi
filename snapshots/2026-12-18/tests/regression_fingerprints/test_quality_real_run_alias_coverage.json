@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_real_run_alias_coverage.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_real_run_alias_coverage.py",
+      "last_modified": 1797362057.541649,
+      "line_count": 98,
+      "md5": "b41adcff5fcbe24ec51a886a3b18ef20",
+      "method_count": 5,
+      "size": 4180,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_real_run_alias_coverage",
+  "schema_version": 2
+}

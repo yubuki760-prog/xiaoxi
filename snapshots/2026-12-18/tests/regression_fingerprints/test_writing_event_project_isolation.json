@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_event_project_isolation.py": {
+      "class_count": 3,
+      "file_name": "tests/test_writing_event_project_isolation.py",
+      "last_modified": 1796732789.0075715,
+      "line_count": 147,
+      "md5": "b53ad936f4fcc469bc43d2aa1dcdcca2",
+      "method_count": 12,
+      "size": 5285,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_event_project_isolation",
+  "schema_version": 2
+}

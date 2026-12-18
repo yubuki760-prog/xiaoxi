@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_outline_input_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_outline_input_contract.py",
+      "last_modified": 1796794838.8701665,
+      "line_count": 57,
+      "md5": "5b16503be8c739a461f9e7c5e0d5672b",
+      "method_count": 2,
+      "size": 2141,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_outline_input_contract",
+  "schema_version": 2
+}

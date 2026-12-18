@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_dynamic_narrative_profile.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_dynamic_narrative_profile.py",
+      "last_modified": 1796964742.92469,
+      "line_count": 74,
+      "md5": "8b4b2bd25b11ce326f4670623be68a06",
+      "method_count": 6,
+      "size": 2257,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_dynamic_narrative_profile",
+  "schema_version": 2
+}

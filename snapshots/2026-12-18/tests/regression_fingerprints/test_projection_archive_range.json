@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_projection_archive_range.py": {
+      "class_count": 1,
+      "file_name": "tests/test_projection_archive_range.py",
+      "last_modified": 1797331956.2725997,
+      "line_count": 38,
+      "md5": "7d8519f7567111635550cbdbc568b815",
+      "method_count": 5,
+      "size": 1377,
+      "version_tags": []
+    }
+  },
+  "group": "test_projection_archive_range",
+  "schema_version": 2
+}

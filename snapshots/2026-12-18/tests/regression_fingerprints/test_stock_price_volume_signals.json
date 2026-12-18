@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_price_volume_signals.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_price_volume_signals.py",
+      "last_modified": 1797495183.9405203,
+      "line_count": 68,
+      "md5": "865240967ceb4628a0c796600ec07729",
+      "method_count": 7,
+      "size": 2345,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_price_volume_signals",
+  "schema_version": 2
+}

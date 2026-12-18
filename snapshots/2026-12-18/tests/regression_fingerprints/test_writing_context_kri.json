@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_context_kri.py": {
+      "class_count": 0,
+      "file_name": "tests/test_writing_context_kri.py",
+      "last_modified": 1797438010.1278844,
+      "line_count": 102,
+      "md5": "19b2103080a4647dfacef6d57bb3a65e",
+      "method_count": 5,
+      "size": 3965,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_context_kri",
+  "schema_version": 2
+}

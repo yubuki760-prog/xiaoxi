@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_emotional_arc_project_scoping.py": {
+      "class_count": 3,
+      "file_name": "tests/test_emotional_arc_project_scoping.py",
+      "last_modified": 1797507429.683812,
+      "line_count": 116,
+      "md5": "11b0c946941f8517237c6016682d1479",
+      "method_count": 10,
+      "size": 4438,
+      "version_tags": []
+    }
+  },
+  "group": "test_emotional_arc_project_scoping",
+  "schema_version": 2
+}

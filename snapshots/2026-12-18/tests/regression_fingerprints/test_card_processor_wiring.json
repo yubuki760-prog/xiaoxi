@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_card_processor_wiring.py": {
+      "class_count": 1,
+      "file_name": "tests/test_card_processor_wiring.py",
+      "last_modified": 1791751474.962343,
+      "line_count": 81,
+      "md5": "28729008efcd21b62b74ed97f5296c4b",
+      "method_count": 6,
+      "size": 3094,
+      "version_tags": []
+    }
+  },
+  "group": "test_card_processor_wiring",
+  "schema_version": 2
+}

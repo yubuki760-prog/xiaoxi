@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_traditional_response_resilience.py": {
+      "class_count": 3,
+      "file_name": "tests/test_outline_traditional_response_resilience.py",
+      "last_modified": 1797409680.7583244,
+      "line_count": 102,
+      "md5": "3796ce2f987106de86c992cdd0d98446",
+      "method_count": 12,
+      "size": 3056,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_traditional_response_resilience",
+  "schema_version": 2
+}

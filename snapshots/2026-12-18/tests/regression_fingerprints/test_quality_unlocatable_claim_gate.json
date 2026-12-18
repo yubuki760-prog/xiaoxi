@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_unlocatable_claim_gate.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_unlocatable_claim_gate.py",
+      "last_modified": 1797360667.3709326,
+      "line_count": 54,
+      "md5": "dc3957211fe78ee39e1925773e294843",
+      "method_count": 2,
+      "size": 2278,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_unlocatable_claim_gate",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_world_revelation_evidence.py": {
+      "class_count": 1,
+      "file_name": "tests/test_world_revelation_evidence.py",
+      "last_modified": 1796968024.2793913,
+      "line_count": 67,
+      "md5": "cdbfa954ab3fa85ae20446f5f3cdfd9f",
+      "method_count": 8,
+      "size": 2487,
+      "version_tags": []
+    }
+  },
+  "group": "test_world_revelation_evidence",
+  "schema_version": 2
+}

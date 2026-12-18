@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_integrity_fix_migration.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_integrity_fix_migration.py",
+      "last_modified": 1797507481.6322405,
+      "line_count": 125,
+      "md5": "f84964f80930212f02908ac3e5841cb9",
+      "method_count": 6,
+      "size": 5945,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_integrity_fix_migration",
+  "schema_version": 2
+}

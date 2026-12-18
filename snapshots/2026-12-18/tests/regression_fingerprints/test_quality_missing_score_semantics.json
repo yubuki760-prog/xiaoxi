@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_missing_score_semantics.py": {
+      "class_count": 5,
+      "file_name": "tests/test_quality_missing_score_semantics.py",
+      "last_modified": 1797135135.3897398,
+      "line_count": 192,
+      "md5": "191c2125750e19f16b60b311b4403e01",
+      "method_count": 23,
+      "size": 7040,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_missing_score_semantics",
+  "schema_version": 2
+}

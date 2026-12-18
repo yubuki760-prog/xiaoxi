@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_accepted_artifact_receipt_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_accepted_artifact_receipt_recovery.py",
+      "last_modified": 1797441464.5299156,
+      "line_count": 95,
+      "md5": "f9da9564ebc95e81de42cb84aca6be3e",
+      "method_count": 5,
+      "size": 3713,
+      "version_tags": []
+    }
+  },
+  "group": "test_accepted_artifact_receipt_recovery",
+  "schema_version": 2
+}

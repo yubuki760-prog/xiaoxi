@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task15_review_export.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task15_review_export.py",
+      "last_modified": 1796478775.3262608,
+      "line_count": 406,
+      "md5": "e7be38ec5753e3f2d45494602cc4725b",
+      "method_count": 25,
+      "size": 17317,
+      "version_tags": []
+    }
+  },
+  "group": "test_task15_review_export",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_narrative_layer_input_contract.py": {
+      "class_count": 3,
+      "file_name": "tests/test_narrative_layer_input_contract.py",
+      "last_modified": 1797327645.720389,
+      "line_count": 66,
+      "md5": "b18a1ccdc4eefbf6c318009ed5c4b162",
+      "method_count": 7,
+      "size": 1962,
+      "version_tags": []
+    }
+  },
+  "group": "test_narrative_layer_input_contract",
+  "schema_version": 2
+}

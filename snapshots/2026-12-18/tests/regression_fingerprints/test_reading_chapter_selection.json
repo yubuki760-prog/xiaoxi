@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_reading_chapter_selection.py": {
+      "class_count": 1,
+      "file_name": "tests/test_reading_chapter_selection.py",
+      "last_modified": 1797342792.5235498,
+      "line_count": 138,
+      "md5": "95eb05f7c5ebbfc24960c4325626f740",
+      "method_count": 11,
+      "size": 4667,
+      "version_tags": []
+    }
+  },
+  "group": "test_reading_chapter_selection",
+  "schema_version": 2
+}

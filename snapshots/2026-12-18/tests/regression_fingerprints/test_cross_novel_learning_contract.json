@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cross_novel_learning_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_cross_novel_learning_contract.py",
+      "last_modified": 1797278628.0396314,
+      "line_count": 62,
+      "md5": "d1bd981524b645ddbfdd4b817a632ef9",
+      "method_count": 5,
+      "size": 1908,
+      "version_tags": []
+    }
+  },
+  "group": "test_cross_novel_learning_contract",
+  "schema_version": 2
+}

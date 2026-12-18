@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_assurance_pipeline_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_assurance_pipeline_resilience.py",
+      "last_modified": 1797402920.0093913,
+      "line_count": 117,
+      "md5": "d63ef9c50b0c8a32d8f4d2c6a729f1c1",
+      "method_count": 7,
+      "size": 3627,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_assurance_pipeline_resilience",
+  "schema_version": 2
+}

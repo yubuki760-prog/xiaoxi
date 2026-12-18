@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_kline_price_validation.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_kline_price_validation.py",
+      "last_modified": 1797485285.2514744,
+      "line_count": 106,
+      "md5": "df2cf10b6e575f8b6d40b2e5b5374b71",
+      "method_count": 13,
+      "size": 4045,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_kline_price_validation",
+  "schema_version": 2
+}

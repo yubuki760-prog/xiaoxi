@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_integrity_numeric.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_integrity_numeric.py",
+      "last_modified": 1797239362.1748898,
+      "line_count": 44,
+      "md5": "4c39cc740d01536f29e11dd059e4a7cf",
+      "method_count": 6,
+      "size": 1312,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_integrity_numeric",
+  "schema_version": 2
+}

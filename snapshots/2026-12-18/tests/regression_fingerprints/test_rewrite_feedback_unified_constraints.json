@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_rewrite_feedback_unified_constraints.py": {
+      "class_count": 0,
+      "file_name": "tests/test_rewrite_feedback_unified_constraints.py",
+      "last_modified": 1797264944.072706,
+      "line_count": 54,
+      "md5": "9eed96030ea9f7a62d93ba279d6ff768",
+      "method_count": 4,
+      "size": 2033,
+      "version_tags": []
+    }
+  },
+  "group": "test_rewrite_feedback_unified_constraints",
+  "schema_version": 2
+}

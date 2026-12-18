@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_scene_architecture.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_scene_architecture.py",
+      "last_modified": 1797013856.422343,
+      "line_count": 47,
+      "md5": "b87c875466e80da2bbb7bc89acf9207e",
+      "method_count": 6,
+      "size": 1516,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_scene_architecture",
+  "schema_version": 2
+}

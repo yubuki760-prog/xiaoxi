@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_news_report_output_nonfinite.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_news_report_output_nonfinite.py",
+      "last_modified": 1797495762.6543725,
+      "line_count": 90,
+      "md5": "10eaef4c7dcdc096094a741790782723",
+      "method_count": 7,
+      "size": 2694,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_news_report_output_nonfinite",
+  "schema_version": 2
+}

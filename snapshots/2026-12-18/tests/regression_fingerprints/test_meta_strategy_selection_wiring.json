@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_meta_strategy_selection_wiring.py": {
+      "class_count": 0,
+      "file_name": "tests/test_meta_strategy_selection_wiring.py",
+      "last_modified": 1797569669.6086636,
+      "line_count": 119,
+      "md5": "69075328e346f9ef2d282ed01167c7ac",
+      "method_count": 6,
+      "size": 4807,
+      "version_tags": []
+    }
+  },
+  "group": "test_meta_strategy_selection_wiring",
+  "schema_version": 2
+}

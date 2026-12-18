@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_psm_legacy_field_preservation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_psm_legacy_field_preservation.py",
+      "last_modified": 1797163955.7040236,
+      "line_count": 55,
+      "md5": "7af45913120bb5aa042521e7cbbcd4fc",
+      "method_count": 3,
+      "size": 2126,
+      "version_tags": []
+    }
+  },
+  "group": "test_psm_legacy_field_preservation",
+  "schema_version": 2
+}

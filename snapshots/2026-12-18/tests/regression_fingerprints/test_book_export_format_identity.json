@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_export_format_identity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_export_format_identity.py",
+      "last_modified": 1797405577.0460734,
+      "line_count": 55,
+      "md5": "7c635095b6348c8db9c4b12f84482a51",
+      "method_count": 4,
+      "size": 2348,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_export_format_identity",
+  "schema_version": 2
+}

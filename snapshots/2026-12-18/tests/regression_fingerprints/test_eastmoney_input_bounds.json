@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_eastmoney_input_bounds.py": {
+      "class_count": 2,
+      "file_name": "tests/test_eastmoney_input_bounds.py",
+      "last_modified": 1797350158.063393,
+      "line_count": 46,
+      "md5": "eecfcc65d38a86aa11bb485a5b69b6f8",
+      "method_count": 7,
+      "size": 1379,
+      "version_tags": []
+    }
+  },
+  "group": "test_eastmoney_input_bounds",
+  "schema_version": 2
+}

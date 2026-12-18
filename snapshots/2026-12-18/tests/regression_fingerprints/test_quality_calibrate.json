@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_calibrate.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_calibrate.py",
+      "last_modified": 1796724278.6690645,
+      "line_count": 70,
+      "md5": "a7e2cdaded242b7ae95dc6d07fe22ff9",
+      "method_count": 5,
+      "size": 2631,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_calibrate",
+  "schema_version": 2
+}

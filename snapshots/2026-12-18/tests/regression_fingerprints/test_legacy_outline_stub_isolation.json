@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_outline_stub_isolation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_outline_stub_isolation.py",
+      "last_modified": 1797015427.6597958,
+      "line_count": 105,
+      "md5": "b371b675b0553d682553e9a0a1d92da3",
+      "method_count": 9,
+      "size": 4086,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_outline_stub_isolation",
+  "schema_version": 2
+}

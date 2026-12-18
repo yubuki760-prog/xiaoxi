@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_semantic_knowledge_research.py": {
+      "class_count": 0,
+      "file_name": "tests/test_semantic_knowledge_research.py",
+      "last_modified": 1796832259.6028278,
+      "line_count": 159,
+      "md5": "b8794f7e0e0ec97acce9583f4c1deb65",
+      "method_count": 7,
+      "size": 6597,
+      "version_tags": []
+    }
+  },
+  "group": "test_semantic_knowledge_research",
+  "schema_version": 2
+}

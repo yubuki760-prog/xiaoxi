@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_launcher_preflight_startup.py": {
+      "class_count": 5,
+      "file_name": "tests/test_launcher_preflight_startup.py",
+      "last_modified": 1797511635.263294,
+      "line_count": 221,
+      "md5": "93093d983639ea8fe47357b812940f5c",
+      "method_count": 21,
+      "size": 7660,
+      "version_tags": []
+    }
+  },
+  "group": "test_launcher_preflight_startup",
+  "schema_version": 2
+}

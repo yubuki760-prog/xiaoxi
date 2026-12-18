@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_wizard_authorization.py": {
+      "class_count": 2,
+      "file_name": "tests/test_legacy_wizard_authorization.py",
+      "last_modified": 1797052897.4928927,
+      "line_count": 131,
+      "md5": "12584f0f55082926620f68e41ed20839",
+      "method_count": 21,
+      "size": 3652,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_wizard_authorization",
+  "schema_version": 2
+}

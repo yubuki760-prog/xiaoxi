@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_supplement_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_supplement_contract.py",
+      "last_modified": 1796921820.2157807,
+      "line_count": 36,
+      "md5": "815198a8766b0fb013e4c4c9c30b9fb5",
+      "method_count": 2,
+      "size": 1322,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_supplement_contract",
+  "schema_version": 2
+}

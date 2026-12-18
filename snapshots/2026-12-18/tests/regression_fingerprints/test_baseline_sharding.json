@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_baseline_sharding.py": {
+      "class_count": 0,
+      "file_name": "tests/test_baseline_sharding.py",
+      "last_modified": 1797076033.1171055,
+      "line_count": 156,
+      "md5": "5f4b39ed3e2eb3b3c8817fc968249fa0",
+      "method_count": 10,
+      "size": 6514,
+      "version_tags": []
+    }
+  },
+  "group": "test_baseline_sharding",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_timeout_budget.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_timeout_budget.py",
+      "last_modified": 1797433077.9031222,
+      "line_count": 27,
+      "md5": "527de4a88d8c6602a44d67d3a2b56307",
+      "method_count": 2,
+      "size": 1001,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_timeout_budget",
+  "schema_version": 2
+}

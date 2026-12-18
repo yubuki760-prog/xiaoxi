@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_recovery_book_run_status_persistence.py": {
+      "class_count": 2,
+      "file_name": "tests/test_recovery_book_run_status_persistence.py",
+      "last_modified": 1797137619.6345732,
+      "line_count": 84,
+      "md5": "2f152b4e6f81c71e86442886e6b07996",
+      "method_count": 6,
+      "size": 3092,
+      "version_tags": []
+    }
+  },
+  "group": "test_recovery_book_run_status_persistence",
+  "schema_version": 2
+}

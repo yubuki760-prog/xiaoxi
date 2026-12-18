@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_plan_title_writeback.py": {
+      "class_count": 1,
+      "file_name": "tests/test_project_plan_title_writeback.py",
+      "last_modified": 1796239107.4823034,
+      "line_count": 98,
+      "md5": "bec9c5de3339672199a594d26fafe125",
+      "method_count": 7,
+      "size": 4086,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_plan_title_writeback",
+  "schema_version": 2
+}

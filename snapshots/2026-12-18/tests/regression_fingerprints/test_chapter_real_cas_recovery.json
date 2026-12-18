@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_real_cas_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_real_cas_recovery.py",
+      "last_modified": 1797343723.0848699,
+      "line_count": 239,
+      "md5": "2c6429761b6fd3c182f01684600d4e66",
+      "method_count": 8,
+      "size": 9432,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_real_cas_recovery",
+  "schema_version": 2
+}

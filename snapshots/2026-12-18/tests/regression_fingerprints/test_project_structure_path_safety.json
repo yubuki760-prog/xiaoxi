@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_structure_path_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_project_structure_path_safety.py",
+      "last_modified": 1797398600.7411566,
+      "line_count": 35,
+      "md5": "21de60cc71455e4c5ede771d9a4d7183",
+      "method_count": 4,
+      "size": 1128,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_structure_path_safety",
+  "schema_version": 2
+}

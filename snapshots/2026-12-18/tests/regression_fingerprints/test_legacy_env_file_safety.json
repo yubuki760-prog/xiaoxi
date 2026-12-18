@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_env_file_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_env_file_safety.py",
+      "last_modified": 1796966849.960352,
+      "line_count": 110,
+      "md5": "4aff898cec450c38514ab9ed38c73106",
+      "method_count": 8,
+      "size": 3772,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_env_file_safety",
+  "schema_version": 2
+}

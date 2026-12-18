@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_evolution_coordinator_history.py": {
+      "class_count": 0,
+      "file_name": "tests/test_evolution_coordinator_history.py",
+      "last_modified": 1797406139.9508264,
+      "line_count": 63,
+      "md5": "8eea47d9a99538c0a9e2562fcb245616",
+      "method_count": 5,
+      "size": 1945,
+      "version_tags": []
+    }
+  },
+  "group": "test_evolution_coordinator_history",
+  "schema_version": 2
+}

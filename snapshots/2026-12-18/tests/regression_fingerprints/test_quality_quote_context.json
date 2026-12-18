@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_quote_context.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_quote_context.py",
+      "last_modified": 1797356700.692118,
+      "line_count": 22,
+      "md5": "8ad849d777c0195a6c09cbbfa21dd51e",
+      "method_count": 2,
+      "size": 939,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_quote_context",
+  "schema_version": 2
+}

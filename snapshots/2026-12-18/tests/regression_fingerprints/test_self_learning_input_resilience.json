@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_learning_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_self_learning_input_resilience.py",
+      "last_modified": 1797421455.576413,
+      "line_count": 73,
+      "md5": "2d56537e51f5632ef73a8e06a399ffe7",
+      "method_count": 6,
+      "size": 3233,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_learning_input_resilience",
+  "schema_version": 2
+}

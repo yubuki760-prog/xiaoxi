@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "33-group-33",
+  "name": "大纲增量修订契约",
+  "purpose": "守住大纲修订的增量语义：只改目标章节/主干，非目标章节逐字保留，失败绝不覆盖原大纲。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_outline_incremental_revision.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

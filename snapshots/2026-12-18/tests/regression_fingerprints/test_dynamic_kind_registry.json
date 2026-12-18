@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_dynamic_kind_registry.py": {
+      "class_count": 4,
+      "file_name": "tests/test_dynamic_kind_registry.py",
+      "last_modified": 1796292440.1516843,
+      "line_count": 107,
+      "md5": "8eb438f4ef55baca5c0df3b33d02d4ed",
+      "method_count": 11,
+      "size": 5020,
+      "version_tags": []
+    }
+  },
+  "group": "test_dynamic_kind_registry",
+  "schema_version": 2
+}

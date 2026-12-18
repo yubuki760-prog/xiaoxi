@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_project_failed_candidate_records.py": {
+      "class_count": 1,
+      "file_name": "tests/test_project_failed_candidate_records.py",
+      "last_modified": 1797346679.4917333,
+      "line_count": 53,
+      "md5": "ee119339155fcfb8860ae436ea5f2ffd",
+      "method_count": 3,
+      "size": 2290,
+      "version_tags": []
+    }
+  },
+  "group": "test_project_failed_candidate_records",
+  "schema_version": 2
+}

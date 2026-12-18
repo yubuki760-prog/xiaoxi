@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_version_autofix_return.py": {
+      "class_count": 1,
+      "file_name": "tests/test_version_autofix_return.py",
+      "last_modified": 1796628542.8776908,
+      "line_count": 44,
+      "md5": "038c8dc0da8bc5e5ec747483340d8916",
+      "method_count": 4,
+      "size": 1503,
+      "version_tags": []
+    }
+  },
+  "group": "test_version_autofix_return",
+  "schema_version": 2
+}

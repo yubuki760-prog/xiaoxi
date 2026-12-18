@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_intent_params_integrity.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_intent_params_integrity.py",
+      "last_modified": 1797442768.13637,
+      "line_count": 114,
+      "md5": "7d185dbf8d2b4ce655233f8fc2a7756d",
+      "method_count": 11,
+      "size": 4145,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_intent_params_integrity",
+  "schema_version": 2
+}

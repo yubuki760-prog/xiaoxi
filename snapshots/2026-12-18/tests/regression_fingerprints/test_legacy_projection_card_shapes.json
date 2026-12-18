@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_projection_card_shapes.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_projection_card_shapes.py",
+      "last_modified": 1797007723.036085,
+      "line_count": 25,
+      "md5": "5d184a50583b2943c4cfdff4d73e7f4a",
+      "method_count": 2,
+      "size": 792,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_projection_card_shapes",
+  "schema_version": 2
+}

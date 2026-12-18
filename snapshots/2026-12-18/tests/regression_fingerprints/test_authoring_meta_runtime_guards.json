@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_authoring_meta_runtime_guards.py": {
+      "class_count": 7,
+      "file_name": "tests/test_authoring_meta_runtime_guards.py",
+      "last_modified": 1796979584.1026294,
+      "line_count": 222,
+      "md5": "921e6f725a08c8c65dd7e452b3c36440",
+      "method_count": 20,
+      "size": 9474,
+      "version_tags": []
+    }
+  },
+  "group": "test_authoring_meta_runtime_guards",
+  "schema_version": 2
+}

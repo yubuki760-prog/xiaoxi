@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_configurable_genre_path.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_configurable_genre_path.py",
+      "last_modified": 1796993802.1494143,
+      "line_count": 42,
+      "md5": "15e5d617a873996ff9aa5b1be4fdc472",
+      "method_count": 3,
+      "size": 1526,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_configurable_genre_path",
+  "schema_version": 2
+}

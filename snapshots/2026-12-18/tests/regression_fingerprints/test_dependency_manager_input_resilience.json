@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_dependency_manager_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_dependency_manager_input_resilience.py",
+      "last_modified": 1797490575.80824,
+      "line_count": 121,
+      "md5": "1dbf492b1f976092049698485aa44765",
+      "method_count": 9,
+      "size": 4716,
+      "version_tags": []
+    }
+  },
+  "group": "test_dependency_manager_input_resilience",
+  "schema_version": 2
+}

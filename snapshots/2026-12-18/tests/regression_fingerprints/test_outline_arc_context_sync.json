@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_arc_context_sync.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_arc_context_sync.py",
+      "last_modified": 1797434571.3923683,
+      "line_count": 49,
+      "md5": "5ed28d6399709a34bb786c1b223f4b1a",
+      "method_count": 2,
+      "size": 2057,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_arc_context_sync",
+  "schema_version": 2
+}

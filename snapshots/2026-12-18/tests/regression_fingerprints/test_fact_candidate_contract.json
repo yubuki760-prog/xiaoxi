@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_fact_candidate_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_fact_candidate_contract.py",
+      "last_modified": 1796921818.4205494,
+      "line_count": 13,
+      "md5": "93f097f0fd4b1ec3acde82b5f1a528c9",
+      "method_count": 1,
+      "size": 588,
+      "version_tags": []
+    }
+  },
+  "group": "test_fact_candidate_contract",
+  "schema_version": 2
+}

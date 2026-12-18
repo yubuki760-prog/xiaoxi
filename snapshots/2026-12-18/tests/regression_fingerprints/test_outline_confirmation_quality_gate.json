@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_confirmation_quality_gate.py": {
+      "class_count": 2,
+      "file_name": "tests/test_outline_confirmation_quality_gate.py",
+      "last_modified": 1796812808.2748268,
+      "line_count": 183,
+      "md5": "8018a096343940fe36b7c2670952e6c9",
+      "method_count": 16,
+      "size": 6758,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_confirmation_quality_gate",
+  "schema_version": 2
+}

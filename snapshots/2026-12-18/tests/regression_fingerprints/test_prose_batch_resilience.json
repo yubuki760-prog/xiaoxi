@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_batch_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_batch_resilience.py",
+      "last_modified": 1797339065.883703,
+      "line_count": 119,
+      "md5": "77891c930d418c5f0bf11243c7069146",
+      "method_count": 4,
+      "size": 4981,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_batch_resilience",
+  "schema_version": 2
+}

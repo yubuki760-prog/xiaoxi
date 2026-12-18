@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_p01b_none_guard.py": {
+      "class_count": 4,
+      "file_name": "tests/test_p01b_none_guard.py",
+      "last_modified": 1796403364.8748732,
+      "line_count": 100,
+      "md5": "094afc82738c255f9e1184ac5551d751",
+      "method_count": 12,
+      "size": 3558,
+      "version_tags": []
+    }
+  },
+  "group": "test_p01b_none_guard",
+  "schema_version": 2
+}

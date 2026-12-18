@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_accepted_chapter_replay_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_accepted_chapter_replay_guard.py",
+      "last_modified": 1797400479.1523268,
+      "line_count": 53,
+      "md5": "4fa24336ebf1fd11f6ce8ecda45f0813",
+      "method_count": 2,
+      "size": 2783,
+      "version_tags": []
+    }
+  },
+  "group": "test_accepted_chapter_replay_guard",
+  "schema_version": 2
+}

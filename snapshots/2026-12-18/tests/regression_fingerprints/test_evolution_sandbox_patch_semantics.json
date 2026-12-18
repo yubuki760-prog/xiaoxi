@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_evolution_sandbox_patch_semantics.py": {
+      "class_count": 0,
+      "file_name": "tests/test_evolution_sandbox_patch_semantics.py",
+      "last_modified": 1797274776.2352366,
+      "line_count": 76,
+      "md5": "0d49d3689f4bdbd373cb571aa5ac6470",
+      "method_count": 3,
+      "size": 2646,
+      "version_tags": []
+    }
+  },
+  "group": "test_evolution_sandbox_patch_semantics",
+  "schema_version": 2
+}

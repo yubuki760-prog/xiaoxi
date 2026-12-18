@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_generate_chapter_result_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_generate_chapter_result_contract.py",
+      "last_modified": 1791751475.076997,
+      "line_count": 99,
+      "md5": "c451a3053b43141f6a9cd42f3897212d",
+      "method_count": 6,
+      "size": 5133,
+      "version_tags": []
+    }
+  },
+  "group": "test_generate_chapter_result_contract",
+  "schema_version": 2
+}

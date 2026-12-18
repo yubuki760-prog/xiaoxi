@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_techniques_import.py": {
+      "class_count": 6,
+      "file_name": "tests/test_writing_techniques_import.py",
+      "last_modified": 1796308123.201124,
+      "line_count": 177,
+      "md5": "5210a7b1284f4e098441969cc7427f3c",
+      "method_count": 14,
+      "size": 8162,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_techniques_import",
+  "schema_version": 2
+}

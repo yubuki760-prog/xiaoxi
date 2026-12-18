@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadow_sync_persistence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_foreshadow_sync_persistence.py",
+      "last_modified": 1797313009.3561225,
+      "line_count": 58,
+      "md5": "4c6880f67504a15ee4d4aee6d476280a",
+      "method_count": 3,
+      "size": 2326,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadow_sync_persistence",
+  "schema_version": 2
+}

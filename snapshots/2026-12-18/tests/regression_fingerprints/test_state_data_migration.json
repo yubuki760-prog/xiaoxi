@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_state_data_migration.py": {
+      "class_count": 0,
+      "file_name": "tests/test_state_data_migration.py",
+      "last_modified": 1797507822.8549857,
+      "line_count": 486,
+      "md5": "9f6b0b3ddb936d4e36fdc56ed4904c9d",
+      "method_count": 26,
+      "size": 18454,
+      "version_tags": []
+    }
+  },
+  "group": "test_state_data_migration",
+  "schema_version": 2
+}

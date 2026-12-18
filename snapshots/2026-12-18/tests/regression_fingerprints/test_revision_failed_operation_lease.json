@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_revision_failed_operation_lease.py": {
+      "class_count": 0,
+      "file_name": "tests/test_revision_failed_operation_lease.py",
+      "last_modified": 1797325090.6234138,
+      "line_count": 157,
+      "md5": "f22e9a8e04ed6d5396a18cf37c93bcb8",
+      "method_count": 7,
+      "size": 5708,
+      "version_tags": []
+    }
+  },
+  "group": "test_revision_failed_operation_lease",
+  "schema_version": 2
+}

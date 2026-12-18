@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task7_dimension_registry.py": {
+      "class_count": 0,
+      "file_name": "tests/test_task7_dimension_registry.py",
+      "last_modified": 1796579944.594608,
+      "line_count": 88,
+      "md5": "1eb2f87d5cfc41565146d379a640b1b1",
+      "method_count": 6,
+      "size": 3445,
+      "version_tags": []
+    }
+  },
+  "group": "test_task7_dimension_registry",
+  "schema_version": 2
+}

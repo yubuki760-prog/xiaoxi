@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_extreme_executor_paths.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_extreme_executor_paths.py",
+      "last_modified": 1796916623.5136664,
+      "line_count": 51,
+      "md5": "34509659daa603cb30f00c597c841b6d",
+      "method_count": 3,
+      "size": 1541,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_extreme_executor_paths",
+  "schema_version": 2
+}

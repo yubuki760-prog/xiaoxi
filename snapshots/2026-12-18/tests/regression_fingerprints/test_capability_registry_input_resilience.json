@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_capability_registry_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_capability_registry_input_resilience.py",
+      "last_modified": 1797488833.567307,
+      "line_count": 156,
+      "md5": "c747ba9c6476b6900965a57b770ac50d",
+      "method_count": 15,
+      "size": 5406,
+      "version_tags": []
+    }
+  },
+  "group": "test_capability_registry_input_resilience",
+  "schema_version": 2
+}

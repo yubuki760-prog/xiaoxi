@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_next_chapter_boundary.py": {
+      "class_count": 0,
+      "file_name": "tests/test_arc_next_chapter_boundary.py",
+      "last_modified": 1797421120.4110436,
+      "line_count": 84,
+      "md5": "4498e0ac50214a64ebeabe8817bd4c5b",
+      "method_count": 6,
+      "size": 3393,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_next_chapter_boundary",
+  "schema_version": 2
+}

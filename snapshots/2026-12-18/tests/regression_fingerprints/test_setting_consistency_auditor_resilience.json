@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_consistency_auditor_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_consistency_auditor_resilience.py",
+      "last_modified": 1797411932.1937597,
+      "line_count": 84,
+      "md5": "d2c3195e27b0cb788f9615fe58e3bdef",
+      "method_count": 7,
+      "size": 2498,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_consistency_auditor_resilience",
+  "schema_version": 2
+}

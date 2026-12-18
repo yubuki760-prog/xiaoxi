@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_candidate_input_errors.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_candidate_input_errors.py",
+      "last_modified": 1797351472.6968462,
+      "line_count": 35,
+      "md5": "acd2ba7e6c2f5c5b4e9fefc199e9bfd9",
+      "method_count": 3,
+      "size": 1177,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_candidate_input_errors",
+  "schema_version": 2
+}

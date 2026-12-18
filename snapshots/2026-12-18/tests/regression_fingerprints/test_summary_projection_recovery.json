@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_summary_projection_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_summary_projection_recovery.py",
+      "last_modified": 1797162478.897352,
+      "line_count": 87,
+      "md5": "a77565dce06da190f4a60e16b3d4361f",
+      "method_count": 6,
+      "size": 3984,
+      "version_tags": []
+    }
+  },
+  "group": "test_summary_projection_recovery",
+  "schema_version": 2
+}

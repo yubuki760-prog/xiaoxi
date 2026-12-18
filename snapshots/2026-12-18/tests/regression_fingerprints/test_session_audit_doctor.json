@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_session_audit_doctor.py": {
+      "class_count": 1,
+      "file_name": "tests/test_session_audit_doctor.py",
+      "last_modified": 1797073886.6459627,
+      "line_count": 51,
+      "md5": "1de504f0cd836603da42556a0dfd6c93",
+      "method_count": 5,
+      "size": 1547,
+      "version_tags": []
+    }
+  },
+  "group": "test_session_audit_doctor",
+  "schema_version": 2
+}

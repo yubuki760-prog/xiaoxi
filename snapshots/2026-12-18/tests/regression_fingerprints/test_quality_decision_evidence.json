@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_decision_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_decision_evidence.py",
+      "last_modified": 1797534423.7764244,
+      "line_count": 102,
+      "md5": "299da8b286be121a0730452cbd04bbaa",
+      "method_count": 5,
+      "size": 4433,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_decision_evidence",
+  "schema_version": 2
+}

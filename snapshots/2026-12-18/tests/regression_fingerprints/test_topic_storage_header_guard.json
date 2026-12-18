@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_topic_storage_header_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_topic_storage_header_guard.py",
+      "last_modified": 1797136471.7544892,
+      "line_count": 36,
+      "md5": "4f881714b6188ae45132f38638140589",
+      "method_count": 2,
+      "size": 1456,
+      "version_tags": []
+    }
+  },
+  "group": "test_topic_storage_header_guard",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_freeform_task_identity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_freeform_task_identity.py",
+      "last_modified": 1797000653.1001277,
+      "line_count": 97,
+      "md5": "fce6f216a4c15f489d58d36f2f66fc31",
+      "method_count": 5,
+      "size": 3140,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_freeform_task_identity",
+  "schema_version": 2
+}

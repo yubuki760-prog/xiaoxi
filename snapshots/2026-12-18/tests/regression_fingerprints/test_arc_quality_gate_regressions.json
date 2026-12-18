@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_quality_gate_regressions.py": {
+      "class_count": 4,
+      "file_name": "tests/test_arc_quality_gate_regressions.py",
+      "last_modified": 1797005266.216818,
+      "line_count": 154,
+      "md5": "a93b714fd6dff69c3cfa6e0f678ec230",
+      "method_count": 14,
+      "size": 6216,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_quality_gate_regressions",
+  "schema_version": 2
+}

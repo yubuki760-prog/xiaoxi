@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_pipeline_migration.py": {
+      "class_count": 1,
+      "file_name": "tests/test_pipeline_migration.py",
+      "last_modified": 1796291434.5205264,
+      "line_count": 63,
+      "md5": "c24b652ae5bb7447847ca595af9193a7",
+      "method_count": 5,
+      "size": 2839,
+      "version_tags": []
+    }
+  },
+  "group": "test_pipeline_migration",
+  "schema_version": 2
+}

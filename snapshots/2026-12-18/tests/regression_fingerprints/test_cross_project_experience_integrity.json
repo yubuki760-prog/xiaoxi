@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cross_project_experience_integrity.py": {
+      "class_count": 2,
+      "file_name": "tests/test_cross_project_experience_integrity.py",
+      "last_modified": 1797144180.5106962,
+      "line_count": 121,
+      "md5": "774e54ee84bc4be671e0c24bfa432ef8",
+      "method_count": 12,
+      "size": 4132,
+      "version_tags": []
+    }
+  },
+  "group": "test_cross_project_experience_integrity",
+  "schema_version": 2
+}

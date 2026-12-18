@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_programming_knowledge_plugin_contract.py": {
+      "class_count": 3,
+      "file_name": "tests/test_programming_knowledge_plugin_contract.py",
+      "last_modified": 1796737290.5738106,
+      "line_count": 75,
+      "md5": "9a98a7814d230407d7a717acde6cacde",
+      "method_count": 7,
+      "size": 2621,
+      "version_tags": []
+    }
+  },
+  "group": "test_programming_knowledge_plugin_contract",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_rewrite_intent_scope.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_rewrite_intent_scope.py",
+      "last_modified": 1797487475.8008833,
+      "line_count": 79,
+      "md5": "291466973cd0273187dcb08b57d297b9",
+      "method_count": 8,
+      "size": 2771,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_rewrite_intent_scope",
+  "schema_version": 2
+}

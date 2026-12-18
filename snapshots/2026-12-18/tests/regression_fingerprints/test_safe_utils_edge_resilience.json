@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_safe_utils_edge_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_safe_utils_edge_resilience.py",
+      "last_modified": 1797490982.8107278,
+      "line_count": 115,
+      "md5": "76e5a9a3c194804d37af2df5992b8485",
+      "method_count": 9,
+      "size": 3318,
+      "version_tags": []
+    }
+  },
+  "group": "test_safe_utils_edge_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "02-gui-7-a-b",
+  "name": "GUI 生成控制按钮回归（批7 缺陷A/B）",
+  "purpose": "GUI 缺陷A/B 红转绿回归：功能面板无 rule_listbox 不崩（误置 _load_rule_listbox 移正人格弹窗）+ 嵌套 ctrl_frame 按钮态发现链路（_init_button_refs 深度递归）",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_gui_generation_controls.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

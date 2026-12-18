@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_data_quality_empty.py": {
+      "class_count": 0,
+      "file_name": "tests/test_stock_data_quality_empty.py",
+      "last_modified": 1797494391.7957194,
+      "line_count": 177,
+      "md5": "4ec77b0ea8d04ec9d98568ac0c988747",
+      "method_count": 11,
+      "size": 6032,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_data_quality_empty",
+  "schema_version": 2
+}

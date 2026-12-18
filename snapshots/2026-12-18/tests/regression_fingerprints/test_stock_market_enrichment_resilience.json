@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_market_enrichment_resilience.py": {
+      "class_count": 2,
+      "file_name": "tests/test_stock_market_enrichment_resilience.py",
+      "last_modified": 1797445549.4789426,
+      "line_count": 154,
+      "md5": "89dca1585adf55278e0207006e7c9042",
+      "method_count": 18,
+      "size": 5446,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_market_enrichment_resilience",
+  "schema_version": 2
+}

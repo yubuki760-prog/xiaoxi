@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_type_tool_runners.py": {
+      "class_count": 1,
+      "file_name": "tests/test_quality_type_tool_runners.py",
+      "last_modified": 1797077878.7486885,
+      "line_count": 75,
+      "md5": "51138223b100ef068b805da4f71bd9ec",
+      "method_count": 14,
+      "size": 2212,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_type_tool_runners",
+  "schema_version": 2
+}

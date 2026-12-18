@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_atomic_results.py": {
+      "class_count": 0,
+      "file_name": "tests/test_outline_atomic_results.py",
+      "last_modified": 1797436656.8725812,
+      "line_count": 69,
+      "md5": "cf68db3345a982d6e9947fe17d545d9a",
+      "method_count": 5,
+      "size": 3389,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_atomic_results",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_fact_extraction_prompt_includes_content.py": {
+      "class_count": 1,
+      "file_name": "tests/test_fact_extraction_prompt_includes_content.py",
+      "last_modified": 1797166054.8565233,
+      "line_count": 41,
+      "md5": "8c531ba724ef058ac21d192325bd0f94",
+      "method_count": 4,
+      "size": 1474,
+      "version_tags": []
+    }
+  },
+  "group": "test_fact_extraction_prompt_includes_content",
+  "schema_version": 2
+}

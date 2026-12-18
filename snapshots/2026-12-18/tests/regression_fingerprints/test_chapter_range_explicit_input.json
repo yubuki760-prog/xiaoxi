@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_range_explicit_input.py": {
+      "class_count": 1,
+      "file_name": "tests/test_chapter_range_explicit_input.py",
+      "last_modified": 1797482370.4867604,
+      "line_count": 146,
+      "md5": "c92e3e25c5619fcf24a766c9f2e88108",
+      "method_count": 18,
+      "size": 5005,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_range_explicit_input",
+  "schema_version": 2
+}

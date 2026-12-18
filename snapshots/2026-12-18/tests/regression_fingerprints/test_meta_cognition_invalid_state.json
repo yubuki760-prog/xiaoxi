@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_meta_cognition_invalid_state.py": {
+      "class_count": 0,
+      "file_name": "tests/test_meta_cognition_invalid_state.py",
+      "last_modified": 1797342509.2886038,
+      "line_count": 41,
+      "md5": "fd28947696bb5f603c57e06cf180f4cc",
+      "method_count": 2,
+      "size": 1420,
+      "version_tags": []
+    }
+  },
+  "group": "test_meta_cognition_invalid_state",
+  "schema_version": 2
+}

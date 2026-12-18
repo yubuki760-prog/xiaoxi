@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_rewrite_feedback_priority.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_rewrite_feedback_priority.py",
+      "last_modified": 1797264891.059972,
+      "line_count": 80,
+      "md5": "b1a2b5856c52e329cf299095e317d536",
+      "method_count": 5,
+      "size": 3296,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_rewrite_feedback_priority",
+  "schema_version": 2
+}

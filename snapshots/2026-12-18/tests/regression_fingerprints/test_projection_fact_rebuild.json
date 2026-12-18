@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_projection_fact_rebuild.py": {
+      "class_count": 0,
+      "file_name": "tests/test_projection_fact_rebuild.py",
+      "last_modified": 1797088298.2220201,
+      "line_count": 178,
+      "md5": "2daf45c5e78364947706dae94d466457",
+      "method_count": 8,
+      "size": 7385,
+      "version_tags": []
+    }
+  },
+  "group": "test_projection_fact_rebuild",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_opening_director_note_redflags.py": {
+      "class_count": 0,
+      "file_name": "tests/test_opening_director_note_redflags.py",
+      "last_modified": 1797070190.858862,
+      "line_count": 27,
+      "md5": "0ff79584a725e024f1f53ba6dd9d93c9",
+      "method_count": 1,
+      "size": 1747,
+      "version_tags": []
+    }
+  },
+  "group": "test_opening_director_note_redflags",
+  "schema_version": 2
+}

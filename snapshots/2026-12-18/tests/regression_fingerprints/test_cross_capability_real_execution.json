@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_cross_capability_real_execution.py": {
+      "class_count": 4,
+      "file_name": "tests/test_cross_capability_real_execution.py",
+      "last_modified": 1797574657.8892694,
+      "line_count": 152,
+      "md5": "f975f04662b8fc5b2b378fdd94e9b55c",
+      "method_count": 12,
+      "size": 7163,
+      "version_tags": []
+    }
+  },
+  "group": "test_cross_capability_real_execution",
+  "schema_version": 2
+}

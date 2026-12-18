@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_vector_chapter_boundary.py": {
+      "class_count": 1,
+      "file_name": "tests/test_vector_chapter_boundary.py",
+      "last_modified": 1797415973.4150097,
+      "line_count": 63,
+      "md5": "ae63111d3023ae9c6be5efc444bdf8f1",
+      "method_count": 5,
+      "size": 2268,
+      "version_tags": []
+    }
+  },
+  "group": "test_vector_chapter_boundary",
+  "schema_version": 2
+}

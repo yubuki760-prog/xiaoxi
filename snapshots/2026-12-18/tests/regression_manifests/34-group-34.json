@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "34-group-34",
+  "name": "网文技法知识库导入与注入契约",
+  "purpose": "守住技法知识库 45 条导入保真（整段注入文案/幂等/映射）+ 写作常识注入通道不截断 + 题材豁免经匹配度生效 + 禁硬命令红线。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_writing_techniques_import.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_progress_missing_task_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_progress_missing_task_recovery.py",
+      "last_modified": 1797258810.4283643,
+      "line_count": 56,
+      "md5": "55fd1d2ce6061c6ec16ec8c743850fd9",
+      "method_count": 3,
+      "size": 2218,
+      "version_tags": []
+    }
+  },
+  "group": "test_progress_missing_task_recovery",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadowing_analysis_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_foreshadowing_analysis_input_resilience.py",
+      "last_modified": 1797414314.9301603,
+      "line_count": 59,
+      "md5": "f97ca68f8d5103bb736c27ac21181e08",
+      "method_count": 7,
+      "size": 1755,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadowing_analysis_input_resilience",
+  "schema_version": 2
+}

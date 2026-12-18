@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_volume_summary_fallback.py": {
+      "class_count": 0,
+      "file_name": "tests/test_volume_summary_fallback.py",
+      "last_modified": 1796990330.4557295,
+      "line_count": 46,
+      "md5": "e29abfac953de201d422ee39ba3bb282",
+      "method_count": 2,
+      "size": 1842,
+      "version_tags": []
+    }
+  },
+  "group": "test_volume_summary_fallback",
+  "schema_version": 2
+}

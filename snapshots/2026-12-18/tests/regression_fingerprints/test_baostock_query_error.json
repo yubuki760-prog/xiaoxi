@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_baostock_query_error.py": {
+      "class_count": 2,
+      "file_name": "tests/test_baostock_query_error.py",
+      "last_modified": 1797330526.7168813,
+      "line_count": 50,
+      "md5": "bd61b0c660babd4fb688184d6e110879",
+      "method_count": 8,
+      "size": 1296,
+      "version_tags": []
+    }
+  },
+  "group": "test_baostock_query_error",
+  "schema_version": 2
+}

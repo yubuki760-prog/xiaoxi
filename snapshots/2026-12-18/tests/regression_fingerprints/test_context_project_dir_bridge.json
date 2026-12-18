@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_context_project_dir_bridge.py": {
+      "class_count": 0,
+      "file_name": "tests/test_context_project_dir_bridge.py",
+      "last_modified": 1797062546.394522,
+      "line_count": 44,
+      "md5": "b78fdd0ea36bcfb4b3c42a1dc113d040",
+      "method_count": 2,
+      "size": 1661,
+      "version_tags": []
+    }
+  },
+  "group": "test_context_project_dir_bridge",
+  "schema_version": 2
+}

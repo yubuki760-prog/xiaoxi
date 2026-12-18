@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_beat_remaining_count_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_beat_remaining_count_contract.py",
+      "last_modified": 1796622155.8555772,
+      "line_count": 50,
+      "md5": "fbd7895d54a07a7bcecb991d8918bc60",
+      "method_count": 2,
+      "size": 1638,
+      "version_tags": []
+    }
+  },
+  "group": "test_beat_remaining_count_contract",
+  "schema_version": 2
+}

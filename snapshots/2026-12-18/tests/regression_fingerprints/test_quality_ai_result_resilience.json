@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_ai_result_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_quality_ai_result_resilience.py",
+      "last_modified": 1797413448.435065,
+      "line_count": 72,
+      "md5": "e7415a44ed536762e3454959f9aa6dd6",
+      "method_count": 8,
+      "size": 1955,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_ai_result_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_project_path_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_project_path_safety.py",
+      "last_modified": 1796991157.6158884,
+      "line_count": 53,
+      "md5": "d6d304061d039a5ce38b1a07dba9f7db",
+      "method_count": 6,
+      "size": 1755,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_project_path_safety",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_carpet_code_scan.py": {
+      "class_count": 0,
+      "file_name": "tests/test_carpet_code_scan.py",
+      "last_modified": 1797066811.7713785,
+      "line_count": 55,
+      "md5": "aecdfe62f46be693ba6fbb4ec57faba8",
+      "method_count": 4,
+      "size": 2035,
+      "version_tags": []
+    }
+  },
+  "group": "test_carpet_code_scan",
+  "schema_version": 2
+}

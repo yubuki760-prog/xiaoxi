@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_setting_identity_archive_persistence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_setting_identity_archive_persistence.py",
+      "last_modified": 1797516930.8380072,
+      "line_count": 162,
+      "md5": "95af7cf6fce3a884a40eec35fd4acfe4",
+      "method_count": 7,
+      "size": 7329,
+      "version_tags": []
+    }
+  },
+  "group": "test_setting_identity_archive_persistence",
+  "schema_version": 2
+}

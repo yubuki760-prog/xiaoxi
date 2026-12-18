@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_writing_quality_tracker.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_writing_quality_tracker.py",
+      "last_modified": 1797507508.4398794,
+      "line_count": 63,
+      "md5": "a9cd31e55e0d3840d61dc9c896ac0b39",
+      "method_count": 4,
+      "size": 2345,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_writing_quality_tracker",
+  "schema_version": 2
+}

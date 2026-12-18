@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_preference_corrupt_rows.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_preference_corrupt_rows.py",
+      "last_modified": 1797324904.8132663,
+      "line_count": 75,
+      "md5": "e02b952a47d37f1eb0c0531a7266edb8",
+      "method_count": 6,
+      "size": 2519,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_preference_corrupt_rows",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_long_form_state_audit.py": {
+      "class_count": 1,
+      "file_name": "tests/test_long_form_state_audit.py",
+      "last_modified": 1796563942.6879723,
+      "line_count": 224,
+      "md5": "f9b8cc79e57936258edd861a9b7d0ae1",
+      "method_count": 12,
+      "size": 9114,
+      "version_tags": []
+    }
+  },
+  "group": "test_long_form_state_audit",
+  "schema_version": 2
+}

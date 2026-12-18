@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_recovery_plan_selector.py": {
+      "class_count": 0,
+      "file_name": "tests/test_recovery_plan_selector.py",
+      "last_modified": 1797068582.7294848,
+      "line_count": 40,
+      "md5": "eabef43b10aca70b4e2391f574a8952d",
+      "method_count": 3,
+      "size": 1233,
+      "version_tags": []
+    }
+  },
+  "group": "test_recovery_plan_selector",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_constraint_packet_edges.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_constraint_packet_edges.py",
+      "last_modified": 1797507366.3462377,
+      "line_count": 109,
+      "md5": "2d86fed3a703e139c9e27a1dbb7412bb",
+      "method_count": 8,
+      "size": 3830,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_constraint_packet_edges",
+  "schema_version": 2
+}

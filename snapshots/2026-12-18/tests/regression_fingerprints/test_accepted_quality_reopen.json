@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_accepted_quality_reopen.py": {
+      "class_count": 0,
+      "file_name": "tests/test_accepted_quality_reopen.py",
+      "last_modified": 1797346960.8008084,
+      "line_count": 105,
+      "md5": "55a2244f6e88a4e5fefca32162f7ae20",
+      "method_count": 4,
+      "size": 4354,
+      "version_tags": []
+    }
+  },
+  "group": "test_accepted_quality_reopen",
+  "schema_version": 2
+}

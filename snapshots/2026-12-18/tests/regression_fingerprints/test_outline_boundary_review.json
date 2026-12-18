@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_boundary_review.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_boundary_review.py",
+      "last_modified": 1797516786.4761856,
+      "line_count": 187,
+      "md5": "5c78b9e28cad5f2e1a632484107944b9",
+      "method_count": 14,
+      "size": 7981,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_boundary_review",
+  "schema_version": 2
+}

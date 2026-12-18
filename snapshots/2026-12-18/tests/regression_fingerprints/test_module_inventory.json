@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_module_inventory.py": {
+      "class_count": 0,
+      "file_name": "tests/test_module_inventory.py",
+      "last_modified": 1796376780.107714,
+      "line_count": 131,
+      "md5": "6852a44d4f173cec5a6892b98ec6c3cb",
+      "method_count": 8,
+      "size": 5080,
+      "version_tags": []
+    }
+  },
+  "group": "test_module_inventory",
+  "schema_version": 2
+}

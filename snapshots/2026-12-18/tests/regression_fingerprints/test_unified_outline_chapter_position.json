@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_unified_outline_chapter_position.py": {
+      "class_count": 0,
+      "file_name": "tests/test_unified_outline_chapter_position.py",
+      "last_modified": 1797242486.5574553,
+      "line_count": 42,
+      "md5": "28bcb41f49a02ba20c59f3170fbe1f7e",
+      "method_count": 4,
+      "size": 1463,
+      "version_tags": []
+    }
+  },
+  "group": "test_unified_outline_chapter_position",
+  "schema_version": 2
+}

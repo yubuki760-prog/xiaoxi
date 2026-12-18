@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "18-b",
+  "name": "场景级结构校验（质量增强批B）",
+  "purpose": "防止场景结构校验误杀或硬化：场景骨架（目标→冲突→结果）/麦基鸿沟（期望-结果落差）/结果后置承接提示/慢热抒情豁免不误杀/骨架占比趋势口径（L1 趋势判定不否决）/软约束文案无硬命令词。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_scene_structure.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

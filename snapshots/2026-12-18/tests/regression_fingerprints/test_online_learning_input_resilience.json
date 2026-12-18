@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_online_learning_input_resilience.py": {
+      "class_count": 2,
+      "file_name": "tests/test_online_learning_input_resilience.py",
+      "last_modified": 1797362535.6405573,
+      "line_count": 84,
+      "md5": "00efd87162aa086428b4d12eb2e8e2e3",
+      "method_count": 8,
+      "size": 2629,
+      "version_tags": []
+    }
+  },
+  "group": "test_online_learning_input_resilience",
+  "schema_version": 2
+}

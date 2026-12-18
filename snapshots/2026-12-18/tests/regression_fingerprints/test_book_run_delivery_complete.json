@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_run_delivery_complete.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_run_delivery_complete.py",
+      "last_modified": 1797411434.1699307,
+      "line_count": 108,
+      "md5": "1c5ddc0a5126233cb79627165b7d23fe",
+      "method_count": 8,
+      "size": 4156,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_run_delivery_complete",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_evidence_guard.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_evidence_guard.py",
+      "last_modified": 1796829647.340261,
+      "line_count": 130,
+      "md5": "959baf6cc223d44d8a34fe0c19d099d4",
+      "method_count": 8,
+      "size": 5804,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_evidence_guard",
+  "schema_version": 2
+}

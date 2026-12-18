@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_openai_http_error_retry.py": {
+      "class_count": 0,
+      "file_name": "tests/test_openai_http_error_retry.py",
+      "last_modified": 1797090754.5857947,
+      "line_count": 92,
+      "md5": "2fad55b6dd83a34ce360f2645102ce8a",
+      "method_count": 6,
+      "size": 3070,
+      "version_tags": []
+    }
+  },
+  "group": "test_openai_http_error_retry",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_character_timeline_verify.py": {
+      "class_count": 4,
+      "file_name": "tests/test_character_timeline_verify.py",
+      "last_modified": 1796288090.2057462,
+      "line_count": 149,
+      "md5": "f9b8dbd398abb12555e0d40b6306a9c0",
+      "method_count": 19,
+      "size": 6049,
+      "version_tags": []
+    }
+  },
+  "group": "test_character_timeline_verify",
+  "schema_version": 2
+}

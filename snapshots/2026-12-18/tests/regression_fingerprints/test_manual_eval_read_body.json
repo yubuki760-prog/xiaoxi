@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_manual_eval_read_body.py": {
+      "class_count": 0,
+      "file_name": "tests/test_manual_eval_read_body.py",
+      "last_modified": 1797513673.9983897,
+      "line_count": 74,
+      "md5": "9c342edd6e6c5ab76908fecbab573e80",
+      "method_count": 5,
+      "size": 2577,
+      "version_tags": []
+    }
+  },
+  "group": "test_manual_eval_read_body",
+  "schema_version": 2
+}

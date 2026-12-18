@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_conflict_arc_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_conflict_arc_input_resilience.py",
+      "last_modified": 1797358665.2969222,
+      "line_count": 44,
+      "md5": "e33daa2140d3602990dbb296970655e8",
+      "method_count": 3,
+      "size": 1396,
+      "version_tags": []
+    }
+  },
+  "group": "test_conflict_arc_input_resilience",
+  "schema_version": 2
+}

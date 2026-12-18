@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_multi_pass_revision.py": {
+      "class_count": 4,
+      "file_name": "tests/test_multi_pass_revision.py",
+      "last_modified": 1797098843.4101274,
+      "line_count": 214,
+      "md5": "bcbb1016c32a132e3f59c5c723e0e331",
+      "method_count": 21,
+      "size": 8753,
+      "version_tags": []
+    }
+  },
+  "group": "test_multi_pass_revision",
+  "schema_version": 2
+}

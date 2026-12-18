@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_lore_revelation_evidence.py": {
+      "class_count": 1,
+      "file_name": "tests/test_lore_revelation_evidence.py",
+      "last_modified": 1797332176.6113687,
+      "line_count": 147,
+      "md5": "2d72fb4a559b9d3543ea0da086a66b01",
+      "method_count": 9,
+      "size": 6905,
+      "version_tags": []
+    }
+  },
+  "group": "test_lore_revelation_evidence",
+  "schema_version": 2
+}

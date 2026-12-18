@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_export_plan_conflict.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_export_plan_conflict.py",
+      "last_modified": 1797439616.0203736,
+      "line_count": 92,
+      "md5": "e02ae2511c0185204379ad5d53600f20",
+      "method_count": 7,
+      "size": 3507,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_export_plan_conflict",
+  "schema_version": 2
+}

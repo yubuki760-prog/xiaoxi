@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_repository_root_schema.py": {
+      "class_count": 1,
+      "file_name": "tests/test_outline_repository_root_schema.py",
+      "last_modified": 1797241501.548455,
+      "line_count": 61,
+      "md5": "99c00fabe5d53cfb22f9af5fe22a6a7b",
+      "method_count": 6,
+      "size": 1805,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_repository_root_schema",
+  "schema_version": 2
+}

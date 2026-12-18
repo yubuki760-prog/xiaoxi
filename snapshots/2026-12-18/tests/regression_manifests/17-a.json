@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "17-a",
+  "name": "分层多遍修订管线契约（质量增强批A）",
+  "purpose": "防止多遍修订管线退化为一遍混目标：初稿→结构修→文笔修→连续性修每遍单一目标、修订轮次上限（参考带 2-3 轮）、雷同度上升改稿弃用、L0 不破即弃用回退、协同层入口兼容、软约束文案无硬化指令措辞。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_multi_pass_revision.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_r3_param_arg_fixes.py": {
+      "class_count": 0,
+      "file_name": "tests/test_r3_param_arg_fixes.py",
+      "last_modified": 1796107897.741113,
+      "line_count": 109,
+      "md5": "9079a6b36742e7f02c102ee3b1c564ca",
+      "method_count": 4,
+      "size": 4459,
+      "version_tags": []
+    }
+  },
+  "group": "test_r3_param_arg_fixes",
+  "schema_version": 2
+}

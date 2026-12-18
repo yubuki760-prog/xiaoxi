@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_safe_io_input_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_safe_io_input_resilience.py",
+      "last_modified": 1797494395.2095652,
+      "line_count": 58,
+      "md5": "805f60eba942ed58977c24674a8fa02f",
+      "method_count": 5,
+      "size": 2359,
+      "version_tags": []
+    }
+  },
+  "group": "test_safe_io_input_resilience",
+  "schema_version": 2
+}

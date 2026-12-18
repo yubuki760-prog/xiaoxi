@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "37-e10-usage",
+  "name": "E10 usage 字段透传",
+  "purpose": "防止 Provider 层 token 用量 usage 字段在门面 parse_result 断链（商业化核算成本依据）。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_e10_usage.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

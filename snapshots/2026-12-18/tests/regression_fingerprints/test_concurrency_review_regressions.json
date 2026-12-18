@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_concurrency_review_regressions.py": {
+      "class_count": 0,
+      "file_name": "tests/test_concurrency_review_regressions.py",
+      "last_modified": 1796706506.2406168,
+      "line_count": 263,
+      "md5": "4c914ac464d4bf1bdf6f88b2f07673fa",
+      "method_count": 20,
+      "size": 11264,
+      "version_tags": []
+    }
+  },
+  "group": "test_concurrency_review_regressions",
+  "schema_version": 2
+}

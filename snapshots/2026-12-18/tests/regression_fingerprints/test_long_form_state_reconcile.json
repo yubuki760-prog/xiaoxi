@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_long_form_state_reconcile.py": {
+      "class_count": 0,
+      "file_name": "tests/test_long_form_state_reconcile.py",
+      "last_modified": 1797483523.240902,
+      "line_count": 177,
+      "md5": "216c5a92cc29dce57f4de85c305c9f15",
+      "method_count": 11,
+      "size": 6859,
+      "version_tags": []
+    }
+  },
+  "group": "test_long_form_state_reconcile",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_ac4_r3_recovery.py": {
+      "class_count": 0,
+      "file_name": "tests/test_ac4_r3_recovery.py",
+      "last_modified": 1796723368.8524733,
+      "line_count": 231,
+      "md5": "5cc4719c9bf90ca766a325921c00c69e",
+      "method_count": 9,
+      "size": 9151,
+      "version_tags": []
+    }
+  },
+  "group": "test_ac4_r3_recovery",
+  "schema_version": 2
+}

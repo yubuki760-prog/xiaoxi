@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_volume_normalisation.py": {
+      "class_count": 2,
+      "file_name": "tests/test_outline_volume_normalisation.py",
+      "last_modified": 1797516769.4254665,
+      "line_count": 91,
+      "md5": "e08dded528afed765454539ba67c91e3",
+      "method_count": 9,
+      "size": 3504,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_volume_normalisation",
+  "schema_version": 2
+}

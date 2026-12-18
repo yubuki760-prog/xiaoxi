@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_task14_controller_final_audit.py": {
+      "class_count": 4,
+      "file_name": "tests/test_task14_controller_final_audit.py",
+      "last_modified": 1797348588.164079,
+      "line_count": 142,
+      "md5": "0b9eccc75388e84e8873d6392fdbdc31",
+      "method_count": 13,
+      "size": 5147,
+      "version_tags": []
+    }
+  },
+  "group": "test_task14_controller_final_audit",
+  "schema_version": 2
+}

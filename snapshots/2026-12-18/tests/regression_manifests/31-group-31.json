@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "group": "31-group-31",
+  "name": "意图非祈使下压闸门契约",
+  "purpose": "守住假设/否定/引用口吻下的执行意图不得落地：非祈使下压确定性降级 chat，且祈使催促与语气闸门行为不受影响。",
+  "timeout_seconds": 180,
+  "tests": [
+    "tests/test_intent_nonimperative_guard.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

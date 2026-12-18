@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_report_views.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_report_views.py",
+      "last_modified": 1797014234.6825721,
+      "line_count": 57,
+      "md5": "c788624d5dea73301e53ce99ebb74f2e",
+      "method_count": 4,
+      "size": 2766,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_report_views",
+  "schema_version": 2
+}

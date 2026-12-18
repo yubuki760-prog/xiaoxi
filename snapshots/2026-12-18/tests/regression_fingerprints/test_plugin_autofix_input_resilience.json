@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_plugin_autofix_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_plugin_autofix_input_resilience.py",
+      "last_modified": 1797422872.2725792,
+      "line_count": 87,
+      "md5": "12791229f55a76178e06cdf35e6a00ac",
+      "method_count": 9,
+      "size": 3263,
+      "version_tags": []
+    }
+  },
+  "group": "test_plugin_autofix_input_resilience",
+  "schema_version": 2
+}

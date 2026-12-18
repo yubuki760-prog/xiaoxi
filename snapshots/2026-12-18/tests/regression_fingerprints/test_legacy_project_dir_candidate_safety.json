@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_project_dir_candidate_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_project_dir_candidate_safety.py",
+      "last_modified": 1796992831.8003683,
+      "line_count": 38,
+      "md5": "97596a8f2425782251db14acfcdf5c1b",
+      "method_count": 3,
+      "size": 1335,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_project_dir_candidate_safety",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_learning_failure_numeric_inputs.py": {
+      "class_count": 1,
+      "file_name": "tests/test_learning_failure_numeric_inputs.py",
+      "last_modified": 1797351869.3189628,
+      "line_count": 52,
+      "md5": "8cb0b6abc85275d4954a4b9bee758f3f",
+      "method_count": 7,
+      "size": 1626,
+      "version_tags": []
+    }
+  },
+  "group": "test_learning_failure_numeric_inputs",
+  "schema_version": 2
+}

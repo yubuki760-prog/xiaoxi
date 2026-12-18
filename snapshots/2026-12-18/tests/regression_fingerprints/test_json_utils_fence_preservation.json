@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_json_utils_fence_preservation.py": {
+      "class_count": 0,
+      "file_name": "tests/test_json_utils_fence_preservation.py",
+      "last_modified": 1797266637.9830756,
+      "line_count": 37,
+      "md5": "9c64a500db2b3e276bcca0afe73033e3",
+      "method_count": 5,
+      "size": 1303,
+      "version_tags": []
+    }
+  },
+  "group": "test_json_utils_fence_preservation",
+  "schema_version": 2
+}

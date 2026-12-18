@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_core_fortress_snapshot.py": {
+      "class_count": 2,
+      "file_name": "tests/test_core_fortress_snapshot.py",
+      "last_modified": 1797520869.4651911,
+      "line_count": 165,
+      "md5": "acd9d78c5389a96ff85622b4725dadf7",
+      "method_count": 9,
+      "size": 7685,
+      "version_tags": []
+    }
+  },
+  "group": "test_core_fortress_snapshot",
+  "schema_version": 2
+}

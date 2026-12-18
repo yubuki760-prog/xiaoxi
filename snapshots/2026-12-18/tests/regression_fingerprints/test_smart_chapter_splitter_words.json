@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_smart_chapter_splitter_words.py": {
+      "class_count": 3,
+      "file_name": "tests/test_smart_chapter_splitter_words.py",
+      "last_modified": 1796241163.5619695,
+      "line_count": 71,
+      "md5": "53b91fcff474e98be8f99f651bde537c",
+      "method_count": 9,
+      "size": 3482,
+      "version_tags": []
+    }
+  },
+  "group": "test_smart_chapter_splitter_words",
+  "schema_version": 2
+}

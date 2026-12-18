@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_self_patch_gate_e2e.py": {
+      "class_count": 0,
+      "file_name": "tests/test_self_patch_gate_e2e.py",
+      "last_modified": 1791759398.9331377,
+      "line_count": 292,
+      "md5": "574495b535bef0e1d7165fe9d1cb8e50",
+      "method_count": 12,
+      "size": 12748,
+      "version_tags": []
+    }
+  },
+  "group": "test_self_patch_gate_e2e",
+  "schema_version": 2
+}

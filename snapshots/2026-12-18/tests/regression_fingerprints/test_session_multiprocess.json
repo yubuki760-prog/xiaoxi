@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_session_multiprocess.py": {
+      "class_count": 0,
+      "file_name": "tests/test_session_multiprocess.py",
+      "last_modified": 1796638319.2332397,
+      "line_count": 83,
+      "md5": "4d1ac35fbb9525bfcc9959db5143dc4f",
+      "method_count": 6,
+      "size": 3375,
+      "version_tags": []
+    }
+  },
+  "group": "test_session_multiprocess",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_ooc_safe_guard.py": {
+      "class_count": 1,
+      "file_name": "tests/test_legacy_ooc_safe_guard.py",
+      "last_modified": 1796879126.2815433,
+      "line_count": 54,
+      "md5": "5e82fb2708bd0a8945aa723a9fad22c8",
+      "method_count": 5,
+      "size": 1767,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_ooc_safe_guard",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_arc_accepted_identity_projection.py": {
+      "class_count": 0,
+      "file_name": "tests/test_arc_accepted_identity_projection.py",
+      "last_modified": 1797257723.9133372,
+      "line_count": 95,
+      "md5": "8cf5c1a0abd5b790da225145f6fac1ec",
+      "method_count": 2,
+      "size": 3885,
+      "version_tags": []
+    }
+  },
+  "group": "test_arc_accepted_identity_projection",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_code_quality_scan_artifacts.py": {
+      "class_count": 0,
+      "file_name": "tests/test_code_quality_scan_artifacts.py",
+      "last_modified": 1797065177.0028825,
+      "line_count": 52,
+      "md5": "c60e48db99a3749b2d11baa959d505b9",
+      "method_count": 3,
+      "size": 2288,
+      "version_tags": []
+    }
+  },
+  "group": "test_code_quality_scan_artifacts",
+  "schema_version": 2
+}

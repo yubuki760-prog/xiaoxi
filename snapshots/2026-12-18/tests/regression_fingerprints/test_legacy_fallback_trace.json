@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_fallback_trace.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_fallback_trace.py",
+      "last_modified": 1797058821.4363482,
+      "line_count": 78,
+      "md5": "ae5cc60c21734a76a172efa5ee7c8f57",
+      "method_count": 3,
+      "size": 2805,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_fallback_trace",
+  "schema_version": 2
+}

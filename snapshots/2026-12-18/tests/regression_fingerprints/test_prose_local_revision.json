@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_prose_local_revision.py": {
+      "class_count": 0,
+      "file_name": "tests/test_prose_local_revision.py",
+      "last_modified": 1796733836.7142797,
+      "line_count": 332,
+      "md5": "9352eb6730ffeaece3f675fcd9b1def5",
+      "method_count": 14,
+      "size": 16290,
+      "version_tags": []
+    }
+  },
+  "group": "test_prose_local_revision",
+  "schema_version": 2
+}

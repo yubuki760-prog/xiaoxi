@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "group": "23-group-23",
+  "name": "章节生成质量提交与进度应用服务",
+  "purpose": "统一单章/批量/续写/重写的质量处置、CAS提交、六件套、进度与版本化事件；双入口六类质量输入一致；拒绝稿恢复旧正式稿；dirty快照可重放，用户正文不被未授权覆盖。",
+  "timeout_seconds": 600,
+  "tests": [
+    "tests/test_chapter_application_service.py",
+    "tests/test_task6_review_p0.py",
+    "tests/test_task6_executor_quality.py",
+    "tests/test_chapter_persistence_live_path.py",
+    "tests/test_refusal_recovery.py",
+    "tests/test_ac6_quality_entry_parity.py",
+    "tests/test_ac4_projection_compensation.py",
+    "tests/test_ac4_event_replay.py",
+    "tests/test_demand_real_cas_conflict.py"
+  ],
+  "pytest_args": [
+    "--tb=short"
+  ]
+}

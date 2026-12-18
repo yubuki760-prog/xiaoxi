@@ -1,0 +1,362 @@
+[
+  {
+    "group": "01-group-1",
+    "name": "测试运行时护栏自测",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "02-gui-7-a-b",
+    "name": "GUI 生成控制按钮回归（批7 缺陷A/B）",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "03-p0",
+    "name": "项目指导包（题材软化P0）",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "04-p1a",
+    "name": "开篇去题材硬分支（题材软化P1a）",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "05-p2",
+    "name": "默认值中性化（题材软化P2）",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "06-c-genre-p3",
+    "name": "C组genre软化（题材软化P3）",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "07-p4",
+    "name": "知识库下线资料库（题材软化P4）",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "08-group-8",
+    "name": "历史互斥回归矩阵",
+    "timeout": 900,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "09-group-9",
+    "name": "插件自动修复架构",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "10-group-10",
+    "name": "大纲确认对账账本",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "11-group-11",
+    "name": "需求漂移字数章数保真",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "12-group-12",
+    "name": "需求漂移生成保真",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "13-group-13",
+    "name": "需求漂移字数对账",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "14-4-1",
+    "name": "需求动作路由保真（§4-1）",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "15-d",
+    "name": "角色弧线跟踪（质量增强批D）",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "16-4-2",
+    "name": "叙事意图保真（§4-2）",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "17-a",
+    "name": "分层多遍修订管线契约（质量增强批A）",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "18-b",
+    "name": "场景级结构校验（质量增强批B）",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "19-c",
+    "name": "读者反馈闭环（质量增强批C）",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "20-e",
+    "name": "合规安全闸（质量增强批E）",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "21-group-21",
+    "name": "高级动作能力路由",
+    "timeout": 600,
+    "tests": 2,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "22-group-22",
+    "name": "大纲确认与恢复应用服务",
+    "timeout": 600,
+    "tests": 4,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "23-group-23",
+    "name": "章节生成质量提交与进度应用服务",
+    "timeout": 600,
+    "tests": 9,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "24-group-24",
+    "name": "在线学习闭环",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "25-group-25",
+    "name": "小说平台发布插件",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "26-group-26",
+    "name": "全功能实现矩阵",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "27-group-27",
+    "name": "极限边界压力测试",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "28-group-28",
+    "name": "跨步骤兼容矩阵",
+    "timeout": 600,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "29-singletonmixin",
+    "name": "SingletonMixin 行为契约",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "30-c1-2c-ii-viii",
+    "name": "c1 批2c-ii~viii 迁移行为等价契约",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "31-group-31",
+    "name": "意图非祈使下压闸门契约",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "32-group-32",
+    "name": "无工程内联文本评估契约",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "33-group-33",
+    "name": "大纲增量修订契约",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "34-group-34",
+    "name": "网文技法知识库导入与注入契约",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "35-e4",
+    "name": "E4 提供方别名映射",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "36-e9",
+    "name": "E9 配置写入器",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "37-e10-usage",
+    "name": "E10 usage 字段透传",
+    "timeout": 180,
+    "tests": 1,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "39-pytest",
+    "name": "完整 pytest 回归",
+    "timeout": 1200,
+    "tests": 252,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "40-group-40",
+    "name": "债务治理与幻影防线回归",
+    "timeout": 600,
+    "tests": 16,
+    "args": [
+      "--tb=short"
+    ]
+  },
+  {
+    "group": "52-group-52",
+    "name": "质量工具单元契约",
+    "timeout": 180,
+    "tests": 6,
+    "args": [
+      "--tb=short"
+    ]
+  }
+]

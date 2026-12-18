@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_outline_reconciliation_gateway_wiring.py": {
+      "class_count": 5,
+      "file_name": "tests/test_outline_reconciliation_gateway_wiring.py",
+      "last_modified": 1797434574.0382254,
+      "line_count": 125,
+      "md5": "8c9eddf6e23cd858652eeaebbb62510a",
+      "method_count": 10,
+      "size": 5237,
+      "version_tags": []
+    }
+  },
+  "group": "test_outline_reconciliation_gateway_wiring",
+  "schema_version": 2
+}

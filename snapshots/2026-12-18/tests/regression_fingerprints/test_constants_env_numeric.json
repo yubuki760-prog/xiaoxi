@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_constants_env_numeric.py": {
+      "class_count": 0,
+      "file_name": "tests/test_constants_env_numeric.py",
+      "last_modified": 1797094547.6458154,
+      "line_count": 21,
+      "md5": "308e85f6e346c9fa7d475064a6010d46",
+      "method_count": 3,
+      "size": 713,
+      "version_tags": []
+    }
+  },
+  "group": "test_constants_env_numeric",
+  "schema_version": 2
+}

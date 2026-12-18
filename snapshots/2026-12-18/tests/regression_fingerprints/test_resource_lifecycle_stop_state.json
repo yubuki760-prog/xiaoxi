@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_resource_lifecycle_stop_state.py": {
+      "class_count": 2,
+      "file_name": "tests/test_resource_lifecycle_stop_state.py",
+      "last_modified": 1797272095.5856245,
+      "line_count": 61,
+      "md5": "9715ef1016bae5164d6bc46150f46e73",
+      "method_count": 8,
+      "size": 1682,
+      "version_tags": []
+    }
+  },
+  "group": "test_resource_lifecycle_stop_state",
+  "schema_version": 2
+}

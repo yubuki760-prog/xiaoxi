@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_score_hardware_plan.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_score_hardware_plan.py",
+      "last_modified": 1796834767.349991,
+      "line_count": 103,
+      "md5": "00ee371d6110868361bb381978be387a",
+      "method_count": 6,
+      "size": 3939,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_score_hardware_plan",
+  "schema_version": 2
+}

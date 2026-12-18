@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_robust_parser_edge_resilience.py": {
+      "class_count": 0,
+      "file_name": "tests/test_robust_parser_edge_resilience.py",
+      "last_modified": 1797492028.26287,
+      "line_count": 85,
+      "md5": "861852e702a4c88b29d229be5bc211b7",
+      "method_count": 9,
+      "size": 2751,
+      "version_tags": []
+    }
+  },
+  "group": "test_robust_parser_edge_resilience",
+  "schema_version": 2
+}

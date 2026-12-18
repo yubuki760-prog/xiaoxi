@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_genre_soft_constraint_queries.py": {
+      "class_count": 0,
+      "file_name": "tests/test_genre_soft_constraint_queries.py",
+      "last_modified": 1797099388.513252,
+      "line_count": 27,
+      "md5": "5a3d625ae9f1ef04f1eeade0f98c2726",
+      "method_count": 3,
+      "size": 1148,
+      "version_tags": []
+    }
+  },
+  "group": "test_genre_soft_constraint_queries",
+  "schema_version": 2
+}

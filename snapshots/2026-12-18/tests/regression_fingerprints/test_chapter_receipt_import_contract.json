@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_receipt_import_contract.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_receipt_import_contract.py",
+      "last_modified": 1796983231.828375,
+      "line_count": 41,
+      "md5": "4b72ecbecbb4bde92ce7591ea1a13908",
+      "method_count": 4,
+      "size": 1973,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_receipt_import_contract",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_ending_progress_signals.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_ending_progress_signals.py",
+      "last_modified": 1797355732.3253343,
+      "line_count": 79,
+      "md5": "0e6a07516b31af68cd198088e53d9ad1",
+      "method_count": 6,
+      "size": 3680,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_ending_progress_signals",
+  "schema_version": 2
+}

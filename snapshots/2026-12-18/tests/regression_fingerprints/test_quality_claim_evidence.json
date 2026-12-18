@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_claim_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_quality_claim_evidence.py",
+      "last_modified": 1797436760.4128458,
+      "line_count": 166,
+      "md5": "f9401717f7144393bd6ad4a19457bcc8",
+      "method_count": 10,
+      "size": 7271,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_claim_evidence",
+  "schema_version": 2
+}

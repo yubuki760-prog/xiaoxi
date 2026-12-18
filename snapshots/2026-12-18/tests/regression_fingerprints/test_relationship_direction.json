@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_relationship_direction.py": {
+      "class_count": 1,
+      "file_name": "tests/test_relationship_direction.py",
+      "last_modified": 1796301202.7019117,
+      "line_count": 104,
+      "md5": "e3db0c0fabded46ef6d9d3554ff9ccbf",
+      "method_count": 16,
+      "size": 3830,
+      "version_tags": []
+    }
+  },
+  "group": "test_relationship_direction",
+  "schema_version": 2
+}

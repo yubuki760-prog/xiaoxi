@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadow_auto_seed_hash_binding.py": {
+      "class_count": 0,
+      "file_name": "tests/test_foreshadow_auto_seed_hash_binding.py",
+      "last_modified": 1797503575.733209,
+      "line_count": 83,
+      "md5": "e3836b544a314ada0fef345edc9c371c",
+      "method_count": 8,
+      "size": 2962,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadow_auto_seed_hash_binding",
+  "schema_version": 2
+}

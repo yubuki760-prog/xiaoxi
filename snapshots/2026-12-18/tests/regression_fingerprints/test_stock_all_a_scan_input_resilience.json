@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_stock_all_a_scan_input_resilience.py": {
+      "class_count": 1,
+      "file_name": "tests/test_stock_all_a_scan_input_resilience.py",
+      "last_modified": 1797447525.238582,
+      "line_count": 109,
+      "md5": "f944dd27a26096b45f699577a1097c7e",
+      "method_count": 13,
+      "size": 4359,
+      "version_tags": []
+    }
+  },
+  "group": "test_stock_all_a_scan_input_resilience",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chinese_tokenizer_recall.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chinese_tokenizer_recall.py",
+      "last_modified": 1797313854.893646,
+      "line_count": 74,
+      "md5": "40994423aad8815d29d4dbf72bf2940b",
+      "method_count": 8,
+      "size": 2441,
+      "version_tags": []
+    }
+  },
+  "group": "test_chinese_tokenizer_recall",
+  "schema_version": 2
+}

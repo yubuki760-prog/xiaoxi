@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_writing_gui_smoke.py": {
+      "class_count": 5,
+      "file_name": "tests/test_writing_gui_smoke.py",
+      "last_modified": 1797064445.1411672,
+      "line_count": 194,
+      "md5": "6789f073b8531e274453cc3052227f13",
+      "method_count": 15,
+      "size": 6499,
+      "version_tags": []
+    }
+  },
+  "group": "test_writing_gui_smoke",
+  "schema_version": 2
+}

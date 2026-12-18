@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_quality_response_evidence_wiring.py": {
+      "class_count": 3,
+      "file_name": "tests/test_quality_response_evidence_wiring.py",
+      "last_modified": 1797055116.176618,
+      "line_count": 143,
+      "md5": "51aec2f59b2128de9ec079292c3ec3e3",
+      "method_count": 13,
+      "size": 5869,
+      "version_tags": []
+    }
+  },
+  "group": "test_quality_response_evidence_wiring",
+  "schema_version": 2
+}

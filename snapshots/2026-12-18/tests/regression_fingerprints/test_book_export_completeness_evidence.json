@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_book_export_completeness_evidence.py": {
+      "class_count": 0,
+      "file_name": "tests/test_book_export_completeness_evidence.py",
+      "last_modified": 1797155653.64108,
+      "line_count": 47,
+      "md5": "f330d1c401f9ceb16a0f5719b80b9670",
+      "method_count": 2,
+      "size": 1831,
+      "version_tags": []
+    }
+  },
+  "group": "test_book_export_completeness_evidence",
+  "schema_version": 2
+}

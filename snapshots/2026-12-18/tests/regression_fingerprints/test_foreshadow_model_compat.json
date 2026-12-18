@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_foreshadow_model_compat.py": {
+      "class_count": 0,
+      "file_name": "tests/test_foreshadow_model_compat.py",
+      "last_modified": 1797337335.255419,
+      "line_count": 41,
+      "md5": "9f83662aa865e08f335f5e189d8deaa0",
+      "method_count": 4,
+      "size": 1612,
+      "version_tags": []
+    }
+  },
+  "group": "test_foreshadow_model_compat",
+  "schema_version": 2
+}

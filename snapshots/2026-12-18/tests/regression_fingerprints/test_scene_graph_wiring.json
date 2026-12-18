@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_scene_graph_wiring.py": {
+      "class_count": 3,
+      "file_name": "tests/test_scene_graph_wiring.py",
+      "last_modified": 1797133296.9674149,
+      "line_count": 212,
+      "md5": "23ffdde1bceb328c4fe76e1fd739a814",
+      "method_count": 19,
+      "size": 7886,
+      "version_tags": []
+    }
+  },
+  "group": "test_scene_graph_wiring",
+  "schema_version": 2
+}

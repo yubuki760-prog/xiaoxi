@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_runtime_patch_policy.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_runtime_patch_policy.py",
+      "last_modified": 1796916007.5048099,
+      "line_count": 41,
+      "md5": "39e60400bd3ffeb1ccbceae5537fdb79",
+      "method_count": 2,
+      "size": 1240,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_runtime_patch_policy",
+  "schema_version": 2
+}

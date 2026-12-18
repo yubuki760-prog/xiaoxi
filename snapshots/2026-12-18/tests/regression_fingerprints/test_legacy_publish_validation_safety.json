@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_legacy_publish_validation_safety.py": {
+      "class_count": 0,
+      "file_name": "tests/test_legacy_publish_validation_safety.py",
+      "last_modified": 1796824653.1087694,
+      "line_count": 71,
+      "md5": "8fce4915d4ff6ac6b0bda0ed1a62928c",
+      "method_count": 4,
+      "size": 2572,
+      "version_tags": []
+    }
+  },
+  "group": "test_legacy_publish_validation_safety",
+  "schema_version": 2
+}

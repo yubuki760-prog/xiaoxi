@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_chapter_acceptance_receipt.py": {
+      "class_count": 0,
+      "file_name": "tests/test_chapter_acceptance_receipt.py",
+      "last_modified": 1797158604.1431386,
+      "line_count": 89,
+      "md5": "1e2b4d2b792c77ad63c6b8080396b824",
+      "method_count": 8,
+      "size": 3598,
+      "version_tags": []
+    }
+  },
+  "group": "test_chapter_acceptance_receipt",
+  "schema_version": 2
+}

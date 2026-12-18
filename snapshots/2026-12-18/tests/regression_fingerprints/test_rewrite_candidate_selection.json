@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_rewrite_candidate_selection.py": {
+      "class_count": 0,
+      "file_name": "tests/test_rewrite_candidate_selection.py",
+      "last_modified": 1797154604.4623542,
+      "line_count": 63,
+      "md5": "06fef039c03e0a879a872a28989aacd2",
+      "method_count": 3,
+      "size": 2434,
+      "version_tags": []
+    }
+  },
+  "group": "test_rewrite_candidate_selection",
+  "schema_version": 2
+}

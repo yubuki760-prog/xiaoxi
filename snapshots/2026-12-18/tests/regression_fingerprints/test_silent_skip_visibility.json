@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_silent_skip_visibility.py": {
+      "class_count": 2,
+      "file_name": "tests/test_silent_skip_visibility.py",
+      "last_modified": 1796647569.1425354,
+      "line_count": 206,
+      "md5": "8fc300a98fafe4ab287563dade23ab69",
+      "method_count": 13,
+      "size": 7727,
+      "version_tags": []
+    }
+  },
+  "group": "test_silent_skip_visibility",
+  "schema_version": 2
+}

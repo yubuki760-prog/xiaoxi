@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_path_registry_integrity.py": {
+      "class_count": 0,
+      "file_name": "tests/test_path_registry_integrity.py",
+      "last_modified": 1797140822.352796,
+      "line_count": 54,
+      "md5": "8276ab14a64933dc83564f96caa02620",
+      "method_count": 5,
+      "size": 1783,
+      "version_tags": []
+    }
+  },
+  "group": "test_path_registry_integrity",
+  "schema_version": 2
+}

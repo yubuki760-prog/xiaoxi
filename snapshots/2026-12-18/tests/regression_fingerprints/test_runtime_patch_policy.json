@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_runtime_patch_policy.py": {
+      "class_count": 0,
+      "file_name": "tests/test_runtime_patch_policy.py",
+      "last_modified": 1791751754.9920263,
+      "line_count": 84,
+      "md5": "d917b3e2bb002b613efd363df6ae4fa1",
+      "method_count": 8,
+      "size": 3041,
+      "version_tags": []
+    }
+  },
+  "group": "test_runtime_patch_policy",
+  "schema_version": 2
+}

@@ -1,0 +1,16 @@
+{
+  "fingerprints": {
+    "tests/test_accepted_recovery_quality_and_memory.py": {
+      "class_count": 0,
+      "file_name": "tests/test_accepted_recovery_quality_and_memory.py",
+      "last_modified": 1797182047.2564967,
+      "line_count": 91,
+      "md5": "beb775b737dd13637657093bb0bd1028",
+      "method_count": 4,
+      "size": 3848,
+      "version_tags": []
+    }
+  },
+  "group": "test_accepted_recovery_quality_and_memory",
+  "schema_version": 2
+}
